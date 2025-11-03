@@ -10,34 +10,34 @@ import Footer from "@/components/Footer";
 const Index = () => {
   const services = [
     {
-      title: "Architecture",
-      description: "Our architectural services blend innovative design with functional excellence. We create spaces that inspire and endure, incorporating cutting-edge sustainable practices while respecting cultural context. From concept to completion, we deliver architectural solutions that exceed expectations and stand the test of time.",
-      image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80"
+      title: "3D Printing Homes 🏠",
+      description: "Step into the future of housing with 3D-printed homes that combine speed, sustainability, and design freedom. Our robotic systems print durable structures in record time, using eco-friendly materials with minimal waste. From concept to creation, we deliver cost-effective, high-precision homes that redefine modern architecture. Future-ready living begins here.",
+      image: "/src/assets/3d-printing-homes.jpg"
     },
     {
-      title: "Interior Design",
-      description: "Transform your spaces with our expert interior design services. We craft beautiful, functional environments that reflect your unique style and enhance daily living. Our designers combine aesthetics with practicality, selecting materials, colors, and furnishings that create harmonious spaces promoting wellness and productivity.",
-      image: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&q=80"
+      title: "Residentials 🏡",
+      description: "Our residential spaces are designed to offer ultimate comfort, elegance, and long-term value. From modern villas to serene apartments, we balance aesthetic beauty with structural integrity. Each project is built using sustainable materials and natural lighting concepts, creating homes that truly feel alive and welcoming.",
+      image: "/src/assets/residentials.jpg"
     },
     {
-      title: "Construction",
-      description: "Our construction services deliver quality and precision at every stage. With experienced project managers and skilled craftspeople, we ensure projects are completed on time and within budget. We utilize advanced construction techniques and materials to build structures that are safe, sustainable, and built to last.",
-      image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80"
+      title: "Mid-Rise Buildings 🏢",
+      description: "We create mid-rise structures that merge contemporary design with functional urban living. Our approach emphasizes space optimization, natural ventilation, and sustainability. Each project reflects innovation in structure and design — delivering modern homes that connect communities with style and comfort.",
+      image: "/src/assets/mid-rise.jpg"
     },
     {
-      title: "Sustainable Building",
-      description: "Lead the way in eco-friendly construction with our sustainable building expertise. We integrate renewable energy systems, water conservation, and sustainable materials into every project. Our green building practices reduce environmental impact while creating healthier, more efficient spaces that save costs over time.",
-      image: "https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&q=80"
+      title: "High-Rise Buildings 🌆",
+      description: "Our high-rise buildings define skylines and elevate lifestyles. Designed for resilience and luxury, they integrate advanced engineering, smart systems, and world-class aesthetics. From energy-efficient designs to panoramic city views, our high-rise projects symbolize excellence, innovation, and timeless beauty.",
+      image: "/src/assets/high-rise.jpg"
     },
     {
-      title: "Urban Planning",
-      description: "Shape vibrant, livable communities with our comprehensive urban planning services. We analyze demographics, infrastructure, and environmental factors to create masterplans that promote sustainable growth. Our holistic approach balances development with preservation, creating spaces where communities thrive for generations.",
-      image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800&q=80"
+      title: "Smart Interiors 🛋️",
+      description: "Experience living spaces that think for you. Our smart interiors integrate automation, lighting control, and ergonomic design to enhance your comfort. We combine artistic design with technology to create interiors that adapt to your mood and routine — stylish, sustainable, and supremely functional.",
+      image: "/src/assets/smart-interiors.jpg"
     },
     {
-      title: "Land Survey",
-      description: "Precision land surveying services using advanced technology and GPS mapping systems. We provide accurate topographical surveys, boundary determinations, and site analysis essential for successful project planning. Our detailed reports ensure your project starts on solid ground with comprehensive understanding of the terrain.",
-      image: "https://images.unsplash.com/photo-1600607686527-6fb886090705?w=800&q=80"
+      title: "Organic Homes 🌿",
+      description: "Discover homes that breathe with nature. Built using natural materials, green walls, and energy-efficient systems, our organic homes blend architecture with ecology. They promote wellness, reduce carbon footprint, and create a peaceful, natural living experience. Sustainability meets elegance in every design.",
+      image: "/src/assets/organic-homes.jpg"
     }
   ];
 
