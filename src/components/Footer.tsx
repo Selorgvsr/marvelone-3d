@@ -1,59 +1,79 @@
-import { Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
+import { Linkedin, Youtube, Instagram } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-gradient-to-b from-[#1e3a8a] to-[#0c1e47] text-primary-foreground py-12">
+    <footer className="bg-gradient-to-b from-[#0a1628] to-[#050b16] text-primary-foreground py-16">
       <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
-          {/* Company Info */}
-          <div className="col-span-1 md:col-span-2">
-            <h3 className="text-2xl font-bold mb-4">Your Company</h3>
-            <p className="text-primary-foreground/80 mb-4 max-w-md">
-              Crafting tomorrow's spaces with smart, sustainable, and wellness-driven solutions.
-            </p>
-            <div className="flex gap-4">
-              <a href="#" className="w-10 h-10 rounded-full bg-primary/20 hover:bg-primary/30 flex items-center justify-center transition-colors">
-                <Facebook className="w-5 h-5" />
-              </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-primary/20 hover:bg-primary/30 flex items-center justify-center transition-colors">
-                <Twitter className="w-5 h-5" />
-              </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-primary/20 hover:bg-primary/30 flex items-center justify-center transition-colors">
-                <Instagram className="w-5 h-5" />
-              </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-primary/20 hover:bg-primary/30 flex items-center justify-center transition-colors">
-                <Linkedin className="w-5 h-5" />
-              </a>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+          {/* Brand Info */}
+          <div>
+            <div className="inline-block bg-primary px-4 py-2 rounded-md mb-4">
+              <h3 className="text-lg font-bold text-white">marvelone3d</h3>
             </div>
+            <p className="text-primary-foreground/70 text-sm leading-relaxed">
+              Building exceptional spaces with precision, innovation, and sustainable practices since 1985.
+            </p>
           </div>
 
-          {/* Quick Links */}
+          {/* Company Links */}
           <div>
-            <h4 className="font-semibold text-lg mb-4">Quick Links</h4>
-            <ul className="space-y-2">
-              <li><a href="#services" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">Services</a></li>
-              <li><a href="#projects" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">Projects</a></li>
-              <li><a href="#about" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">About Us</a></li>
-              <li><a href="#contact" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">Contact</a></li>
+            <h4 className="font-semibold text-lg mb-4 text-white">Company</h4>
+            <ul className="space-y-3">
+              <li><a href="#about" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">About Us</a></li>
+              <li><a href="#sustainability" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Sustainability</a></li>
+              <li><a href="#safety" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Safety</a></li>
+              <li><a href="#locations" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Locations</a></li>
             </ul>
           </div>
 
-          {/* Contact Info */}
+          {/* Legal Links */}
           <div>
-            <h4 className="font-semibold text-lg mb-4">Contact</h4>
-            <ul className="space-y-2 text-primary-foreground/80">
-              <li>123 Architecture St.</li>
-              <li>City, State 12345</li>
-              <li>Phone: +1 (555) 123-4567</li>
-              <li>Email: info@company.com</li>
+            <h4 className="font-semibold text-lg mb-4 text-white">Legal</h4>
+            <ul className="space-y-3">
+              <li><a href="#terms" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Terms and condition</a></li>
+              <li><a href="#privacy" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Privacy Policy</a></li>
             </ul>
+          </div>
+
+          {/* Newsletter Signup */}
+          <div>
+            <h4 className="font-semibold text-lg mb-4 text-white">Stay Updated</h4>
+            <p className="text-primary-foreground/70 text-sm mb-4">
+              Get the latest project updates and industry insights.
+            </p>
+            <div className="flex flex-col gap-2">
+              <Input 
+                type="email" 
+                placeholder="Enter your email" 
+                className="bg-background/10 border-primary-foreground/20 text-primary-foreground placeholder:text-primary-foreground/50"
+              />
+              <Button className="bg-primary hover:bg-primary/90 text-white font-semibold">
+                Subscribe
+              </Button>
+            </div>
           </div>
         </div>
 
-        <div className="pt-8 border-t border-primary-foreground/20 text-center text-primary-foreground/70">
-          <p>&copy; {currentYear} Your Company. All rights reserved.</p>
+        {/* Bottom Bar */}
+        <div className="pt-8 border-t border-primary-foreground/10 flex flex-col md:flex-row justify-between items-center gap-4">
+          <p className="text-primary-foreground/60 text-sm">
+            © {currentYear} marvelone3d. All rights reserved.
+          </p>
+          <div className="flex gap-4">
+            <a href="#" className="text-primary-foreground/60 hover:text-primary transition-colors">
+              <Linkedin className="w-5 h-5" />
+            </a>
+            <a href="#" className="text-primary-foreground/60 hover:text-primary transition-colors">
+              <Youtube className="w-5 h-5" />
+            </a>
+            <a href="#" className="text-primary-foreground/60 hover:text-primary transition-colors">
+              <Instagram className="w-5 h-5" />
+            </a>
+          </div>
         </div>
       </div>
     </footer>
