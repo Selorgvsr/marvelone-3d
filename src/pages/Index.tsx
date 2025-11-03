@@ -87,24 +87,54 @@ const Index = () => {
       <Hero />
       
       {/* Our Core Services */}
-      <section id="services" className="py-20 bg-gradient-light">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-              Our Core Services
+      <section id="services" className="relative py-24 bg-gradient-to-br from-background via-accent/5 to-background overflow-hidden">
+        {/* Decorative Elements */}
+        <div className="absolute inset-0 bg-grid-pattern opacity-[0.02]" />
+        <div className="absolute top-20 right-20 w-72 h-72 bg-primary/10 rounded-full blur-3xl" />
+        <div className="absolute bottom-20 left-20 w-96 h-96 bg-accent/10 rounded-full blur-3xl" />
+        
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="text-center mb-20 animate-fade-in">
+            {/* Top Decorative Line */}
+            <div className="flex items-center justify-center gap-3 mb-6">
+              <div className="h-[2px] w-12 bg-gradient-to-r from-transparent via-primary to-primary rounded-full" />
+              <div className="h-2 w-2 rounded-full bg-primary animate-pulse" />
+              <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-primary to-primary rounded-full" />
+            </div>
+            
+            {/* Main Heading with Gradient */}
+            <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 animate-slide-up">
+              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+                Our Core Services
+              </span>
             </h2>
-            <p className="text-muted-foreground max-w-2xl mx-auto">
-              Comprehensive solutions for all your architectural and construction needs
+            
+            {/* Subtitle with Enhanced Styling */}
+            <p className="text-muted-foreground text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
+              Comprehensive solutions for all your architectural and construction needs, 
+              <span className="text-primary font-semibold"> crafted with precision and innovation</span>
             </p>
+            
+            {/* Bottom Accent */}
+            <div className="mt-8 flex justify-center">
+              <div className="h-1 w-24 bg-gradient-primary rounded-full shadow-glow" />
+            </div>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          {/* Services Grid with Stagger Animation */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
             {services.map((service, index) => (
-              <ServiceCard
+              <div 
                 key={index}
-                title={service.title}
-                description={service.description}
-                image={service.image}
-              />
+                className="animate-fade-in"
+                style={{ animationDelay: `${index * 0.1}s` }}
+              >
+                <ServiceCard
+                  title={service.title}
+                  description={service.description}
+                  image={service.image}
+                />
+              </div>
             ))}
           </div>
         </div>
