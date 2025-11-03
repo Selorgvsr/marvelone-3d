@@ -6,38 +6,44 @@ import ProcessTimeline from "@/components/ProcessTimeline";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import ContactForm from "@/components/ContactForm";
 import Footer from "@/components/Footer";
+import printing3d from "@/assets/3d-printing-homes.jpg";
+import residentials from "@/assets/residentials.jpg";
+import midRise from "@/assets/mid-rise.jpg";
+import highRise from "@/assets/high-rise.jpg";
+import smartInteriors from "@/assets/smart-interiors.jpg";
+import organicHomes from "@/assets/organic-homes.jpg";
 
 const Index = () => {
   const services = [
     {
       title: "3D Printing Homes 🏠",
       description: "Step into the future of housing with 3D-printed homes that combine speed, sustainability, and design freedom. Our robotic systems print durable structures in record time, using eco-friendly materials with minimal waste. From concept to creation, we deliver cost-effective, high-precision homes that redefine modern architecture. Future-ready living begins here.",
-      image: "/src/assets/3d-printing-homes.jpg"
+      image: printing3d
     },
     {
       title: "Residentials 🏡",
       description: "Our residential spaces are designed to offer ultimate comfort, elegance, and long-term value. From modern villas to serene apartments, we balance aesthetic beauty with structural integrity. Each project is built using sustainable materials and natural lighting concepts, creating homes that truly feel alive and welcoming.",
-      image: "/src/assets/residentials.jpg"
+      image: residentials
     },
     {
       title: "Mid-Rise Buildings 🏢",
       description: "We create mid-rise structures that merge contemporary design with functional urban living. Our approach emphasizes space optimization, natural ventilation, and sustainability. Each project reflects innovation in structure and design — delivering modern homes that connect communities with style and comfort.",
-      image: "/src/assets/mid-rise.jpg"
+      image: midRise
     },
     {
       title: "High-Rise Buildings 🌆",
       description: "Our high-rise buildings define skylines and elevate lifestyles. Designed for resilience and luxury, they integrate advanced engineering, smart systems, and world-class aesthetics. From energy-efficient designs to panoramic city views, our high-rise projects symbolize excellence, innovation, and timeless beauty.",
-      image: "/src/assets/high-rise.jpg"
+      image: highRise
     },
     {
       title: "Smart Interiors 🛋️",
       description: "Experience living spaces that think for you. Our smart interiors integrate automation, lighting control, and ergonomic design to enhance your comfort. We combine artistic design with technology to create interiors that adapt to your mood and routine — stylish, sustainable, and supremely functional.",
-      image: "/src/assets/smart-interiors.jpg"
+      image: smartInteriors
     },
     {
       title: "Organic Homes 🌿",
       description: "Discover homes that breathe with nature. Built using natural materials, green walls, and energy-efficient systems, our organic homes blend architecture with ecology. They promote wellness, reduce carbon footprint, and create a peaceful, natural living experience. Sustainability meets elegance in every design.",
-      image: "/src/assets/organic-homes.jpg"
+      image: organicHomes
     }
   ];
 
