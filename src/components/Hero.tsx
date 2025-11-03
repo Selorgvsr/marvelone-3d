@@ -1,16 +1,10 @@
 import { Button } from "@/components/ui/button";
 import heroBackground from "@/assets/hero-background.jpg";
-
 const Hero = () => {
-  return (
-    <section className="relative min-h-[600px] flex items-center justify-center overflow-hidden">
+  return <section className="relative min-h-[600px] flex items-center justify-center overflow-hidden">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
-        <img 
-          src={heroBackground} 
-          alt="Modern cityscape" 
-          className="w-full h-full object-cover"
-        />
+        <img src={heroBackground} alt="Modern cityscape" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-b from-[#1e3a8a]/90 via-[#1e3a8a]/80 to-[#0c1e47]/90" />
       </div>
 
@@ -28,13 +22,9 @@ const Hero = () => {
           <Button variant="hero" size="lg">
             Explore Our Work
           </Button>
-          <Button variant="hero-outline" size="lg">
-            Get in Touch
-          </Button>
+          
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default Hero;
