@@ -22,7 +22,7 @@ const ServiceCard = ({ title, description, image }: ServiceCardProps) => {
           <span className="w-2 h-2 rounded-full bg-primary group-hover:shadow-glow transition-shadow duration-300" />
           {title}
         </h3>
-        <p className="text-muted-foreground leading-relaxed text-sm">
+        <p className="text-foreground/90 leading-relaxed text-sm">
           {description}
         </p>
       </CardContent>
