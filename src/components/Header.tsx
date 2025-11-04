@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
 
 const Header = () => {
   const navItems = [
@@ -16,25 +17,40 @@ const Header = () => {
         <div className="flex h-16 items-center justify-between">
           {/* Logo/Brand */}
           <div className="flex items-center">
-            <Button 
-              variant="default" 
-              className="bg-[#2a2a2a] hover:bg-[#3a3a3a] text-white font-medium rounded-md px-6"
-            >
-              marvelone3d
-            </Button>
+            <Link to="/">
+              <Button 
+                variant="default" 
+                className="bg-[#2a2a2a] hover:bg-[#3a3a3a] text-white font-medium rounded-md px-6"
+              >
+                marvelone3d
+              </Button>
+            </Link>
           </div>
 
           {/* Navigation Links */}
           <nav className="hidden md:flex items-center gap-6 lg:gap-8">
-            {navItems.map((item) => (
-              <a
-                key={item}
-                href={`#${item.toLowerCase().replace(/\s+/g, '-')}`}
-                className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors"
-              >
-                {item}
-              </a>
-            ))}
+            {navItems.map((item) => {
+              if (item === "Residential") {
+                return (
+                  <Link
+                    key={item}
+                    to="/residential"
+                    className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors"
+                  >
+                    {item}
+                  </Link>
+                );
+              }
+              return (
+                <a
+                  key={item}
+                  href={`#${item.toLowerCase().replace(/\s+/g, '-')}`}
+                  className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors"
+                >
+                  {item}
+                </a>
+              );
+            })}
           </nav>
 
           {/* Contact Button */}
