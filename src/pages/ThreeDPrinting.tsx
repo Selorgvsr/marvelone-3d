@@ -81,7 +81,7 @@ const ThreeDPrinting = () => {
             ].map((feature, idx) => (
               <div 
                 key={idx}
-                className="bg-card border border-border rounded-2xl p-8 hover:shadow-xl transition-all duration-300 hover:-translate-y-2 animate-fade-in"
+                className="bg-muted/50 border border-border rounded-2xl p-8 hover:shadow-xl transition-all duration-300 hover:-translate-y-2 animate-fade-in"
                 style={{ animationDelay: `${idx * 0.1}s` }}
               >
                 <div className="bg-primary/10 w-16 h-16 rounded-full flex items-center justify-center mb-6">
