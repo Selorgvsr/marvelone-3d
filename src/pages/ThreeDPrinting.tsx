@@ -213,22 +213,26 @@ const ThreeDPrinting = () => {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
             {[
-              { icon: Leaf, title: "Sustainability & Green Materials", color: "text-green-500" },
-              { icon: Clock, title: "10x Faster Build Time", color: "text-blue-500" },
-              { icon: DollarSign, title: "50% Cost Savings", color: "text-emerald-500" },
-              { icon: Brain, title: "AI-Driven Precision", color: "text-purple-500" },
-              { icon: Building, title: "Customizable Architecture", color: "text-orange-500" },
-              { icon: Home, title: "Future-Ready Living", color: "text-cyan-500" }
+              { icon: Leaf, title: "Sustainability & Green Materials", gradient: "from-green-500/20 via-emerald-500/20 to-teal-500/20", iconBg: "bg-green-500/20", iconColor: "text-green-400", glowColor: "group-hover:shadow-green-500/50" },
+              { icon: Clock, title: "10x Faster Build Time", gradient: "from-blue-500/20 via-cyan-500/20 to-sky-500/20", iconBg: "bg-blue-500/20", iconColor: "text-blue-400", glowColor: "group-hover:shadow-blue-500/50" },
+              { icon: DollarSign, title: "50% Cost Savings", gradient: "from-emerald-500/20 via-green-500/20 to-lime-500/20", iconBg: "bg-emerald-500/20", iconColor: "text-emerald-400", glowColor: "group-hover:shadow-emerald-500/50" },
+              { icon: Brain, title: "AI-Driven Precision", gradient: "from-purple-500/20 via-violet-500/20 to-fuchsia-500/20", iconBg: "bg-purple-500/20", iconColor: "text-purple-400", glowColor: "group-hover:shadow-purple-500/50" },
+              { icon: Building, title: "Customizable Architecture", gradient: "from-orange-500/20 via-amber-500/20 to-yellow-500/20", iconBg: "bg-orange-500/20", iconColor: "text-orange-400", glowColor: "group-hover:shadow-orange-500/50" },
+              { icon: Home, title: "Future-Ready Living", gradient: "from-cyan-500/20 via-teal-500/20 to-blue-500/20", iconBg: "bg-cyan-500/20", iconColor: "text-cyan-400", glowColor: "group-hover:shadow-cyan-500/50" }
             ].map((feature, idx) => (
               <div 
                 key={idx}
-                className="bg-card border border-border rounded-2xl p-8 text-center hover:shadow-xl transition-all duration-300 hover:-translate-y-2 animate-fade-in"
+                className={`group relative overflow-hidden rounded-3xl p-8 text-center transition-all duration-500 hover:-translate-y-3 animate-fade-in backdrop-blur-sm border border-border/50 bg-gradient-to-br ${feature.gradient} hover:border-primary/30 ${feature.glowColor} hover:shadow-2xl`}
                 style={{ animationDelay: `${idx * 0.1}s` }}
               >
-                <div className="bg-primary/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
-                  <feature.icon className={`w-10 h-10 ${feature.color}`} />
+                <div className="absolute inset-0 bg-gradient-to-br from-background/80 via-background/60 to-background/80 backdrop-blur-xl" />
+                <div className="relative z-10">
+                  <div className={`${feature.iconBg} w-24 h-24 rounded-2xl flex items-center justify-center mx-auto mb-6 transform group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg`}>
+                    <feature.icon className={`w-12 h-12 ${feature.iconColor} transition-transform duration-500 group-hover:scale-110`} />
+                  </div>
+                  <h3 className="text-xl font-bold text-foreground group-hover:text-primary transition-colors duration-300">{feature.title}</h3>
+                  <div className="mt-4 h-1 w-16 bg-gradient-to-r from-transparent via-primary to-transparent mx-auto opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 </div>
-                <h3 className="text-xl font-bold">{feature.title}</h3>
               </div>
             ))}
           </div>
