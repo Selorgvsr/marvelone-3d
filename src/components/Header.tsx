@@ -30,6 +30,17 @@ const Header = () => {
           {/* Navigation Links */}
           <nav className="hidden md:flex items-center gap-6 lg:gap-8">
             {navItems.map((item) => {
+              if (item === "3D Printing Home") {
+                return (
+                  <Link
+                    key={item}
+                    to="/3d-printing-home"
+                    className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors"
+                  >
+                    {item}
+                  </Link>
+                );
+              }
               if (item === "Residential") {
                 return (
                   <Link
