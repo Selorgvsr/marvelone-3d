@@ -10,7 +10,9 @@ import smartInterior from "@/assets/smart-interior.jpg";
 import apartmentExterior from "@/assets/apartment-exterior.jpg";
 import familyHome from "@/assets/family-home.jpg";
 import smartAutomation from "@/assets/smart-automation.jpg";
-import { Home, Leaf, Building2, Lightbulb, Heart, Shield } from "lucide-react";
+import foundationConcrete from "@/assets/foundation-concrete.jpg";
+import foundationTesting from "@/assets/foundation-testing.jpg";
+import { Home, Leaf, Building2, Lightbulb, Heart, Shield, HardHat, Gauge, CheckCircle, Layers, Settings, TreePine } from "lucide-react";
 
 const Residential = () => {
   return (
@@ -253,6 +255,161 @@ const Residential = () => {
                     <Shield className="w-8 h-8 text-primary mb-2" />
                     <p className="font-semibold text-foreground">Security</p>
                     <p className="text-sm text-muted-foreground">24/7 protection</p>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Traditional Construction Section */}
+      <section className="py-24 bg-gradient-to-br from-primary/5 via-accent/10 to-background">
+        <div className="container mx-auto px-4">
+          {/* Section Header */}
+          <div className="text-center mb-16 animate-fade-in">
+            <div className="flex items-center justify-center gap-3 mb-6">
+              <div className="h-[2px] w-12 bg-gradient-to-r from-transparent via-accent to-accent rounded-full" />
+              <HardHat className="w-7 h-7 text-accent" />
+              <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-accent to-accent rounded-full" />
+            </div>
+            <h2 className="text-4xl md:text-5xl font-bold mb-4">
+              <span className="bg-gradient-to-r from-accent via-primary to-accent bg-clip-text text-transparent">
+                Traditional Construction Excellence
+              </span>
+            </h2>
+            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
+              Building timeless homes with proven methods and modern engineering precision
+            </p>
+          </div>
+
+          {/* Trusted Foundations for Timeless Homes */}
+          <div className="grid md:grid-cols-2 gap-12 items-center mb-24">
+            <div className="space-y-6 animate-fade-in">
+              <div className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-accent/20 to-primary/20 rounded-full mb-4">
+                <Layers className="w-5 h-5 text-accent" />
+                <span className="text-sm font-semibold text-foreground">Trusted Foundations</span>
+              </div>
+              <h3 className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-foreground to-foreground/70 bg-clip-text text-transparent">
+                Trusted Foundations for Timeless Homes
+              </h3>
+              <p className="text-muted-foreground leading-relaxed text-lg">
+                Our traditional construction approach masterfully blends time-honored craftsmanship with cutting-edge engineering principles. Each foundation is meticulously engineered to provide exceptional durability, ensuring your home stands strong for generations to come.
+              </p>
+              <p className="text-muted-foreground leading-relaxed">
+                We employ proven foundation methods—from reinforced concrete slabs to deep pile systems—carefully selected based on comprehensive soil analysis and structural requirements. This precision ensures optimal load distribution, superior stability, and long-lasting structural integrity.
+              </p>
+              <p className="text-muted-foreground leading-relaxed">
+                Safety is paramount in our construction philosophy. Every foundation undergoes rigorous quality testing and adheres to international building standards. Our experienced engineers monitor each phase, from excavation to final curing, ensuring architectural charm meets modern safety requirements.
+              </p>
+              <p className="text-muted-foreground leading-relaxed">
+                By combining traditional techniques with advanced structural calculations, we create foundations that adapt seamlessly to various soil conditions while maintaining environmental balance. The result is a reliable base that supports not just your home, but your family's future.
+              </p>
+              
+              {/* Efficiency Metrics */}
+              <div className="grid grid-cols-2 gap-4 pt-6">
+                <Card className="border-2 border-accent/30 bg-gradient-to-br from-accent/10 via-card to-card hover:shadow-xl transition-all duration-300">
+                  <CardContent className="p-5">
+                    <div className="flex items-center gap-3 mb-3">
+                      <div className="p-2 bg-accent/20 rounded-lg">
+                        <Gauge className="w-6 h-6 text-accent" />
+                      </div>
+                      <span className="text-sm font-semibold text-muted-foreground">Efficiency Rating</span>
+                    </div>
+                    <div className="flex items-baseline gap-2">
+                      <span className="text-4xl font-bold text-accent">95%</span>
+                      <span className="text-sm text-muted-foreground">Structural Integrity</span>
+                    </div>
+                  </CardContent>
+                </Card>
+                
+                <Card className="border-2 border-primary/30 bg-gradient-to-br from-primary/10 via-card to-card hover:shadow-xl transition-all duration-300">
+                  <CardContent className="p-5">
+                    <div className="flex items-center gap-3 mb-3">
+                      <div className="p-2 bg-primary/20 rounded-lg">
+                        <CheckCircle className="w-6 h-6 text-primary" />
+                      </div>
+                      <span className="text-sm font-semibold text-muted-foreground">Key Advantages</span>
+                    </div>
+                    <div className="flex items-baseline gap-2">
+                      <span className="text-4xl font-bold text-primary">50+</span>
+                      <span className="text-sm text-muted-foreground">Years Durability</span>
+                    </div>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+
+            <div className="relative group animate-fade-in" style={{ animationDelay: "0.2s" }}>
+              <div className="absolute -inset-4 bg-gradient-to-r from-accent/20 via-primary/20 to-accent/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-500 opacity-60" />
+              <img 
+                src={foundationConcrete} 
+                alt="Reinforced Foundation Construction" 
+                className="relative w-full h-[550px] object-cover rounded-2xl shadow-2xl group-hover:scale-[1.02] transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-accent/30 via-transparent to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+            </div>
+          </div>
+
+          {/* Foundation Selection Guide */}
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="relative group animate-fade-in order-2 md:order-1">
+              <div className="absolute -inset-4 bg-gradient-to-r from-primary/20 via-accent/20 to-primary/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-500 opacity-60" />
+              <img 
+                src={foundationTesting} 
+                alt="Foundation Site Testing" 
+                className="relative w-full h-[550px] object-cover rounded-2xl shadow-2xl group-hover:scale-[1.02] transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-primary/30 via-transparent to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+            </div>
+
+            <div className="space-y-6 animate-fade-in order-1 md:order-2" style={{ animationDelay: "0.2s" }}>
+              <div className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-primary/20 to-accent/20 rounded-full mb-4">
+                <Settings className="w-5 h-5 text-primary" />
+                <span className="text-sm font-semibold text-foreground">Engineering Precision</span>
+              </div>
+              <h3 className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-foreground to-foreground/70 bg-clip-text text-transparent">
+                Foundation Selection Guide
+              </h3>
+              <p className="text-muted-foreground leading-relaxed text-lg">
+                Selecting the right foundation is a sophisticated engineering decision that considers multiple critical factors. Soil composition, bearing capacity, and moisture content play decisive roles in determining whether a shallow slab, deep pile, or isolated footing system is optimal for your project.
+              </p>
+              <p className="text-muted-foreground leading-relaxed">
+                Our engineering team conducts comprehensive geotechnical surveys and soil testing to analyze load requirements and structural height specifications. This data-driven approach ensures that foundation depth, reinforcement density, and material selection are precisely calibrated for maximum performance and longevity.
+              </p>
+              <p className="text-muted-foreground leading-relaxed">
+                For challenging terrain or multi-story structures, we implement advanced pile foundation systems that transfer loads deep into stable soil strata. Conversely, for favorable conditions, isolated pad foundations offer cost-effective solutions while maintaining structural excellence and seismic resilience.
+              </p>
+              <p className="text-muted-foreground leading-relaxed">
+                We prioritize sustainability through material optimization and energy-efficient construction methods. Our foundation designs minimize excavation, reduce concrete waste, and incorporate eco-friendly additives that enhance strength while lowering environmental impact. Every project balances structural integrity with ecological responsibility.
+              </p>
+
+              {/* Feature Cards */}
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-4 pt-6">
+                <Card className="group border-accent/40 bg-gradient-to-br from-accent/5 to-card hover:shadow-lg hover:scale-105 transition-all duration-300">
+                  <CardContent className="p-4 text-center">
+                    <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-accent/20 mb-3 group-hover:bg-accent/30 transition-colors">
+                      <Shield className="w-6 h-6 text-accent" />
+                    </div>
+                    <p className="font-semibold text-sm text-foreground">Safety First</p>
+                  </CardContent>
+                </Card>
+
+                <Card className="group border-primary/40 bg-gradient-to-br from-primary/5 to-card hover:shadow-lg hover:scale-105 transition-all duration-300">
+                  <CardContent className="p-4 text-center">
+                    <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-primary/20 mb-3 group-hover:bg-primary/30 transition-colors">
+                      <Layers className="w-6 h-6 text-primary" />
+                    </div>
+                    <p className="font-semibold text-sm text-foreground">Soil Analysis</p>
+                  </CardContent>
+                </Card>
+
+                <Card className="group border-accent/40 bg-gradient-to-br from-accent/5 to-card hover:shadow-lg hover:scale-105 transition-all duration-300">
+                  <CardContent className="p-4 text-center">
+                    <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-accent/20 mb-3 group-hover:bg-accent/30 transition-colors">
+                      <TreePine className="w-6 h-6 text-accent" />
+                    </div>
+                    <p className="font-semibold text-sm text-foreground">Eco-Friendly</p>
                   </CardContent>
                 </Card>
               </div>
