@@ -429,18 +429,76 @@ const Residential = () => {
               <h3 className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-foreground to-foreground/70 bg-clip-text text-transparent">
                 Foundation Selection Guide
               </h3>
-              <p className="text-muted-foreground leading-relaxed text-lg">
-                Selecting the right foundation is a sophisticated engineering decision that considers multiple critical factors. Soil composition, bearing capacity, and moisture content play decisive roles in determining whether a shallow slab, deep pile, or isolated footing system is optimal for your project.
+              <p className="text-muted-foreground leading-relaxed text-lg mb-6">
+                Data-driven engineering decisions for optimal foundation performance and longevity
               </p>
-              <p className="text-muted-foreground leading-relaxed">
-                Our engineering team conducts comprehensive geotechnical surveys and soil testing to analyze load requirements and structural height specifications. This data-driven approach ensures that foundation depth, reinforcement density, and material selection are precisely calibrated for maximum performance and longevity.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-                For challenging terrain or multi-story structures, we implement advanced pile foundation systems that transfer loads deep into stable soil strata. Conversely, for favorable conditions, isolated pad foundations offer cost-effective solutions while maintaining structural excellence and seismic resilience.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-                We prioritize sustainability through material optimization and energy-efficient construction methods. Our foundation designs minimize excavation, reduce concrete waste, and incorporate eco-friendly additives that enhance strength while lowering environmental impact. Every project balances structural integrity with ecological responsibility.
-              </p>
+
+              {/* Key Engineering Features */}
+              <div className="grid md:grid-cols-2 gap-4">
+                <Card className="group border-primary/40 bg-gradient-to-br from-primary/10 via-card to-card hover:shadow-xl hover:scale-105 transition-all duration-300">
+                  <CardContent className="p-5">
+                    <div className="flex items-start gap-3">
+                      <div className="p-2.5 bg-primary/20 rounded-lg group-hover:bg-primary/30 transition-colors mt-1">
+                        <Layers className="w-5 h-5 text-primary" />
+                      </div>
+                      <div>
+                        <h4 className="font-bold text-foreground mb-2">Comprehensive Soil Analysis</h4>
+                        <p className="text-sm text-muted-foreground leading-relaxed">
+                          Geotechnical surveys analyze soil composition, bearing capacity, and moisture content
+                        </p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="group border-accent/40 bg-gradient-to-br from-accent/10 via-card to-card hover:shadow-xl hover:scale-105 transition-all duration-300">
+                  <CardContent className="p-5">
+                    <div className="flex items-start gap-3">
+                      <div className="p-2.5 bg-accent/20 rounded-lg group-hover:bg-accent/30 transition-colors mt-1">
+                        <Settings className="w-5 h-5 text-accent" />
+                      </div>
+                      <div>
+                        <h4 className="font-bold text-foreground mb-2">Precision Calibration</h4>
+                        <p className="text-sm text-muted-foreground leading-relaxed">
+                          Foundation depth and reinforcement precisely matched to load requirements
+                        </p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="group border-accent/40 bg-gradient-to-br from-accent/10 via-card to-card hover:shadow-xl hover:scale-105 transition-all duration-300">
+                  <CardContent className="p-5">
+                    <div className="flex items-start gap-3">
+                      <div className="p-2.5 bg-accent/20 rounded-lg group-hover:bg-accent/30 transition-colors mt-1">
+                        <HardHat className="w-5 h-5 text-accent" />
+                      </div>
+                      <div>
+                        <h4 className="font-bold text-foreground mb-2">Advanced Pile Systems</h4>
+                        <p className="text-sm text-muted-foreground leading-relaxed">
+                          Deep foundations for challenging terrain and multi-story structures
+                        </p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="group border-primary/40 bg-gradient-to-br from-primary/10 via-card to-card hover:shadow-xl hover:scale-105 transition-all duration-300">
+                  <CardContent className="p-5">
+                    <div className="flex items-start gap-3">
+                      <div className="p-2.5 bg-primary/20 rounded-lg group-hover:bg-primary/30 transition-colors mt-1">
+                        <TreePine className="w-5 h-5 text-primary" />
+                      </div>
+                      <div>
+                        <h4 className="font-bold text-foreground mb-2">Sustainable Construction</h4>
+                        <p className="text-sm text-muted-foreground leading-relaxed">
+                          Eco-friendly materials and methods that minimize environmental impact
+                        </p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              </div>
 
               {/* Feature Cards */}
               <div className="grid grid-cols-2 md:grid-cols-3 gap-4 pt-6">
