@@ -55,7 +55,11 @@ const ThreeDPrinting = () => {
       <section className="py-20 bg-gradient-to-b from-background to-primary/5">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16 animate-fade-in">
-            <h2 className="text-4xl md:text-5xl font-bold mb-6">Smart. Sustainable. Seamless.</h2>
+            <h2 className="text-4xl md:text-5xl font-bold mb-4">
+              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+                Smart. Sustainable. Seamless.
+              </span>
+            </h2>
             <p className="text-xl text-foreground/80 max-w-3xl mx-auto leading-relaxed">
               Our 3D printing homes combine AI automation, robotics, and sustainable materials to build stronger, 
               more affordable housing. Every layer is optimized for precision, energy efficiency, and design flexibility.
