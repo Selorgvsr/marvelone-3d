@@ -293,18 +293,76 @@ const Residential = () => {
               <h3 className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-foreground to-foreground/70 bg-clip-text text-transparent">
                 Trusted Foundations for Timeless Homes
               </h3>
-              <p className="text-muted-foreground leading-relaxed text-lg">
-                Our traditional construction approach masterfully blends time-honored craftsmanship with cutting-edge engineering principles. Each foundation is meticulously engineered to provide exceptional durability, ensuring your home stands strong for generations to come.
+              <p className="text-muted-foreground leading-relaxed text-lg mb-6">
+                Masterfully blending time-honored craftsmanship with cutting-edge engineering for exceptional durability
               </p>
-              <p className="text-muted-foreground leading-relaxed">
-                We employ proven foundation methods—from reinforced concrete slabs to deep pile systems—carefully selected based on comprehensive soil analysis and structural requirements. This precision ensures optimal load distribution, superior stability, and long-lasting structural integrity.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-                Safety is paramount in our construction philosophy. Every foundation undergoes rigorous quality testing and adheres to international building standards. Our experienced engineers monitor each phase, from excavation to final curing, ensuring architectural charm meets modern safety requirements.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-                By combining traditional techniques with advanced structural calculations, we create foundations that adapt seamlessly to various soil conditions while maintaining environmental balance. The result is a reliable base that supports not just your home, but your family's future.
-              </p>
+
+              {/* Key Features Grid */}
+              <div className="grid md:grid-cols-2 gap-4">
+                <Card className="group border-accent/40 bg-gradient-to-br from-accent/10 via-card to-card hover:shadow-xl hover:scale-105 transition-all duration-300">
+                  <CardContent className="p-5">
+                    <div className="flex items-start gap-3">
+                      <div className="p-2.5 bg-accent/20 rounded-lg group-hover:bg-accent/30 transition-colors mt-1">
+                        <Layers className="w-5 h-5 text-accent" />
+                      </div>
+                      <div>
+                        <h4 className="font-bold text-foreground mb-2">Proven Foundation Methods</h4>
+                        <p className="text-sm text-muted-foreground leading-relaxed">
+                          Reinforced concrete slabs to deep pile systems based on comprehensive soil analysis
+                        </p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="group border-primary/40 bg-gradient-to-br from-primary/10 via-card to-card hover:shadow-xl hover:scale-105 transition-all duration-300">
+                  <CardContent className="p-5">
+                    <div className="flex items-start gap-3">
+                      <div className="p-2.5 bg-primary/20 rounded-lg group-hover:bg-primary/30 transition-colors mt-1">
+                        <Shield className="w-5 h-5 text-primary" />
+                      </div>
+                      <div>
+                        <h4 className="font-bold text-foreground mb-2">Rigorous Safety Standards</h4>
+                        <p className="text-sm text-muted-foreground leading-relaxed">
+                          International building codes with quality testing at every construction phase
+                        </p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="group border-accent/40 bg-gradient-to-br from-accent/10 via-card to-card hover:shadow-xl hover:scale-105 transition-all duration-300">
+                  <CardContent className="p-5">
+                    <div className="flex items-start gap-3">
+                      <div className="p-2.5 bg-accent/20 rounded-lg group-hover:bg-accent/30 transition-colors mt-1">
+                        <Settings className="w-5 h-5 text-accent" />
+                      </div>
+                      <div>
+                        <h4 className="font-bold text-foreground mb-2">Advanced Engineering</h4>
+                        <p className="text-sm text-muted-foreground leading-relaxed">
+                          Optimal load distribution and superior stability through precise calculations
+                        </p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="group border-primary/40 bg-gradient-to-br from-primary/10 via-card to-card hover:shadow-xl hover:scale-105 transition-all duration-300">
+                  <CardContent className="p-5">
+                    <div className="flex items-start gap-3">
+                      <div className="p-2.5 bg-primary/20 rounded-lg group-hover:bg-primary/30 transition-colors mt-1">
+                        <TreePine className="w-5 h-5 text-primary" />
+                      </div>
+                      <div>
+                        <h4 className="font-bold text-foreground mb-2">Environmental Balance</h4>
+                        <p className="text-sm text-muted-foreground leading-relaxed">
+                          Adapts to various soil conditions while maintaining ecological harmony
+                        </p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              </div>
               
               {/* Efficiency Metrics */}
               <div className="grid grid-cols-2 gap-4 pt-6">
