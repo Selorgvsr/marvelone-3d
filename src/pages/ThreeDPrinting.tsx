@@ -57,7 +57,7 @@ const ThreeDPrinting = () => {
           <div className="text-center mb-16 animate-fade-in">
             <h2 className="text-4xl md:text-5xl font-bold mb-4">
               <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
-                Smart. Sustainable. Seamless.
+                Printed by Robots. Perfected by Design.
               </span>
             </h2>
             <p className="text-xl text-foreground/80 max-w-3xl mx-auto leading-relaxed">
