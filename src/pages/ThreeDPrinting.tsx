@@ -280,7 +280,7 @@ const ThreeDPrinting = () => {
               desc: "Robotic arms execute automated building"
             }, {
               num: "04",
-              title: "Finishing Touches",
+              title: "Smart Living Unveiled",
               desc: "Smart interiors and final inspection"
             }].map((stage, idx) => <div key={idx} className="relative animate-fade-in" style={{
               animationDelay: `${idx * 0.1}s`
