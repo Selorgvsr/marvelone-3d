@@ -425,37 +425,82 @@ const MidRise = () => {
             ))}
           </div>
 
-          <Card className="p-8 bg-gradient-to-br from-card via-accent/10 to-primary/10 border-2 animate-fade-in">
-            <div className="grid md:grid-cols-2 gap-8">
-              <div>
-                <h3 className="text-2xl font-bold mb-4 text-foreground">Lifestyle Amenities</h3>
-                <p className="text-muted-foreground mb-4">
-                  Our mid-rise developments redefine urban living with thoughtfully curated amenities that cater to modern 
-                  lifestyles. Rooftop gardens and green terraces provide serene outdoor spaces where residents can relax, 
-                  socialize, and enjoy stunning city views. These spaces feature sustainable landscaping, comfortable seating 
-                  areas, and often include outdoor kitchens and entertainment zones perfect for gatherings.
-                </p>
-                <p className="text-muted-foreground mb-4">
-                  Smart home technology is seamlessly integrated into every residence, offering residents complete control 
-                  over lighting, climate, security, and entertainment systems through intuitive mobile apps. Voice-activated 
-                  controls, automated blinds, and energy monitoring systems provide convenience while optimizing energy 
-                  efficiency and reducing utility costs.
-                </p>
+          <Card className="p-10 bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-2 border-primary/30 shadow-2xl animate-fade-in relative overflow-hidden">
+            <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-accent/5"></div>
+            <div className="absolute top-0 right-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
+            <div className="absolute bottom-0 left-0 w-96 h-96 bg-accent/10 rounded-full blur-3xl"></div>
+            
+            <div className="relative z-10">
+              <div className="flex items-center gap-4 mb-6">
+                <div className="inline-block px-4 py-2 bg-primary/20 rounded-full border border-primary/30">
+                  <span className="text-primary font-semibold text-sm">Premium Living</span>
+                </div>
+                <div className="flex-1 h-px bg-gradient-to-r from-primary/50 to-transparent"></div>
               </div>
-              <div>
-                <h3 className="text-2xl font-bold mb-4 text-foreground">Modern Interior Design</h3>
-                <p className="text-muted-foreground mb-4">
-                  Interior spaces feature open-concept layouts with floor-to-ceiling windows that maximize natural light 
-                  and create a sense of spaciousness. Premium finishes include engineered hardwood floors, quartz countertops, 
-                  designer fixtures, and custom cabinetry that blend aesthetic appeal with functional durability. Neutral 
-                  color palettes provide a sophisticated backdrop for personalization.
-                </p>
-                <p className="text-muted-foreground">
-                  Each building includes modern amenities such as state-of-the-art fitness centers, co-working spaces, 
-                  resident lounges, and secure package rooms. Energy-efficient HVAC systems maintain optimal comfort while 
-                  triple-glazed windows provide superior insulation and noise reduction, creating tranquil living environments 
-                  in the heart of the city. Dedicated storage and convenient parking complete the exceptional living experience.
-                </p>
+              
+              <div className="grid md:grid-cols-2 gap-10">
+                <div className="space-y-6">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-10 h-1 bg-gradient-to-r from-accent to-primary rounded-full"></div>
+                    <h3 className="text-2xl font-bold text-white">Lifestyle Amenities</h3>
+                  </div>
+                  
+                  <div className="space-y-4">
+                    <div className="flex items-start gap-3">
+                      <div className="w-2 h-2 rounded-full bg-accent mt-2 flex-shrink-0"></div>
+                      <p className="text-slate-200 leading-relaxed text-base">
+                        Our mid-rise developments redefine urban living with thoughtfully curated amenities that cater to modern 
+                        lifestyles. Rooftop gardens and green terraces provide serene outdoor spaces where residents can relax, 
+                        socialize, and enjoy stunning city views. These spaces feature sustainable landscaping, comfortable seating 
+                        areas, and often include outdoor kitchens and entertainment zones perfect for gatherings.
+                      </p>
+                    </div>
+                    
+                    <div className="flex items-start gap-3">
+                      <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                      <p className="text-slate-200 leading-relaxed text-base">
+                        Smart home technology is seamlessly integrated into every residence, offering residents complete control 
+                        over lighting, climate, security, and entertainment systems through intuitive mobile apps. Voice-activated 
+                        controls, automated blinds, and energy monitoring systems provide convenience while optimizing energy 
+                        efficiency and reducing utility costs.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                
+                <div className="space-y-6">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-10 h-1 bg-gradient-to-r from-primary to-accent rounded-full"></div>
+                    <h3 className="text-2xl font-bold text-white">Modern Interior Design</h3>
+                  </div>
+                  
+                  <div className="space-y-4">
+                    <div className="flex items-start gap-3">
+                      <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                      <p className="text-slate-200 leading-relaxed text-base">
+                        Interior spaces feature open-concept layouts with floor-to-ceiling windows that maximize natural light 
+                        and create a sense of spaciousness. Premium finishes include engineered hardwood floors, quartz countertops, 
+                        designer fixtures, and custom cabinetry that blend aesthetic appeal with functional durability. Neutral 
+                        color palettes provide a sophisticated backdrop for personalization.
+                      </p>
+                    </div>
+                    
+                    <div className="flex items-start gap-3">
+                      <div className="w-2 h-2 rounded-full bg-accent mt-2 flex-shrink-0"></div>
+                      <p className="text-slate-200 leading-relaxed text-base">
+                        Each building includes modern amenities such as state-of-the-art fitness centers, co-working spaces, 
+                        resident lounges, and secure package rooms. Energy-efficient HVAC systems maintain optimal comfort while 
+                        triple-glazed windows provide superior insulation and noise reduction, creating tranquil living environments 
+                        in the heart of the city. Dedicated storage and convenient parking complete the exceptional living experience.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="flex items-center gap-4 mt-8 pt-6 border-t border-white/10">
+                <div className="w-16 h-1 bg-gradient-to-r from-primary via-accent to-primary rounded-full"></div>
+                <span className="text-white/90 font-semibold text-sm">Luxury Urban Living Redefined</span>
               </div>
             </div>
           </Card>
