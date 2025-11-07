@@ -52,6 +52,17 @@ const Header = () => {
                   </Link>
                 );
               }
+              if (item === "Mid-rise") {
+                return (
+                  <Link
+                    key={item}
+                    to="/mid-rise"
+                    className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors"
+                  >
+                    {item}
+                  </Link>
+                );
+              }
               return (
                 <a
                   key={item}
