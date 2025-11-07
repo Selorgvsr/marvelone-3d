@@ -1,0 +1,790 @@
+import { Building2, Clock, Shield, TrendingUp, Check, Zap, Leaf, Award, Users, LineChart } from "lucide-react";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import ContactForm from "@/components/ContactForm";
+import { Card, CardContent } from "@/components/ui/card";
+import { Progress } from "@/components/ui/progress";
+import { Button } from "@/components/ui/button";
+import highRiseImage from "@/assets/high-rise.jpg";
+import midRiseImage from "@/assets/mid-rise.jpg";
+import apartmentExterior from "@/assets/apartment-exterior.jpg";
+import foundationConcrete from "@/assets/foundation-concrete.jpg";
+import foundationTesting from "@/assets/foundation-testing.jpg";
+import printingProcess from "@/assets/printing-process.jpg";
+
+const HighRise = () => {
+  return (
+    <div className="min-h-screen bg-background">
+      <Header />
+      
+      {/* Hero Section */}
+      <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-br from-[hsl(217,91%,25%)] via-[hsl(210,100%,18%)] to-[hsl(210,100%,12%)]">
+          <img 
+            src={highRiseImage} 
+            alt="High-rise construction" 
+            className="w-full h-full object-cover opacity-30"
+          />
+        </div>
+        <div className="relative z-10 text-center text-white px-4 max-w-4xl mx-auto animate-fade-in">
+          <h1 className="text-6xl font-bold mb-4">
+            Reaching <br />New Heights
+          </h1>
+          <h2 className="text-5xl font-bold mb-6">
+            In Urban <br />
+            <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+              Architecture
+            </span>
+          </h2>
+          <p className="text-xl mb-8 text-slate-200 max-w-2xl mx-auto leading-relaxed">
+            Pioneering next-generation skyscrapers with cutting-edge technology, sustainable design, and unmatched precision engineering for urban development.
+          </p>
+          <div className="flex gap-4 justify-center flex-wrap">
+            <Button size="lg" className="bg-primary hover:bg-primary/90 text-white shadow-glow">
+              Learn More
+            </Button>
+            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
+              View Projects
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Cutting-Edge Construction Solutions */}
+      <section className="py-20 px-4 bg-gradient-to-b from-muted/30 to-background">
+        <div className="container mx-auto max-w-7xl">
+          <div className="text-center mb-12 animate-fade-in">
+            <span className="text-primary font-semibold uppercase tracking-wider">Our Expertise</span>
+            <h2 className="text-4xl font-bold mt-2 mb-4">Cutting-Edge Construction Solutions</h2>
+            <p className="text-muted-foreground max-w-3xl mx-auto text-lg">
+              Leveraging advanced technologies and innovative methodologies to deliver exceptional high-rise structures that redefine urban skylines with precision and sustainability.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {/* Card 1: Next-Gen Tech */}
+            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-primary/20 hover:border-primary/50">
+              <div className="aspect-video overflow-hidden">
+                <img 
+                  src={highRiseImage} 
+                  alt="High-rise building" 
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                />
+              </div>
+              <CardContent className="p-6">
+                <div className="flex items-center gap-2 mb-3">
+                  <div className="p-2 bg-gradient-to-br from-primary to-accent rounded-lg">
+                    <Zap className="w-5 h-5 text-white" />
+                  </div>
+                  <h3 className="text-xl font-bold">Next-Gen Tech</h3>
+                </div>
+                <p className="text-muted-foreground mb-4 leading-relaxed">
+                  Implementing AI-driven planning systems, drone surveying technology, and IoT-enabled smart construction management to optimize every phase of high-rise development. Our advanced modeling ensures structural integrity while reducing construction timelines by up to 30%.
+                </p>
+                <div className="space-y-2">
+                  <div className="flex items-center justify-between text-sm">
+                    <span className="text-muted-foreground">AI Integration</span>
+                    <span className="font-semibold text-primary">95%</span>
+                  </div>
+                  <Progress value={95} className="h-2" />
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Card 2: Modular Systems */}
+            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-secondary/20 hover:border-secondary/50">
+              <div className="aspect-video overflow-hidden">
+                <img 
+                  src={midRiseImage} 
+                  alt="Modular construction" 
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                />
+              </div>
+              <CardContent className="p-6">
+                <div className="flex items-center gap-2 mb-3">
+                  <div className="p-2 bg-gradient-to-br from-secondary to-primary rounded-lg">
+                    <Building2 className="w-5 h-5 text-white" />
+                  </div>
+                  <h3 className="text-xl font-bold">Modular Systems</h3>
+                </div>
+                <p className="text-muted-foreground mb-4 leading-relaxed">
+                  Revolutionizing skyscraper construction through prefabricated modular components manufactured with precision engineering. Our systematic approach enables faster assembly, superior quality control, and minimal on-site waste, delivering projects 40% faster than traditional methods.
+                </p>
+                <div className="space-y-2">
+                  <div className="flex items-center justify-between text-sm">
+                    <span className="text-muted-foreground">Efficiency Gain</span>
+                    <span className="font-semibold text-secondary">92%</span>
+                  </div>
+                  <Progress value={92} className="h-2 bg-secondary/20" />
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Card 3: Smart Materials */}
+            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-accent/20 hover:border-accent/50">
+              <div className="aspect-video overflow-hidden">
+                <img 
+                  src={apartmentExterior} 
+                  alt="Modern materials" 
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                />
+              </div>
+              <CardContent className="p-6">
+                <div className="flex items-center gap-2 mb-3">
+                  <div className="p-2 bg-gradient-to-br from-accent to-primary rounded-lg">
+                    <Shield className="w-5 h-5 text-white" />
+                  </div>
+                  <h3 className="text-xl font-bold">Smart Materials</h3>
+                </div>
+                <p className="text-muted-foreground mb-4 leading-relaxed">
+                  Utilizing high-performance concrete blends, ultra-strong steel alloys, and self-healing materials that adapt to environmental conditions. Our innovative material science ensures structures withstand extreme weather, seismic activities, and time while maintaining aesthetic excellence.
+                </p>
+                <div className="space-y-2">
+                  <div className="flex items-center justify-between text-sm">
+                    <span className="text-muted-foreground">Durability Index</span>
+                    <span className="font-semibold text-accent">98%</span>
+                  </div>
+                  <Progress value={98} className="h-2 bg-accent/20" />
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Card 4: Steel Innovation */}
+            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-primary/20 hover:border-primary/50">
+              <div className="aspect-video overflow-hidden">
+                <img 
+                  src={foundationConcrete} 
+                  alt="Steel framework" 
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                />
+              </div>
+              <CardContent className="p-6">
+                <div className="flex items-center gap-2 mb-3">
+                  <div className="p-2 bg-gradient-to-br from-primary to-secondary rounded-lg">
+                    <Award className="w-5 h-5 text-white" />
+                  </div>
+                  <h3 className="text-xl font-bold">Steel Innovation</h3>
+                </div>
+                <p className="text-muted-foreground mb-4 leading-relaxed">
+                  Deploying advanced steel framework engineering with optimized load distribution, seismic resistance, and lightweight high-strength alloys. Our structural systems incorporate cutting-edge welding techniques and precision fabrication for unparalleled safety and longevity.
+                </p>
+                <div className="space-y-2">
+                  <div className="flex items-center justify-between text-sm">
+                    <span className="text-muted-foreground">Structural Safety</span>
+                    <span className="font-semibold text-primary">99%</span>
+                  </div>
+                  <Progress value={99} className="h-2" />
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Card 5: Glass Façades */}
+            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-secondary/20 hover:border-secondary/50">
+              <div className="aspect-video overflow-hidden">
+                <img 
+                  src={foundationTesting} 
+                  alt="Glass technology" 
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                />
+              </div>
+              <CardContent className="p-6">
+                <div className="flex items-center gap-2 mb-3">
+                  <div className="p-2 bg-gradient-to-br from-secondary to-accent rounded-lg">
+                    <TrendingUp className="w-5 h-5 text-white" />
+                  </div>
+                  <h3 className="text-xl font-bold">Glass Façades</h3>
+                </div>
+                <p className="text-muted-foreground mb-4 leading-relaxed">
+                  Engineering energy-efficient glass curtain walls with triple-glazing technology, solar heat rejection, and dynamic tinting systems. Our façade solutions maximize natural light, reduce energy consumption by 45%, and create stunning architectural statements.
+                </p>
+                <div className="space-y-2">
+                  <div className="flex items-center justify-between text-sm">
+                    <span className="text-muted-foreground">Energy Efficiency</span>
+                    <span className="font-semibold text-secondary">94%</span>
+                  </div>
+                  <Progress value={94} className="h-2 bg-secondary/20" />
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Card 6: Digital Surveying */}
+            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-accent/20 hover:border-accent/50">
+              <div className="aspect-video overflow-hidden">
+                <img 
+                  src={printingProcess} 
+                  alt="Digital surveying" 
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                />
+              </div>
+              <CardContent className="p-6">
+                <div className="flex items-center gap-2 mb-3">
+                  <div className="p-2 bg-gradient-to-br from-accent to-secondary rounded-lg">
+                    <Clock className="w-5 h-5 text-white" />
+                  </div>
+                  <h3 className="text-xl font-bold">Digital Surveying</h3>
+                </div>
+                <p className="text-muted-foreground mb-4 leading-relaxed">
+                  Leveraging LiDAR scanning, 3D mapping, and real-time site monitoring through aerial drones and ground-based sensors. Our digital precision ensures millimeter-accurate measurements, clash detection, and seamless coordination across all construction phases.
+                </p>
+                <div className="space-y-2">
+                  <div className="flex items-center justify-between text-sm">
+                    <span className="text-muted-foreground">Precision Level</span>
+                    <span className="font-semibold text-accent">97%</span>
+                  </div>
+                  <Progress value={97} className="h-2 bg-accent/20" />
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Technical Profile Stats */}
+      <section className="py-16 bg-gradient-to-br from-[hsl(217,91%,15%)] to-[hsl(210,100%,12%)] text-white">
+        <div className="container mx-auto max-w-6xl px-4">
+          <div className="grid md:grid-cols-4 gap-8 text-center">
+            <div className="animate-fade-in">
+              <div className="text-5xl font-bold text-primary mb-2">48%</div>
+              <p className="text-slate-300">Cost Reduction</p>
+            </div>
+            <div className="animate-fade-in" style={{ animationDelay: "0.1s" }}>
+              <div className="text-5xl font-bold text-accent mb-2">30%</div>
+              <p className="text-slate-300">Faster Delivery</p>
+            </div>
+            <div className="animate-fade-in" style={{ animationDelay: "0.2s" }}>
+              <div className="text-5xl font-bold text-secondary mb-2">95%</div>
+              <p className="text-slate-300">Client Satisfaction</p>
+            </div>
+            <div className="animate-fade-in" style={{ animationDelay: "0.3s" }}>
+              <div className="text-5xl font-bold text-primary mb-2">99%</div>
+              <p className="text-slate-300">Safety Rating</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Building Tomorrow's Sustainable Skylines */}
+      <section className="py-20 px-4 bg-gradient-to-b from-[hsl(180,50%,97%)] to-background">
+        <div className="container mx-auto max-w-7xl">
+          <div className="text-center mb-12 animate-fade-in">
+            <span className="text-primary font-semibold uppercase tracking-wider">Sustainability First</span>
+            <h2 className="text-4xl font-bold mt-2 mb-4">Building Tomorrow's Sustainable Skylines</h2>
+            <p className="text-muted-foreground max-w-3xl mx-auto text-lg">
+              Pioneering eco-conscious architecture that harmonizes urban growth with environmental responsibility, creating structures that benefit communities and the planet for generations.
+            </p>
+          </div>
+
+          {/* Hero Card */}
+          <div className="mb-12 relative rounded-2xl overflow-hidden shadow-2xl group">
+            <div className="aspect-[21/9] relative">
+              <img 
+                src={highRiseImage} 
+                alt="Sustainable skyline" 
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[hsl(217,91%,15%)] via-[hsl(217,91%,15%)]/70 to-transparent" />
+              <div className="absolute bottom-0 left-0 right-0 p-8 text-white">
+                <h3 className="text-3xl font-bold mb-2">Carbon-Smart Buildings</h3>
+                <p className="text-slate-200 max-w-2xl text-lg">
+                  Implementing net-zero carbon strategies with renewable energy integration and sustainable material sourcing.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Sustainability Cards */}
+          <div className="grid md:grid-cols-4 gap-6">
+            <Card className="hover:shadow-lg transition-all duration-300 border-primary/20">
+              <CardContent className="p-6">
+                <div className="p-3 bg-gradient-to-br from-primary to-accent rounded-xl w-fit mb-4">
+                  <Leaf className="w-6 h-6 text-white" />
+                </div>
+                <h3 className="text-lg font-bold mb-2">LEED Certified</h3>
+                <p className="text-muted-foreground mb-4">
+                  Achieving Platinum LEED certification through innovative design, energy efficiency, and sustainable practices that reduce environmental impact by 65%.
+                </p>
+                <div className="space-y-2">
+                  <div className="flex justify-between text-sm">
+                    <span>Certification</span>
+                    <span className="font-semibold text-primary">98%</span>
+                  </div>
+                  <Progress value={98} />
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="hover:shadow-lg transition-all duration-300 border-secondary/20">
+              <CardContent className="p-6">
+                <div className="p-3 bg-gradient-to-br from-secondary to-primary rounded-xl w-fit mb-4">
+                  <Zap className="w-6 h-6 text-white" />
+                </div>
+                <h3 className="text-lg font-bold mb-2">Solar Power</h3>
+                <p className="text-muted-foreground mb-4">
+                  Integrating rooftop solar arrays and building-integrated photovoltaics that generate 40% of building energy needs with smart grid connectivity.
+                </p>
+                <div className="space-y-2">
+                  <div className="flex justify-between text-sm">
+                    <span>Energy Gen.</span>
+                    <span className="font-semibold text-secondary">91%</span>
+                  </div>
+                  <Progress value={91} className="bg-secondary/20" />
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="hover:shadow-lg transition-all duration-300 border-accent/20">
+              <CardContent className="p-6">
+                <div className="p-3 bg-gradient-to-br from-accent to-secondary rounded-xl w-fit mb-4">
+                  <TrendingUp className="w-6 h-6 text-white" />
+                </div>
+                <h3 className="text-lg font-bold mb-2">Green Roofs</h3>
+                <p className="text-muted-foreground mb-4">
+                  Designing expansive vegetated rooftops that reduce urban heat island effect, manage stormwater, and provide community green spaces.
+                </p>
+                <div className="space-y-2">
+                  <div className="flex justify-between text-sm">
+                    <span>Coverage</span>
+                    <span className="font-semibold text-accent">87%</span>
+                  </div>
+                  <Progress value={87} className="bg-accent/20" />
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="hover:shadow-lg transition-all duration-300 border-primary/20">
+              <CardContent className="p-6">
+                <div className="p-3 bg-gradient-to-br from-primary to-accent rounded-xl w-fit mb-4">
+                  <Award className="w-6 h-6 text-white" />
+                </div>
+                <h3 className="text-lg font-bold mb-2">ESG Compliance</h3>
+                <p className="text-muted-foreground mb-4">
+                  Maintaining rigorous environmental, social, and governance standards with transparent reporting and third-party auditing across all projects.
+                </p>
+                <div className="space-y-2">
+                  <div className="flex justify-between text-sm">
+                    <span>Standards</span>
+                    <span className="font-semibold text-primary">96%</span>
+                  </div>
+                  <Progress value={96} />
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* LCA Performance Excellence */}
+      <section className="py-20 px-4 bg-muted/30">
+        <div className="container mx-auto max-w-6xl">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold mb-4">LCA Performance Excellence</h2>
+            <p className="text-muted-foreground text-lg">
+              Life Cycle Assessment metrics demonstrating our commitment to sustainable construction practices.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            <Card>
+              <CardContent className="p-8">
+                <h3 className="font-bold mb-6 text-center text-xl">Construction Phase</h3>
+                <div className="space-y-4">
+                  <div>
+                    <div className="flex justify-between mb-2">
+                      <span className="text-sm">Material Efficiency</span>
+                      <span className="text-sm font-semibold text-primary">94%</span>
+                    </div>
+                    <Progress value={94} />
+                  </div>
+                  <div>
+                    <div className="flex justify-between mb-2">
+                      <span className="text-sm">Waste Reduction</span>
+                      <span className="text-sm font-semibold text-secondary">89%</span>
+                    </div>
+                    <Progress value={89} className="bg-secondary/20" />
+                  </div>
+                  <div>
+                    <div className="flex justify-between mb-2">
+                      <span className="text-sm">Energy Optimization</span>
+                      <span className="text-sm font-semibold text-accent">92%</span>
+                    </div>
+                    <Progress value={92} className="bg-accent/20" />
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card>
+              <CardContent className="p-8">
+                <h3 className="font-bold mb-6 text-center text-xl">Operational Phase</h3>
+                <div className="space-y-4">
+                  <div>
+                    <div className="flex justify-between mb-2">
+                      <span className="text-sm">Energy Savings</span>
+                      <span className="text-sm font-semibold text-primary">88%</span>
+                    </div>
+                    <Progress value={88} />
+                  </div>
+                  <div>
+                    <div className="flex justify-between mb-2">
+                      <span className="text-sm">Water Conservation</span>
+                      <span className="text-sm font-semibold text-secondary">91%</span>
+                    </div>
+                    <Progress value={91} className="bg-secondary/20" />
+                  </div>
+                  <div>
+                    <div className="flex justify-between mb-2">
+                      <span className="text-sm">Carbon Reduction</span>
+                      <span className="text-sm font-semibold text-accent">85%</span>
+                    </div>
+                    <Progress value={85} className="bg-accent/20" />
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card>
+              <CardContent className="p-8">
+                <h3 className="font-bold mb-6 text-center text-xl">End-of-Life</h3>
+                <div className="space-y-4">
+                  <div>
+                    <div className="flex justify-between mb-2">
+                      <span className="text-sm">Recyclability</span>
+                      <span className="text-sm font-semibold text-primary">96%</span>
+                    </div>
+                    <Progress value={96} />
+                  </div>
+                  <div>
+                    <div className="flex justify-between mb-2">
+                      <span className="text-sm">Material Recovery</span>
+                      <span className="text-sm font-semibold text-secondary">93%</span>
+                    </div>
+                    <Progress value={93} className="bg-secondary/20" />
+                  </div>
+                  <div>
+                    <div className="flex justify-between mb-2">
+                      <span className="text-sm">Circular Economy</span>
+                      <span className="text-sm font-semibold text-accent">90%</span>
+                    </div>
+                    <Progress value={90} className="bg-accent/20" />
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Sustainability Impact */}
+      <section className="py-16 bg-gradient-to-r from-primary via-secondary to-accent text-white">
+        <div className="container mx-auto max-w-6xl px-4">
+          <div className="grid md:grid-cols-4 gap-8 text-center">
+            <div>
+              <div className="text-5xl font-bold mb-2">2.5M</div>
+              <p className="text-slate-100">Tons CO₂ Saved</p>
+            </div>
+            <div>
+              <div className="text-5xl font-bold mb-2">45%</div>
+              <p className="text-slate-100">Energy Reduction</p>
+            </div>
+            <div>
+              <div className="text-5xl font-bold mb-2">1.8M</div>
+              <p className="text-slate-100">Sq Ft Green Space</p>
+            </div>
+            <div>
+              <div className="text-5xl font-bold mb-2">25+</div>
+              <p className="text-slate-100">LEED Projects</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Institutional-Grade Excellence */}
+      <section className="py-20 px-4 bg-background">
+        <div className="container mx-auto max-w-7xl">
+          <div className="text-center mb-12 animate-fade-in">
+            <span className="text-primary font-semibold uppercase tracking-wider">Premium Standards</span>
+            <h2 className="text-4xl font-bold mt-2 mb-4">Institutional-Grade Excellence</h2>
+            <p className="text-muted-foreground max-w-3xl mx-auto text-lg">
+              Delivering world-class construction standards that meet the most demanding institutional requirements with uncompromising quality and precision.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {/* Excellence Card 1 */}
+            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-primary/50">
+              <CardContent className="p-8">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="p-3 bg-gradient-to-br from-primary to-accent rounded-xl">
+                    <Building2 className="w-6 h-6 text-white" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold">Scalable Engineering</h3>
+                    <span className="text-xs text-primary font-semibold">CLASS A+</span>
+                  </div>
+                </div>
+                <p className="text-muted-foreground mb-6 leading-relaxed">
+                  Implementing modular construction frameworks that scale from 20-story mid-rises to 80+ story skyscrapers. Our systematic approach ensures consistent quality, reduced timelines, and cost optimization across projects of any magnitude while maintaining structural excellence and safety standards.
+                </p>
+                <ul className="space-y-2">
+                  <li className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                    <span className="text-sm">Vertical construction expertise up to 100 floors</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                    <span className="text-sm">Advanced load calculation systems</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                    <span className="text-sm">BIM-integrated planning workflows</span>
+                  </li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            {/* Excellence Card 2 */}
+            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-secondary/50">
+              <CardContent className="p-8">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="p-3 bg-gradient-to-br from-secondary to-primary rounded-xl">
+                    <Shield className="w-6 h-6 text-white" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold">Safety Certifications</h3>
+                    <span className="text-xs text-secondary font-semibold">ISO 45001</span>
+                  </div>
+                </div>
+                <p className="text-muted-foreground mb-6 leading-relaxed">
+                  Maintaining industry-leading safety protocols certified by international standards bodies. Our comprehensive safety management system includes continuous monitoring, risk assessment, worker training programs, and emergency response planning to ensure zero-incident construction sites.
+                </p>
+                <ul className="space-y-2">
+                  <li className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-secondary shrink-0 mt-0.5" />
+                    <span className="text-sm">ISO 45001 occupational health & safety</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-secondary shrink-0 mt-0.5" />
+                    <span className="text-sm">OSHA compliance and audits</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-secondary shrink-0 mt-0.5" />
+                    <span className="text-sm">24/7 safety monitoring systems</span>
+                  </li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            {/* Excellence Card 3 */}
+            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-accent/50">
+              <CardContent className="p-8">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="p-3 bg-gradient-to-br from-accent to-secondary rounded-xl">
+                    <Users className="w-6 h-6 text-white" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold">Project Management</h3>
+                    <span className="text-xs text-accent font-semibold">PMI CERTIFIED</span>
+                  </div>
+                </div>
+                <p className="text-muted-foreground mb-6 leading-relaxed">
+                  Deploying PMI-certified project managers with decades of high-rise experience. Our integrated project delivery method combines real-time tracking, stakeholder communication, budget optimization, and milestone management to ensure on-time, on-budget completion.
+                </p>
+                <ul className="space-y-2">
+                  <li className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-accent shrink-0 mt-0.5" />
+                    <span className="text-sm">Agile construction methodology</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-accent shrink-0 mt-0.5" />
+                    <span className="text-sm">Real-time progress dashboards</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-accent shrink-0 mt-0.5" />
+                    <span className="text-sm">Integrated stakeholder portals</span>
+                  </li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            {/* Excellence Card 4 */}
+            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-primary/50">
+              <CardContent className="p-8">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="p-3 bg-gradient-to-br from-primary to-secondary rounded-xl">
+                    <Zap className="w-6 h-6 text-white" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold">Smart Integration</h3>
+                    <span className="text-xs text-primary font-semibold">IoT ENABLED</span>
+                  </div>
+                </div>
+                <p className="text-muted-foreground mb-6 leading-relaxed">
+                  Embedding IoT sensors, smart building systems, and automation throughout construction and operation. Our technology integration includes predictive maintenance, energy management, occupancy optimization, and seamless connectivity for future-ready intelligent buildings.
+                </p>
+                <ul className="space-y-2">
+                  <li className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                    <span className="text-sm">Building automation systems (BAS)</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                    <span className="text-sm">Predictive maintenance AI</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                    <span className="text-sm">5G infrastructure readiness</span>
+                  </li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            {/* Excellence Card 5 */}
+            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-secondary/50">
+              <CardContent className="p-8">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="p-3 bg-gradient-to-br from-secondary to-accent rounded-xl">
+                    <Award className="w-6 h-6 text-white" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold">Quality Assurance</h3>
+                    <span className="text-xs text-secondary font-semibold">ISO 9001</span>
+                  </div>
+                </div>
+                <p className="text-muted-foreground mb-6 leading-relaxed">
+                  Operating under ISO 9001 quality management systems with rigorous inspection protocols at every construction phase. Our multi-tier QA process includes material testing, structural verification, third-party audits, and comprehensive documentation for complete transparency.
+                </p>
+                <ul className="space-y-2">
+                  <li className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-secondary shrink-0 mt-0.5" />
+                    <span className="text-sm">100% material traceability</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-secondary shrink-0 mt-0.5" />
+                    <span className="text-sm">Independent third-party testing</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-secondary shrink-0 mt-0.5" />
+                    <span className="text-sm">Digital twin verification systems</span>
+                  </li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            {/* Excellence Card 6 */}
+            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-accent/50">
+              <CardContent className="p-8">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="p-3 bg-gradient-to-br from-accent to-primary rounded-xl">
+                    <LineChart className="w-6 h-6 text-white" />
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold">Financial Excellence</h3>
+                    <span className="text-xs text-accent font-semibold">AAA RATED</span>
+                  </div>
+                </div>
+                <p className="text-muted-foreground mb-6 leading-relaxed">
+                  Maintaining AAA financial ratings with transparent budget management, cost optimization strategies, and value engineering. Our financial excellence ensures projects stay within budget through detailed forecasting, contingency planning, and efficient resource allocation.
+                </p>
+                <ul className="space-y-2">
+                  <li className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-accent shrink-0 mt-0.5" />
+                    <span className="text-sm">Real-time budget tracking systems</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-accent shrink-0 mt-0.5" />
+                    <span className="text-sm">Value engineering optimization</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <Check className="w-5 h-5 text-accent shrink-0 mt-0.5" />
+                    <span className="text-sm">Lifecycle cost analysis</span>
+                  </li>
+                </ul>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Our Process */}
+      <section className="py-20 px-4 bg-gradient-to-b from-muted/30 to-background">
+        <div className="container mx-auto max-w-6xl">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold mb-4">Our Process</h2>
+            <p className="text-muted-foreground text-lg">
+              A systematic approach to high-rise excellence.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-4 gap-6">
+            <Card className="text-center hover:shadow-lg transition-all duration-300">
+              <CardContent className="p-8">
+                <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center">
+                  <span className="text-2xl font-bold text-white">1</span>
+                </div>
+                <h3 className="font-bold mb-2">Strategic Planning</h3>
+                <p className="text-sm text-muted-foreground">
+                  Comprehensive site analysis, feasibility studies, and design development.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="text-center hover:shadow-lg transition-all duration-300">
+              <CardContent className="p-8">
+                <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-secondary to-primary rounded-full flex items-center justify-center">
+                  <span className="text-2xl font-bold text-white">2</span>
+                </div>
+                <h3 className="font-bold mb-2">Engineering Design</h3>
+                <p className="text-sm text-muted-foreground">
+                  Advanced structural engineering with BIM modeling and simulations.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="text-center hover:shadow-lg transition-all duration-300">
+              <CardContent className="p-8">
+                <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-accent to-secondary rounded-full flex items-center justify-center">
+                  <span className="text-2xl font-bold text-white">3</span>
+                </div>
+                <h3 className="font-bold mb-2">Smart Construction</h3>
+                <p className="text-sm text-muted-foreground">
+                  IoT-enabled building with real-time monitoring and quality control.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="text-center hover:shadow-lg transition-all duration-300">
+              <CardContent className="p-8">
+                <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center">
+                  <span className="text-2xl font-bold text-white">4</span>
+                </div>
+                <h3 className="font-bold mb-2">Delivery & Support</h3>
+                <p className="text-sm text-muted-foreground">
+                  Seamless handover with ongoing maintenance and operational support.
+                </p>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <section className="py-20 px-4 bg-muted/20">
+        <div className="container mx-auto max-w-6xl">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold mb-4">
+              Ready to Build <br />Your Dream <br />Project?
+            </h2>
+            <p className="text-muted-foreground text-lg">
+              Let's discuss your high-rise vision and turn it into reality.
+            </p>
+          </div>
+          <ContactForm />
+        </div>
+      </section>
+
+      <Footer />
+    </div>
+  );
+};
+
+export default HighRise;
