@@ -271,30 +271,47 @@ const Interior = () => {
             ))}
           </div>
 
-          <div className="grid md:grid-cols-2 gap-12">
-            <div>
-              <h3 className="text-2xl font-semibold mb-4 text-accent">
-                From Contemporary to Classic: Tailored for Every Lifestyle
-              </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                Our diverse portfolio spans the entire spectrum of interior design aesthetics. Modern and minimalist styles emphasize 
-                clean lines and functional beauty, perfect for those who appreciate simplicity. Scandinavian designs bring warmth 
-                through natural materials and cozy textures. For those seeking grandeur, our classic luxury approach incorporates 
-                rich finishes and timeless elegance. Bohemian styles celebrate eclectic creativity, while industrial chic embraces 
-                raw materials and urban sophistication.
-              </p>
-            </div>
-            <div>
-              <h3 className="text-2xl font-semibold mb-4 text-accent">
-                Visualize Your Space in Every Style
-              </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                Experience your space before making any commitments through our advanced visualization technology. We create detailed 
-                3D renderings that allow you to virtually walk through different design options, experimenting with various styles, 
-                color schemes, and furniture arrangements. This immersive preview process ensures you're completely confident in your 
-                design choices, eliminating surprises and guaranteeing satisfaction with the final result.
-              </p>
-            </div>
+          <div className="grid md:grid-cols-2 gap-8">
+            <Card className="group relative overflow-hidden bg-gradient-to-br from-purple-500/20 via-pink-500/10 to-transparent border-purple-500/30 hover:shadow-glow transition-all duration-500 hover:scale-[1.02]">
+              <div className="absolute inset-0 bg-gradient-to-br from-purple-500/5 to-pink-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <CardContent className="p-8 relative z-10">
+                <div className="w-14 h-14 rounded-full bg-gradient-to-br from-purple-500/30 to-pink-500/30 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500">
+                  <svg className="w-7 h-7 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
+                  </svg>
+                </div>
+                <h3 className="text-2xl font-bold mb-4 text-foreground group-hover:text-purple-400 transition-colors duration-300">
+                  From Contemporary to Classic: Tailored for Every Lifestyle
+                </h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  Our diverse portfolio spans the entire spectrum of interior design aesthetics. Modern and minimalist styles emphasize 
+                  clean lines and functional beauty, perfect for those who appreciate simplicity. Scandinavian designs bring warmth 
+                  through natural materials and cozy textures. For those seeking grandeur, our classic luxury approach incorporates 
+                  rich finishes and timeless elegance. Bohemian styles celebrate eclectic creativity, while industrial chic embraces 
+                  raw materials and urban sophistication.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="group relative overflow-hidden bg-gradient-to-br from-blue-500/20 via-cyan-500/10 to-transparent border-blue-500/30 hover:shadow-glow transition-all duration-500 hover:scale-[1.02]">
+              <div className="absolute inset-0 bg-gradient-to-br from-blue-500/5 to-cyan-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <CardContent className="p-8 relative z-10">
+                <div className="w-14 h-14 rounded-full bg-gradient-to-br from-blue-500/30 to-cyan-500/30 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500">
+                  <svg className="w-7 h-7 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122" />
+                  </svg>
+                </div>
+                <h3 className="text-2xl font-bold mb-4 text-foreground group-hover:text-blue-400 transition-colors duration-300">
+                  Visualize Your Space in Every Style
+                </h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  Experience your space before making any commitments through our advanced visualization technology. We create detailed 
+                  3D renderings that allow you to virtually walk through different design options, experimenting with various styles, 
+                  color schemes, and furniture arrangements. This immersive preview process ensures you're completely confident in your 
+                  design choices, eliminating surprises and guaranteeing satisfaction with the final result.
+                </p>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
