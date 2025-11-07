@@ -8,7 +8,8 @@ const Header = () => {
     "Mid-rise",
     "High-rise",
     "Interior",
-    "Organic Homes"
+    "Organic Homes",
+    "Projects"
   ];
 
   return (
@@ -90,6 +91,17 @@ const Header = () => {
                   <Link
                     key={item}
                     to="/organic-homes"
+                    className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors"
+                  >
+                    {item}
+                  </Link>
+                );
+              }
+              if (item === "Projects") {
+                return (
+                  <Link
+                    key={item}
+                    to="/projects"
                     className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors"
                   >
                     {item}
