@@ -283,64 +283,73 @@ const Interior = () => {
       </section>
 
       {/* Personalised Space Saving Solutions Section */}
-      <section ref={spaceSavingAnimation.ref} className="py-20 bg-gradient-to-br from-accent/5 via-background to-primary/5">
-        <div className="container mx-auto px-4">
+      <section ref={spaceSavingAnimation.ref} className="py-20 bg-gradient-to-br from-foreground via-accent to-foreground/95 relative overflow-hidden">
+        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxyZWN0IHg9IjIwIiB5PSIyMCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsMC4wMykiLz48L2c+PC9zdmc+')] opacity-20"></div>
+        <div className="container mx-auto px-4 relative z-10">
           <div className={`text-center mb-16 transition-all duration-700 ${
             spaceSavingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
           }`}>
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Personalised <span className="text-primary">Space Saving Solutions</span>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-primary-foreground">
+              Personalised <span className="text-primary bg-primary/20 px-3 py-1 rounded-lg">Space Saving Solutions</span>
             </h2>
-            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
+            <p className="text-primary-foreground/80 text-lg max-w-3xl mx-auto">
               Maximize every inch with intelligent, multi-functional design
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
-            <div className={`transition-all duration-700 ${
-              spaceSavingAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
-            }`}>
-              <img 
-                src={spaceSaving} 
-                alt="Space Saving Solutions" 
-                className="rounded-2xl shadow-lg hover:shadow-glow transition-all duration-500"
-              />
-            </div>
-            <div className={`transition-all duration-700 ${
-              spaceSavingAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'
-            }`}>
-              <h3 className="text-2xl font-semibold mb-6 text-accent">
-                Smart Design for Every Inch of Space
-              </h3>
-              <p className="text-foreground/80 leading-relaxed mb-6">
-                In today's compact living environments, intelligent space utilization is paramount. Our space-saving solutions 
-                combine innovative design thinking with practical functionality to transform even the smallest areas into highly 
-                efficient, beautiful spaces. We specialize in multi-functional furniture that adapts to your changing needs throughout 
-                the day—from Murphy beds that disappear into walls, to foldable workstations that create instant home offices, to 
-                ingenious storage systems that keep everything organized yet accessible.
-              </p>
-              <h3 className="text-2xl font-semibold mb-6 text-accent">
-                Creative Storage Without Compromise
-              </h3>
-              <p className="text-foreground/80 leading-relaxed mb-6">
-                Never sacrifice style for storage again. Our designers excel at creating concealed storage solutions that blend 
-                seamlessly with your interior aesthetic. From floor-to-ceiling built-ins that maximize vertical space to hidden 
-                compartments beneath seating areas, every design element serves dual purposes. We transform awkward corners, 
-                underutilized nooks, and forgotten spaces into valuable storage opportunities. Custom cabinetry with intelligent 
-                organization systems ensures everything has its place while maintaining clean, uncluttered sight lines.
-              </p>
-              <h3 className="text-2xl font-semibold mb-6 text-accent">
-                Compact Living with Maximum Comfort
-              </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                Small spaces don't mean compromising on comfort or functionality. Through strategic planning and innovative design, 
-                we create homes that feel spacious, luxurious, and perfectly suited to modern lifestyles. Our approach includes 
-                clever room dividers that define spaces without walls, transformable furniture that adapts to different activities, 
-                and visual tricks using mirrors and lighting to expand perceived dimensions. The result is a home that lives larger 
-                than its square footage suggests, offering comfort and style in perfect balance.
-              </p>
-            </div>
-          </div>
+          <Card className="bg-card/10 backdrop-blur-sm border-primary-foreground/20 shadow-2xl overflow-hidden">
+            <CardContent className="p-0">
+              <div className="grid md:grid-cols-2 gap-0 items-center">
+                <div className={`transition-all duration-700 ${
+                  spaceSavingAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
+                }`}>
+                  <div className="aspect-[4/3] overflow-hidden">
+                    <img 
+                      src={spaceSaving} 
+                      alt="Space Saving Solutions" 
+                      className="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
+                    />
+                  </div>
+                </div>
+                <div className={`p-8 md:p-12 transition-all duration-700 ${
+                  spaceSavingAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'
+                }`}>
+                  <h3 className="text-2xl font-semibold mb-6 text-primary">
+                    Smart Design for Every Inch of Space
+                  </h3>
+                  <p className="text-primary-foreground/90 leading-relaxed mb-8">
+                    In today's compact living environments, intelligent space utilization is paramount. Our space-saving solutions 
+                    combine innovative design thinking with practical functionality to transform even the smallest areas into highly 
+                    efficient, beautiful spaces. We specialize in multi-functional furniture that adapts to your changing needs throughout 
+                    the day—from Murphy beds that disappear into walls, to foldable workstations that create instant home offices, to 
+                    ingenious storage systems that keep everything organized yet accessible.
+                  </p>
+                  
+                  <h3 className="text-2xl font-semibold mb-6 text-primary">
+                    Creative Storage Without Compromise
+                  </h3>
+                  <p className="text-primary-foreground/90 leading-relaxed mb-8">
+                    Never sacrifice style for storage again. Our designers excel at creating concealed storage solutions that blend 
+                    seamlessly with your interior aesthetic. From floor-to-ceiling built-ins that maximize vertical space to hidden 
+                    compartments beneath seating areas, every design element serves dual purposes. We transform awkward corners, 
+                    underutilized nooks, and forgotten spaces into valuable storage opportunities. Custom cabinetry with intelligent 
+                    organization systems ensures everything has its place while maintaining clean, uncluttered sight lines.
+                  </p>
+                  
+                  <h3 className="text-2xl font-semibold mb-6 text-primary">
+                    Compact Living with Maximum Comfort
+                  </h3>
+                  <p className="text-primary-foreground/90 leading-relaxed">
+                    Small spaces don't mean compromising on comfort or functionality. Through strategic planning and innovative design, 
+                    we create homes that feel spacious, luxurious, and perfectly suited to modern lifestyles. Our approach includes 
+                    clever room dividers that define spaces without walls, transformable furniture that adapts to different activities, 
+                    and visual tricks using mirrors and lighting to expand perceived dimensions. The result is a home that lives larger 
+                    than its square footage suggests, offering comfort and style in perfect balance.
+                  </p>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
         </div>
       </section>
 
