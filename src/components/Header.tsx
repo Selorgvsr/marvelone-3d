@@ -74,6 +74,17 @@ const Header = () => {
                   </Link>
                 );
               }
+              if (item === "Interior") {
+                return (
+                  <Link
+                    key={item}
+                    to="/interior"
+                    className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors"
+                  >
+                    {item}
+                  </Link>
+                );
+              }
               return (
                 <a
                   key={item}
