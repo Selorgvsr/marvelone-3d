@@ -187,44 +187,86 @@ const MidRise = () => {
             ))}
           </div>
 
-          <Card className="p-8 bg-gradient-to-br from-primary/5 via-accent/5 to-card border-2 animate-fade-in">
-            <h3 className="text-2xl font-bold mb-6 text-foreground">Structural Engineering Excellence</h3>
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="space-y-4">
-                <p className="text-muted-foreground">
-                  Our structural framework solutions employ modern RCC and steel hybrid structures that combine 
-                  the compressive strength of concrete with the tensile capabilities of steel, creating buildings 
-                  that are both robust and flexible. Each structural element is precisely engineered using advanced 
-                  computational modeling to optimize material usage while maintaining superior safety margins.
-                </p>
-                <p className="text-muted-foreground">
-                  Seismic safety is integrated into every aspect of our framework design, with base isolators, 
-                  moment-resisting frames, and energy dissipation systems that protect occupants and property 
-                  during seismic events. Our structures meet and exceed international earthquake resistance standards.
-                </p>
-                <p className="text-muted-foreground">
-                  The use of modular structural components enables faster construction timelines without compromising 
-                  quality. These prefabricated elements are manufactured in controlled environments, ensuring consistent 
-                  quality and reducing on-site construction waste by up to 60%.
-                </p>
+          <Card className="p-10 bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-2 border-accent/30 shadow-2xl animate-fade-in relative overflow-hidden">
+            <div className="absolute inset-0 bg-gradient-to-br from-accent/5 via-transparent to-primary/5"></div>
+            <div className="absolute top-0 left-0 w-96 h-96 bg-accent/10 rounded-full blur-3xl"></div>
+            <div className="absolute bottom-0 right-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
+            
+            <div className="relative z-10">
+              <div className="flex items-center gap-4 mb-6">
+                <div className="inline-block px-4 py-2 bg-accent/20 rounded-full border border-accent/30">
+                  <span className="text-accent font-semibold text-sm">Structural Innovation</span>
+                </div>
+                <div className="flex-1 h-px bg-gradient-to-r from-accent/50 to-transparent"></div>
               </div>
-              <div className="space-y-4">
-                <p className="text-muted-foreground">
-                  Sustainable materials are at the core of our framework solutions, incorporating recycled steel, 
-                  low-carbon concrete alternatives, and eco-friendly additives that reduce the carbon footprint 
-                  of each project by up to 35%. We prioritize materials with Environmental Product Declarations 
-                  and third-party sustainability certifications.
-                </p>
-                <p className="text-muted-foreground">
-                  Advanced connection systems between structural elements ensure load transfer efficiency and 
-                  structural continuity throughout the building. These connections are designed for ease of 
-                  assembly while maintaining the highest standards of structural performance and long-term durability.
-                </p>
-                <p className="text-muted-foreground">
-                  Regular structural health monitoring systems can be integrated into the framework, providing 
-                  continuous assessment of building performance and early detection of any structural concerns, 
-                  ensuring peace of mind for building owners and occupants throughout the structure's lifespan.
-                </p>
+              
+              <h3 className="text-3xl font-bold mb-8 text-white leading-tight">Structural Engineering Excellence</h3>
+              
+              <div className="grid md:grid-cols-2 gap-10">
+                <div className="space-y-5">
+                  <div className="flex items-start gap-3">
+                    <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                    <p className="text-slate-200 leading-relaxed text-base">
+                      Our structural framework solutions employ modern RCC and steel hybrid structures that combine 
+                      the compressive strength of concrete with the tensile capabilities of steel, creating buildings 
+                      that are both robust and flexible. Each structural element is precisely engineered using advanced 
+                      computational modeling to optimize material usage while maintaining superior safety margins.
+                    </p>
+                  </div>
+                  
+                  <div className="flex items-start gap-3">
+                    <div className="w-2 h-2 rounded-full bg-accent mt-2 flex-shrink-0"></div>
+                    <p className="text-slate-200 leading-relaxed text-base">
+                      Seismic safety is integrated into every aspect of our framework design, with base isolators, 
+                      moment-resisting frames, and energy dissipation systems that protect occupants and property 
+                      during seismic events. Our structures meet and exceed international earthquake resistance standards.
+                    </p>
+                  </div>
+                  
+                  <div className="flex items-start gap-3">
+                    <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                    <p className="text-slate-200 leading-relaxed text-base">
+                      The use of modular structural components enables faster construction timelines without compromising 
+                      quality. These prefabricated elements are manufactured in controlled environments, ensuring consistent 
+                      quality and reducing on-site construction waste by up to 60%.
+                    </p>
+                  </div>
+                </div>
+                
+                <div className="space-y-5">
+                  <div className="flex items-start gap-3">
+                    <div className="w-2 h-2 rounded-full bg-accent mt-2 flex-shrink-0"></div>
+                    <p className="text-slate-200 leading-relaxed text-base">
+                      Sustainable materials are at the core of our framework solutions, incorporating recycled steel, 
+                      low-carbon concrete alternatives, and eco-friendly additives that reduce the carbon footprint 
+                      of each project by up to 35%. We prioritize materials with Environmental Product Declarations 
+                      and third-party sustainability certifications.
+                    </p>
+                  </div>
+                  
+                  <div className="flex items-start gap-3">
+                    <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                    <p className="text-slate-200 leading-relaxed text-base">
+                      Advanced connection systems between structural elements ensure load transfer efficiency and 
+                      structural continuity throughout the building. These connections are designed for ease of 
+                      assembly while maintaining the highest standards of structural performance and long-term durability.
+                    </p>
+                  </div>
+                  
+                  <div className="flex items-start gap-3">
+                    <div className="w-2 h-2 rounded-full bg-accent mt-2 flex-shrink-0"></div>
+                    <p className="text-slate-200 leading-relaxed text-base">
+                      Regular structural health monitoring systems can be integrated into the framework, providing 
+                      continuous assessment of building performance and early detection of any structural concerns, 
+                      ensuring peace of mind for building owners and occupants throughout the structure's lifespan.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="flex items-center gap-4 mt-8 pt-6 border-t border-white/10">
+                <div className="w-16 h-1 bg-gradient-to-r from-accent via-primary to-accent rounded-full"></div>
+                <span className="text-white/90 font-semibold text-sm">Certified & Tested Solutions</span>
               </div>
             </div>
           </Card>
