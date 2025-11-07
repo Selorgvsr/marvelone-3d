@@ -294,21 +294,54 @@ const HighRise = () => {
 
           {/* Sustainability Cards */}
           <div className="grid md:grid-cols-4 gap-6">
-            <Card className="hover:shadow-lg transition-all duration-300 border-primary/20">
-              <CardContent className="p-6">
-                <div className="p-3 bg-gradient-to-br from-primary to-accent rounded-xl w-fit mb-4">
-                  <Leaf className="w-6 h-6 text-white" />
-                </div>
-                <h3 className="text-lg font-bold mb-2">LEED Certified</h3>
-                <p className="text-muted-foreground mb-4">
-                  Achieving Platinum LEED certification through innovative design, energy efficiency, and sustainable practices that reduce environmental impact by 65%.
-                </p>
-                <div className="space-y-2">
-                  <div className="flex justify-between text-sm">
-                    <span>Certification</span>
-                    <span className="font-semibold text-primary">98%</span>
+            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-primary/30 hover:border-primary/60 hover:shadow-2xl transition-all duration-500 group">
+              {/* Decorative gradient orbs */}
+              <div className="absolute -top-20 -right-20 w-40 h-40 bg-primary/20 rounded-full blur-3xl group-hover:bg-primary/30 transition-all duration-700" />
+              <div className="absolute -bottom-10 -left-10 w-32 h-32 bg-accent/20 rounded-full blur-2xl" />
+              
+              <CardContent className="p-8 relative z-10">
+                <div className="flex items-start justify-between mb-4">
+                  <div className="p-3 bg-gradient-to-br from-primary via-accent to-primary rounded-xl shadow-lg shadow-primary/20">
+                    <Leaf className="w-7 h-7 text-white" />
                   </div>
-                  <Progress value={98} />
+                  <span className="px-3 py-1 bg-primary/20 border border-primary/40 rounded-full text-xs font-bold text-primary">
+                    PLATINUM
+                  </span>
+                </div>
+                
+                <h3 className="text-2xl font-bold mb-3 text-white">LEED Certified Excellence</h3>
+                
+                <p className="text-slate-200 mb-6 leading-relaxed">
+                  Achieving Platinum LEED certification through innovative sustainable design, advanced energy-efficient systems, water conservation strategies, and renewable material sourcing. Our comprehensive approach reduces environmental impact by 65% while creating healthier living and working environments. We integrate cutting-edge green building technologies with proven sustainability practices to exceed the highest environmental standards.
+                </p>
+                
+                <div className="space-y-3 mb-6">
+                  <div className="flex items-center gap-2 text-slate-300">
+                    <Check className="w-4 h-4 text-primary shrink-0" />
+                    <span className="text-sm">Energy optimization systems</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-slate-300">
+                    <Check className="w-4 h-4 text-primary shrink-0" />
+                    <span className="text-sm">Sustainable material sourcing</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-slate-300">
+                    <Check className="w-4 h-4 text-primary shrink-0" />
+                    <span className="text-sm">65% carbon footprint reduction</span>
+                  </div>
+                </div>
+                
+                <div className="space-y-2 pt-4 border-t border-slate-700/50">
+                  <div className="flex justify-between text-sm">
+                    <span className="text-slate-400">Certification Score</span>
+                    <span className="font-bold text-primary text-lg">98%</span>
+                  </div>
+                  <div className="relative h-3 bg-slate-800 rounded-full overflow-hidden">
+                    <div className="absolute inset-0 bg-gradient-to-r from-primary via-accent to-primary opacity-20" />
+                    <div 
+                      className="h-full bg-gradient-to-r from-primary to-accent rounded-full shadow-lg shadow-primary/50 transition-all duration-1000"
+                      style={{ width: '98%' }}
+                    />
+                  </div>
                 </div>
               </CardContent>
             </Card>
