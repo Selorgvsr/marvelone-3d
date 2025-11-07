@@ -19,7 +19,6 @@ import spaceSaving from "@/assets/space-saving.jpg";
 import modularKitchen from "@/assets/modular-kitchen.jpg";
 import bedroomComfort from "@/assets/bedroom-comfort.jpg";
 import livingRoomLuxury from "@/assets/living-room-luxury.jpg";
-
 const Interior = () => {
   const processAnimation = useScrollAnimation();
   const stylesAnimation = useScrollAnimation();
@@ -27,80 +26,59 @@ const Interior = () => {
   const kitchenAnimation = useScrollAnimation();
   const bedroomAnimation = useScrollAnimation();
   const livingRoomAnimation = useScrollAnimation();
-
-  const designProcess = [
-    {
-      image: consultation,
-      title: "Consultation",
-      description: "Understanding your vision, lifestyle, and aesthetic preferences"
-    },
-    {
-      image: moodboard,
-      title: "3D Moodboarding",
-      description: "Creating visual concepts with colors, textures, and materials"
-    },
-    {
-      image: spacePlanning,
-      title: "Finalize Design",
-      description: "Optimizing layouts for functionality and flow"
-    },
-    {
-      image: materials,
-      title: "Production",
-      description: "Selecting premium materials and finishes"
-    },
-    {
-      image: visualization,
-      title: "Installation",
-      description: "Photorealistic renders of your future space"
-    }
-  ];
-
-  const designStyles = [
-    {
-      image: styleModern,
-      title: "Modern",
-      description: "Clean lines and minimalist aesthetics with contemporary elegance"
-    },
-    {
-      image: styleMinimalist,
-      title: "Minimalist",
-      description: "Less is more philosophy with functional simplicity"
-    },
-    {
-      image: styleScandinavian,
-      title: "Scandinavian",
-      description: "Light, airy spaces with natural materials and cozy textures"
-    },
-    {
-      image: styleLuxury,
-      title: "Classic Luxury",
-      description: "Timeless elegance with opulent details and rich finishes"
-    },
-    {
-      image: styleBohemian,
-      title: "Bohemian",
-      description: "Eclectic mix of patterns, colors, and free-spirited design"
-    },
-    {
-      image: styleIndustrial,
-      title: "Industrial Chic",
-      description: "Raw materials and exposed elements with urban sophistication"
-    }
-  ];
-
-  return (
-    <div className="min-h-screen bg-background">
+  const designProcess = [{
+    image: consultation,
+    title: "Consultation",
+    description: "Understanding your vision, lifestyle, and aesthetic preferences"
+  }, {
+    image: moodboard,
+    title: "3D Moodboarding",
+    description: "Creating visual concepts with colors, textures, and materials"
+  }, {
+    image: spacePlanning,
+    title: "Finalize Design",
+    description: "Optimizing layouts for functionality and flow"
+  }, {
+    image: materials,
+    title: "Production",
+    description: "Selecting premium materials and finishes"
+  }, {
+    image: visualization,
+    title: "Installation",
+    description: "Photorealistic renders of your future space"
+  }];
+  const designStyles = [{
+    image: styleModern,
+    title: "Modern",
+    description: "Clean lines and minimalist aesthetics with contemporary elegance"
+  }, {
+    image: styleMinimalist,
+    title: "Minimalist",
+    description: "Less is more philosophy with functional simplicity"
+  }, {
+    image: styleScandinavian,
+    title: "Scandinavian",
+    description: "Light, airy spaces with natural materials and cozy textures"
+  }, {
+    image: styleLuxury,
+    title: "Classic Luxury",
+    description: "Timeless elegance with opulent details and rich finishes"
+  }, {
+    image: styleBohemian,
+    title: "Bohemian",
+    description: "Eclectic mix of patterns, colors, and free-spirited design"
+  }, {
+    image: styleIndustrial,
+    title: "Industrial Chic",
+    description: "Raw materials and exposed elements with urban sophistication"
+  }];
+  return <div className="min-h-screen bg-background">
       <Header />
       
       {/* Hero Section */}
       <section className="relative min-h-[600px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img 
-            src={interiorHero} 
-            alt="Interior Design Services" 
-            className="w-full h-full object-cover"
-          />
+          <img src={interiorHero} alt="Interior Design Services" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-b from-foreground/90 via-foreground/80 to-foreground/90" />
         </div>
         
@@ -121,9 +99,7 @@ const Interior = () => {
       {/* Our Design Process Section */}
       <section ref={processAnimation.ref} className="py-20 bg-gradient-light">
         <div className="container mx-auto px-4">
-          <div className={`text-center mb-16 transition-all duration-700 ${
-            processAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`text-center mb-16 transition-all duration-700 ${processAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Our <span className="text-primary">Design Process</span>
             </h2>
@@ -146,20 +122,11 @@ const Interior = () => {
           </div>
 
           <div className="grid md:grid-cols-5 gap-8 mb-16">
-            {designProcess.map((step, index) => (
-              <Card 
-                key={index}
-                className={`group hover:shadow-glow transition-all duration-500 hover:scale-105 border-border/50 bg-card/60 backdrop-blur-sm ${
-                  processAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-                }`}
-                style={{ transitionDelay: `${index * 100}ms` }}
-              >
+            {designProcess.map((step, index) => <Card key={index} className={`group hover:shadow-glow transition-all duration-500 hover:scale-105 border-border/50 bg-card/60 backdrop-blur-sm ${processAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{
+            transitionDelay: `${index * 100}ms`
+          }}>
                 <div className="aspect-square overflow-hidden rounded-t-lg">
-                  <img 
-                    src={step.image} 
-                    alt={step.title}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                  />
+                  <img src={step.image} alt={step.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                 </div>
                 <CardContent className="p-6">
                   <div className="flex items-center gap-3 mb-3">
@@ -170,8 +137,7 @@ const Interior = () => {
                   </div>
                   <p className="text-sm text-muted-foreground">{step.description}</p>
                 </CardContent>
-              </Card>
-            ))}
+              </Card>)}
           </div>
 
           <div className="grid md:grid-cols-2 gap-8">
@@ -222,9 +188,7 @@ const Interior = () => {
       {/* Explore Design Styles Section */}
       <section ref={stylesAnimation.ref} className="py-20 bg-background">
         <div className="container mx-auto px-4">
-          <div className={`text-center mb-16 transition-all duration-700 ${
-            stylesAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`text-center mb-16 transition-all duration-700 ${stylesAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Explore <span className="text-primary">Design Styles</span>
             </h2>
@@ -247,28 +211,18 @@ const Interior = () => {
           </div>
 
           <div className="grid md:grid-cols-3 gap-8 mb-16">
-            {designStyles.map((style, index) => (
-              <Card 
-                key={index}
-                className={`group overflow-hidden border-border/50 hover:shadow-glow transition-all duration-500 hover:scale-[1.03] bg-card/60 backdrop-blur-sm ${
-                  stylesAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-                }`}
-                style={{ transitionDelay: `${index * 100}ms` }}
-              >
+            {designStyles.map((style, index) => <Card key={index} className={`group overflow-hidden border-border/50 hover:shadow-glow transition-all duration-500 hover:scale-[1.03] bg-card/60 backdrop-blur-sm ${stylesAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{
+            transitionDelay: `${index * 100}ms`
+          }}>
                 <div className="aspect-[4/3] overflow-hidden relative">
-                  <img 
-                    src={style.image} 
-                    alt={style.title}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                  />
+                  <img src={style.image} alt={style.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                   <div className="absolute inset-0 bg-gradient-to-t from-foreground/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 </div>
                 <CardContent className="p-6">
                   <h4 className="font-bold text-xl mb-3 group-hover:text-primary transition-colors">{style.title}</h4>
                   <p className="text-sm text-muted-foreground leading-relaxed">{style.description}</p>
                 </CardContent>
-              </Card>
-            ))}
+              </Card>)}
           </div>
 
           <div className="grid md:grid-cols-2 gap-8">
@@ -320,11 +274,9 @@ const Interior = () => {
       <section ref={spaceSavingAnimation.ref} className="py-20 bg-gradient-to-br from-foreground via-accent to-foreground/95 relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxyZWN0IHg9IjIwIiB5PSIyMCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsMC4wMykiLz48L2c+PC9zdmc+')] opacity-20"></div>
         <div className="container mx-auto px-4 relative z-10">
-          <div className={`text-center mb-16 transition-all duration-700 ${
-            spaceSavingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`text-center mb-16 transition-all duration-700 ${spaceSavingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-primary-foreground">
-              Personalised <span className="text-foreground bg-background/95 px-3 py-1 rounded-lg shadow-lg">Space Saving Solutions</span>
+              Personalised <span className="bg-background/95 px-3 py-1 rounded-lg shadow-lg text-cyan-500">Space Saving Solutions</span>
             </h2>
             <p className="text-primary-foreground/80 text-lg max-w-3xl mx-auto">
               Maximize every inch with intelligent, multi-functional design
@@ -334,20 +286,12 @@ const Interior = () => {
           <Card className="bg-card/10 backdrop-blur-sm border-primary-foreground/20 shadow-2xl overflow-hidden">
             <CardContent className="p-0">
               <div className="grid md:grid-cols-2 gap-0 items-center">
-                <div className={`transition-all duration-700 ${
-                  spaceSavingAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
-                }`}>
+                <div className={`transition-all duration-700 ${spaceSavingAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
                   <div className="aspect-[4/3] overflow-hidden">
-                    <img 
-                      src={spaceSaving} 
-                      alt="Space Saving Solutions" 
-                      className="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
-                    />
+                    <img src={spaceSaving} alt="Space Saving Solutions" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
                   </div>
                 </div>
-                <div className={`p-8 md:p-12 transition-all duration-700 ${
-                  spaceSavingAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'
-                }`}>
+                <div className={`p-8 md:p-12 transition-all duration-700 ${spaceSavingAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
                   <h3 className="text-2xl font-semibold mb-6 text-primary">
                     Smart Design for Every Inch of Space
                   </h3>
@@ -391,9 +335,7 @@ const Interior = () => {
       <section ref={kitchenAnimation.ref} className="py-20 bg-gradient-to-br from-foreground via-foreground/95 to-foreground/90 relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxwYXRoIGQ9Ik0zNiAxOGMzLjMxNCAwIDYgMi42ODYgNiA2cy0yLjY4NiA2LTYgNi02LTIuNjg2LTYtNiAyLjY4Ni02IDYtNiIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMDMpIi8+PC9nPjwvc3ZnPg==')] opacity-30"></div>
         <div className="container mx-auto px-4 relative z-10">
-          <div className={`text-center mb-16 transition-all duration-700 ${
-            kitchenAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`text-center mb-16 transition-all duration-700 ${kitchenAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-primary-foreground">
               Smart <span className="text-primary bg-primary/20 px-3 py-1 rounded-lg">Modular Kitchen Designs</span>
             </h2>
@@ -405,9 +347,7 @@ const Interior = () => {
           <Card className="bg-card/10 backdrop-blur-sm border-primary-foreground/20 shadow-2xl overflow-hidden">
             <CardContent className="p-0">
               <div className="grid md:grid-cols-2 gap-0 items-center">
-                <div className={`order-2 md:order-1 p-8 md:p-12 transition-all duration-700 ${
-                  kitchenAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
-                }`}>
+                <div className={`order-2 md:order-1 p-8 md:p-12 transition-all duration-700 ${kitchenAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
                   <h3 className="text-2xl font-semibold mb-6 text-primary">
                     Designed for Functionality and Elegance
                   </h3>
@@ -442,15 +382,9 @@ const Interior = () => {
                     and an uncluttered aesthetic.
                   </p>
                 </div>
-                <div className={`order-1 md:order-2 transition-all duration-700 ${
-                  kitchenAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'
-                }`}>
+                <div className={`order-1 md:order-2 transition-all duration-700 ${kitchenAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
                   <div className="aspect-[4/3] overflow-hidden">
-                    <img 
-                      src={modularKitchen} 
-                      alt="Modular Kitchen Design" 
-                      className="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
-                    />
+                    <img src={modularKitchen} alt="Modular Kitchen Design" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
                   </div>
                 </div>
               </div>
@@ -463,9 +397,7 @@ const Interior = () => {
       <section ref={bedroomAnimation.ref} className="py-20 bg-gradient-to-br from-accent via-accent/95 to-foreground relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxjaXJjbGUgY3g9IjMwIiBjeT0iMzAiIHI9IjgiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwwLjAzKSIvPjwvZz48L3N2Zz4=')] opacity-20"></div>
         <div className="container mx-auto px-4 relative z-10">
-          <div className={`text-center mb-16 transition-all duration-700 ${
-            bedroomAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`text-center mb-16 transition-all duration-700 ${bedroomAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-primary-foreground">
               Bedroom Interiors for <span className="text-primary bg-primary/20 px-3 py-1 rounded-lg">Comfort and Style</span>
             </h2>
@@ -477,20 +409,12 @@ const Interior = () => {
           <Card className="bg-card/10 backdrop-blur-sm border-primary-foreground/20 shadow-2xl overflow-hidden">
             <CardContent className="p-0">
               <div className="grid md:grid-cols-2 gap-0 items-center">
-                <div className={`transition-all duration-700 ${
-                  bedroomAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
-                }`}>
+                <div className={`transition-all duration-700 ${bedroomAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
                   <div className="aspect-[4/3] overflow-hidden">
-                    <img 
-                      src={bedroomComfort} 
-                      alt="Bedroom Interior Design" 
-                      className="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
-                    />
+                    <img src={bedroomComfort} alt="Bedroom Interior Design" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
                   </div>
                 </div>
-                <div className={`p-8 md:p-12 transition-all duration-700 ${
-                  bedroomAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'
-                }`}>
+                <div className={`p-8 md:p-12 transition-all duration-700 ${bedroomAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
                   <h3 className="text-2xl font-semibold mb-6 text-primary">
                     Wake Up to Comfort Every Day
                   </h3>
@@ -537,9 +461,7 @@ const Interior = () => {
       <section ref={livingRoomAnimation.ref} className="py-20 bg-gradient-to-br from-foreground/95 via-foreground to-accent relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxwYXRoIGQ9Ik0zMCAzMGw4LTE0aDhtLTE2IDB2MTRtOCAwbC04IDE0aC04bTE2IDB2LTE0IiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsMC4wMykiLz48L2c+PC9zdmc+')] opacity-30"></div>
         <div className="container mx-auto px-4 relative z-10">
-          <div className={`text-center mb-16 transition-all duration-700 ${
-            livingRoomAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`text-center mb-16 transition-all duration-700 ${livingRoomAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-primary-foreground">
               Living Room Interiors for a <span className="text-primary bg-primary/20 px-3 py-1 rounded-lg">Fabulous First Impression</span>
             </h2>
@@ -551,9 +473,7 @@ const Interior = () => {
           <Card className="bg-card/10 backdrop-blur-sm border-primary-foreground/20 shadow-2xl overflow-hidden">
             <CardContent className="p-0">
               <div className="grid md:grid-cols-2 gap-0 items-center">
-                <div className={`order-2 md:order-1 p-8 md:p-12 transition-all duration-700 ${
-                  livingRoomAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
-                }`}>
+                <div className={`order-2 md:order-1 p-8 md:p-12 transition-all duration-700 ${livingRoomAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
                   <h3 className="text-2xl font-semibold mb-6 text-primary">
                     The Heart of Every Home
                   </h3>
@@ -591,15 +511,9 @@ const Interior = () => {
                     lively dinner parties, or quiet solo moments—ensuring your living room truly lives up to its name.
                   </p>
                 </div>
-                <div className={`order-1 md:order-2 transition-all duration-700 ${
-                  livingRoomAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'
-                }`}>
+                <div className={`order-1 md:order-2 transition-all duration-700 ${livingRoomAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
                   <div className="aspect-[4/3] overflow-hidden">
-                    <img 
-                      src={livingRoomLuxury} 
-                      alt="Living Room Interior Design" 
-                      className="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
-                    />
+                    <img src={livingRoomLuxury} alt="Living Room Interior Design" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
                   </div>
                 </div>
               </div>
@@ -629,8 +543,6 @@ const Interior = () => {
       </section>
 
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default Interior;
