@@ -5,6 +5,7 @@ import ContactForm from "@/components/ContactForm";
 import { Card, CardContent } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { Button } from "@/components/ui/button";
+import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import highRiseImage from "@/assets/high-rise.jpg";
 import midRiseImage from "@/assets/mid-rise.jpg";
 import apartmentExterior from "@/assets/apartment-exterior.jpg";
@@ -13,6 +14,10 @@ import foundationTesting from "@/assets/foundation-testing.jpg";
 import printingProcess from "@/assets/printing-process.jpg";
 
 const HighRise = () => {
+  const constructionSection = useScrollAnimation();
+  const sustainabilitySection = useScrollAnimation();
+  const institutionalSection = useScrollAnimation();
+  const lcaSection = useScrollAnimation();
   return (
     <div className="min-h-screen bg-background">
       <Header />
@@ -61,9 +66,16 @@ const HighRise = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
+          <div 
+            ref={constructionSection.ref}
+            className={`grid md:grid-cols-3 gap-8 transition-all duration-700 ${
+              constructionSection.isVisible 
+                ? 'opacity-100 translate-y-0' 
+                : 'opacity-0 translate-y-20'
+            }`}
+          >
             {/* Card 1: Next-Gen Tech */}
-            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-primary/20 hover:border-primary/50">
+            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-primary/20 hover:border-primary/50" style={{ transitionDelay: '0ms' }}>
               <div className="aspect-video overflow-hidden">
                 <img 
                   src={highRiseImage} 
@@ -92,7 +104,7 @@ const HighRise = () => {
             </Card>
 
             {/* Card 2: Modular Systems */}
-            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-secondary/20 hover:border-secondary/50">
+            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-secondary/20 hover:border-secondary/50" style={{ transitionDelay: '100ms' }}>
               <div className="aspect-video overflow-hidden">
                 <img 
                   src={midRiseImage} 
@@ -121,7 +133,7 @@ const HighRise = () => {
             </Card>
 
             {/* Card 3: Smart Materials */}
-            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-accent/20 hover:border-accent/50">
+            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-accent/20 hover:border-accent/50" style={{ transitionDelay: '200ms' }}>
               <div className="aspect-video overflow-hidden">
                 <img 
                   src={apartmentExterior} 
@@ -150,7 +162,7 @@ const HighRise = () => {
             </Card>
 
             {/* Card 4: Steel Innovation */}
-            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-primary/20 hover:border-primary/50">
+            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-primary/20 hover:border-primary/50" style={{ transitionDelay: '300ms' }}>
               <div className="aspect-video overflow-hidden">
                 <img 
                   src={foundationConcrete} 
@@ -179,7 +191,7 @@ const HighRise = () => {
             </Card>
 
             {/* Card 5: Glass Façades */}
-            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-secondary/20 hover:border-secondary/50">
+            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-secondary/20 hover:border-secondary/50" style={{ transitionDelay: '400ms' }}>
               <div className="aspect-video overflow-hidden">
                 <img 
                   src={foundationTesting} 
@@ -208,7 +220,7 @@ const HighRise = () => {
             </Card>
 
             {/* Card 6: Digital Surveying */}
-            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-accent/20 hover:border-accent/50">
+            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-accent/20 hover:border-accent/50" style={{ transitionDelay: '500ms' }}>
               <div className="aspect-video overflow-hidden">
                 <img 
                   src={printingProcess} 
@@ -293,8 +305,15 @@ const HighRise = () => {
           </div>
 
           {/* Sustainability Cards */}
-          <div className="grid md:grid-cols-4 gap-6">
-            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-primary/30 hover:border-primary/60 hover:shadow-2xl transition-all duration-500 group">
+          <div 
+            ref={sustainabilitySection.ref}
+            className={`grid md:grid-cols-4 gap-6 transition-all duration-700 ${
+              sustainabilitySection.isVisible 
+                ? 'opacity-100 translate-y-0' 
+                : 'opacity-0 translate-y-20'
+            }`}
+          >
+            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-primary/30 hover:border-primary/60 hover:shadow-2xl transition-all duration-500 group" style={{ transitionDelay: '0ms' }}>
               {/* Decorative gradient orbs */}
               <div className="absolute -top-20 -right-20 w-40 h-40 bg-primary/20 rounded-full blur-3xl group-hover:bg-primary/30 transition-all duration-700" />
               <div className="absolute -bottom-10 -left-10 w-32 h-32 bg-accent/20 rounded-full blur-2xl" />
@@ -346,7 +365,7 @@ const HighRise = () => {
               </CardContent>
             </Card>
 
-            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-secondary/30 hover:border-secondary/60 hover:shadow-2xl transition-all duration-500 group">
+            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-secondary/30 hover:border-secondary/60 hover:shadow-2xl transition-all duration-500 group" style={{ transitionDelay: '100ms' }}>
               {/* Decorative gradient orbs */}
               <div className="absolute -top-20 -right-20 w-40 h-40 bg-secondary/20 rounded-full blur-3xl group-hover:bg-secondary/30 transition-all duration-700" />
               <div className="absolute -bottom-10 -left-10 w-32 h-32 bg-primary/20 rounded-full blur-2xl" />
@@ -398,7 +417,7 @@ const HighRise = () => {
               </CardContent>
             </Card>
 
-            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-accent/30 hover:border-accent/60 hover:shadow-2xl transition-all duration-500 group">
+            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-accent/30 hover:border-accent/60 hover:shadow-2xl transition-all duration-500 group" style={{ transitionDelay: '200ms' }}>
               {/* Decorative gradient orbs */}
               <div className="absolute -top-20 -right-20 w-40 h-40 bg-accent/20 rounded-full blur-3xl group-hover:bg-accent/30 transition-all duration-700" />
               <div className="absolute -bottom-10 -left-10 w-32 h-32 bg-secondary/20 rounded-full blur-2xl" />
@@ -450,7 +469,7 @@ const HighRise = () => {
               </CardContent>
             </Card>
 
-            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-primary/30 hover:border-primary/60 hover:shadow-2xl transition-all duration-500 group">
+            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-primary/30 hover:border-primary/60 hover:shadow-2xl transition-all duration-500 group" style={{ transitionDelay: '300ms' }}>
               {/* Decorative gradient orbs */}
               <div className="absolute -top-20 -right-20 w-40 h-40 bg-primary/20 rounded-full blur-3xl group-hover:bg-primary/30 transition-all duration-700" />
               <div className="absolute -bottom-10 -left-10 w-32 h-32 bg-accent/20 rounded-full blur-2xl" />
@@ -515,8 +534,15 @@ const HighRise = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
-            <Card>
+          <div 
+            ref={lcaSection.ref}
+            className={`grid md:grid-cols-3 gap-8 transition-all duration-700 ${
+              lcaSection.isVisible 
+                ? 'opacity-100 translate-y-0' 
+                : 'opacity-0 translate-y-20'
+            }`}
+          >
+            <Card style={{ transitionDelay: '0ms' }}>
               <CardContent className="p-8">
                 <h3 className="font-bold mb-6 text-center text-xl">Construction Phase</h3>
                 <div className="space-y-4">
@@ -545,7 +571,7 @@ const HighRise = () => {
               </CardContent>
             </Card>
 
-            <Card>
+            <Card style={{ transitionDelay: '100ms' }}>
               <CardContent className="p-8">
                 <h3 className="font-bold mb-6 text-center text-xl">Operational Phase</h3>
                 <div className="space-y-4">
@@ -574,7 +600,7 @@ const HighRise = () => {
               </CardContent>
             </Card>
 
-            <Card>
+            <Card style={{ transitionDelay: '200ms' }}>
               <CardContent className="p-8">
                 <h3 className="font-bold mb-6 text-center text-xl">End-of-Life</h3>
                 <div className="space-y-4">
@@ -641,9 +667,16 @@ const HighRise = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
+          <div 
+            ref={institutionalSection.ref}
+            className={`grid md:grid-cols-3 gap-8 transition-all duration-700 ${
+              institutionalSection.isVisible 
+                ? 'opacity-100 translate-y-0' 
+                : 'opacity-0 translate-y-20'
+            }`}
+          >
             {/* Excellence Card 1 */}
-            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-primary/50">
+            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-primary/50" style={{ transitionDelay: '0ms' }}>
               <CardContent className="p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <div className="p-3 bg-gradient-to-br from-primary to-accent rounded-xl">
@@ -675,7 +708,7 @@ const HighRise = () => {
             </Card>
 
             {/* Excellence Card 2 */}
-            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-secondary/50">
+            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-secondary/50" style={{ transitionDelay: '100ms' }}>
               <CardContent className="p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <div className="p-3 bg-gradient-to-br from-secondary to-primary rounded-xl">
@@ -707,7 +740,7 @@ const HighRise = () => {
             </Card>
 
             {/* Excellence Card 3 */}
-            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-accent/50">
+            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-accent/50" style={{ transitionDelay: '200ms' }}>
               <CardContent className="p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <div className="p-3 bg-gradient-to-br from-accent to-secondary rounded-xl">
@@ -739,7 +772,7 @@ const HighRise = () => {
             </Card>
 
             {/* Excellence Card 4 */}
-            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-primary/50">
+            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-primary/50" style={{ transitionDelay: '300ms' }}>
               <CardContent className="p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <div className="p-3 bg-gradient-to-br from-primary to-secondary rounded-xl">
@@ -771,7 +804,7 @@ const HighRise = () => {
             </Card>
 
             {/* Excellence Card 5 */}
-            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-secondary/50">
+            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-secondary/50" style={{ transitionDelay: '400ms' }}>
               <CardContent className="p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <div className="p-3 bg-gradient-to-br from-secondary to-accent rounded-xl">
@@ -803,7 +836,7 @@ const HighRise = () => {
             </Card>
 
             {/* Excellence Card 6 */}
-            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-accent/50">
+            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-accent/50" style={{ transitionDelay: '500ms' }}>
               <CardContent className="p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <div className="p-3 bg-gradient-to-br from-accent to-primary rounded-xl">
