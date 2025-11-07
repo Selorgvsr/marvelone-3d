@@ -324,7 +324,7 @@ const Interior = () => {
             spaceSavingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
           }`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-primary-foreground">
-              Personalised <span className="text-primary bg-primary/20 px-3 py-1 rounded-lg">Space Saving Solutions</span>
+              Personalised <span className="text-foreground bg-background/95 px-3 py-1 rounded-lg shadow-lg">Space Saving Solutions</span>
             </h2>
             <p className="text-primary-foreground/80 text-lg max-w-3xl mx-auto">
               Maximize every inch with intelligent, multi-functional design
