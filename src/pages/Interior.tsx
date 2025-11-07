@@ -292,7 +292,7 @@ const Interior = () => {
                   </div>
                 </div>
                 <div className={`p-8 md:p-12 transition-all duration-700 ${spaceSavingAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
-                  <h3 className="text-2xl font-semibold mb-6 text-primary">
+                  <h3 className="text-2xl font-semibold mb-6 text-black">
                     Smart Design for Every Inch of Space
                   </h3>
                   <p className="text-primary-foreground/90 leading-relaxed mb-8">
@@ -303,7 +303,7 @@ const Interior = () => {
                     ingenious storage systems that keep everything organized yet accessible.
                   </p>
                   
-                  <h3 className="text-2xl font-semibold mb-6 text-primary">
+                  <h3 className="text-2xl font-semibold mb-6 text-black">
                     Creative Storage Without Compromise
                   </h3>
                   <p className="text-primary-foreground/90 leading-relaxed mb-8">
@@ -314,7 +314,7 @@ const Interior = () => {
                     organization systems ensures everything has its place while maintaining clean, uncluttered sight lines.
                   </p>
                   
-                  <h3 className="text-2xl font-semibold mb-6 text-primary">
+                  <h3 className="text-2xl font-semibold mb-6 text-black">
                     Compact Living with Maximum Comfort
                   </h3>
                   <p className="text-primary-foreground/90 leading-relaxed">
@@ -415,7 +415,7 @@ const Interior = () => {
                   </div>
                 </div>
                 <div className={`p-8 md:p-12 transition-all duration-700 ${bedroomAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
-                  <h3 className="text-2xl font-semibold mb-6 text-primary">
+                  <h3 className="text-2xl font-semibold mb-6 text-black">
                     Wake Up to Comfort Every Day
                   </h3>
                   <p className="text-primary-foreground/90 leading-relaxed mb-8">
@@ -427,7 +427,7 @@ const Interior = () => {
                     dedicated dressing areas that enhance your daily routines.
                   </p>
                   
-                  <h3 className="text-2xl font-semibold mb-6 text-primary">
+                  <h3 className="text-2xl font-semibold mb-6 text-black">
                     Personal Sanctuaries Tailored for You
                   </h3>
                   <p className="text-primary-foreground/90 leading-relaxed mb-8">
@@ -439,7 +439,7 @@ const Interior = () => {
                     bedroom becomes a true extension of your identity.
                   </p>
                   
-                  <h3 className="text-2xl font-semibold mb-6 text-primary">
+                  <h3 className="text-2xl font-semibold mb-6 text-black">
                     Creating Harmony Between Design and Calm
                   </h3>
                   <p className="text-primary-foreground/90 leading-relaxed">
