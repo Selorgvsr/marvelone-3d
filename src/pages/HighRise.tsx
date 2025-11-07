@@ -346,59 +346,158 @@ const HighRise = () => {
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-all duration-300 border-secondary/20">
-              <CardContent className="p-6">
-                <div className="p-3 bg-gradient-to-br from-secondary to-primary rounded-xl w-fit mb-4">
-                  <Zap className="w-6 h-6 text-white" />
-                </div>
-                <h3 className="text-lg font-bold mb-2">Solar Power</h3>
-                <p className="text-muted-foreground mb-4">
-                  Integrating rooftop solar arrays and building-integrated photovoltaics that generate 40% of building energy needs with smart grid connectivity.
-                </p>
-                <div className="space-y-2">
-                  <div className="flex justify-between text-sm">
-                    <span>Energy Gen.</span>
-                    <span className="font-semibold text-secondary">91%</span>
+            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-secondary/30 hover:border-secondary/60 hover:shadow-2xl transition-all duration-500 group">
+              {/* Decorative gradient orbs */}
+              <div className="absolute -top-20 -right-20 w-40 h-40 bg-secondary/20 rounded-full blur-3xl group-hover:bg-secondary/30 transition-all duration-700" />
+              <div className="absolute -bottom-10 -left-10 w-32 h-32 bg-primary/20 rounded-full blur-2xl" />
+              
+              <CardContent className="p-8 relative z-10">
+                <div className="flex items-start justify-between mb-4">
+                  <div className="p-3 bg-gradient-to-br from-secondary via-primary to-secondary rounded-xl shadow-lg shadow-secondary/20">
+                    <Zap className="w-7 h-7 text-white" />
                   </div>
-                  <Progress value={91} className="bg-secondary/20" />
+                  <span className="px-3 py-1 bg-secondary/20 border border-secondary/40 rounded-full text-xs font-bold text-secondary">
+                    RENEWABLE
+                  </span>
+                </div>
+                
+                <h3 className="text-2xl font-bold mb-3 text-white">Solar Power Integration</h3>
+                
+                <p className="text-slate-200 mb-6 leading-relaxed">
+                  Integrating state-of-the-art rooftop solar arrays and building-integrated photovoltaic (BIPV) systems that generate 40% of building energy needs with seamless smart grid connectivity. Our advanced solar solutions feature high-efficiency panels, intelligent energy storage systems, and real-time monitoring dashboards. The integration reduces utility costs, ensures energy independence, and contributes to carbon-neutral operations.
+                </p>
+                
+                <div className="space-y-3 mb-6">
+                  <div className="flex items-center gap-2 text-slate-300">
+                    <Check className="w-4 h-4 text-secondary shrink-0" />
+                    <span className="text-sm">40% building energy generation</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-slate-300">
+                    <Check className="w-4 h-4 text-secondary shrink-0" />
+                    <span className="text-sm">Smart grid connectivity</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-slate-300">
+                    <Check className="w-4 h-4 text-secondary shrink-0" />
+                    <span className="text-sm">Energy storage systems</span>
+                  </div>
+                </div>
+                
+                <div className="space-y-2 pt-4 border-t border-slate-700/50">
+                  <div className="flex justify-between text-sm">
+                    <span className="text-slate-400">Energy Generation</span>
+                    <span className="font-bold text-secondary text-lg">91%</span>
+                  </div>
+                  <div className="relative h-3 bg-slate-800 rounded-full overflow-hidden">
+                    <div className="absolute inset-0 bg-gradient-to-r from-secondary via-primary to-secondary opacity-20" />
+                    <div 
+                      className="h-full bg-gradient-to-r from-secondary to-primary rounded-full shadow-lg shadow-secondary/50 transition-all duration-1000"
+                      style={{ width: '91%' }}
+                    />
+                  </div>
                 </div>
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-all duration-300 border-accent/20">
-              <CardContent className="p-6">
-                <div className="p-3 bg-gradient-to-br from-accent to-secondary rounded-xl w-fit mb-4">
-                  <TrendingUp className="w-6 h-6 text-white" />
-                </div>
-                <h3 className="text-lg font-bold mb-2">Green Roofs</h3>
-                <p className="text-muted-foreground mb-4">
-                  Designing expansive vegetated rooftops that reduce urban heat island effect, manage stormwater, and provide community green spaces.
-                </p>
-                <div className="space-y-2">
-                  <div className="flex justify-between text-sm">
-                    <span>Coverage</span>
-                    <span className="font-semibold text-accent">87%</span>
+            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-accent/30 hover:border-accent/60 hover:shadow-2xl transition-all duration-500 group">
+              {/* Decorative gradient orbs */}
+              <div className="absolute -top-20 -right-20 w-40 h-40 bg-accent/20 rounded-full blur-3xl group-hover:bg-accent/30 transition-all duration-700" />
+              <div className="absolute -bottom-10 -left-10 w-32 h-32 bg-secondary/20 rounded-full blur-2xl" />
+              
+              <CardContent className="p-8 relative z-10">
+                <div className="flex items-start justify-between mb-4">
+                  <div className="p-3 bg-gradient-to-br from-accent via-secondary to-accent rounded-xl shadow-lg shadow-accent/20">
+                    <TrendingUp className="w-7 h-7 text-white" />
                   </div>
-                  <Progress value={87} className="bg-accent/20" />
+                  <span className="px-3 py-1 bg-accent/20 border border-accent/40 rounded-full text-xs font-bold text-accent">
+                    ECO-SMART
+                  </span>
+                </div>
+                
+                <h3 className="text-2xl font-bold mb-3 text-white">Green Roofs & Gardens</h3>
+                
+                <p className="text-slate-200 mb-6 leading-relaxed">
+                  Designing expansive vegetated rooftops and vertical gardens that reduce urban heat island effect by up to 5°C, manage stormwater runoff, and provide valuable community green spaces. Our living roof systems feature native plant species, automated irrigation, and biodiversity habitats. These sustainable spaces improve air quality, extend roof lifespan by 2-3x, and create recreational areas that enhance urban well-being.
+                </p>
+                
+                <div className="space-y-3 mb-6">
+                  <div className="flex items-center gap-2 text-slate-300">
+                    <Check className="w-4 h-4 text-accent shrink-0" />
+                    <span className="text-sm">Urban heat island mitigation</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-slate-300">
+                    <Check className="w-4 h-4 text-accent shrink-0" />
+                    <span className="text-sm">Stormwater management</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-slate-300">
+                    <Check className="w-4 h-4 text-accent shrink-0" />
+                    <span className="text-sm">Community green spaces</span>
+                  </div>
+                </div>
+                
+                <div className="space-y-2 pt-4 border-t border-slate-700/50">
+                  <div className="flex justify-between text-sm">
+                    <span className="text-slate-400">Green Coverage</span>
+                    <span className="font-bold text-accent text-lg">87%</span>
+                  </div>
+                  <div className="relative h-3 bg-slate-800 rounded-full overflow-hidden">
+                    <div className="absolute inset-0 bg-gradient-to-r from-accent via-secondary to-accent opacity-20" />
+                    <div 
+                      className="h-full bg-gradient-to-r from-accent to-secondary rounded-full shadow-lg shadow-accent/50 transition-all duration-1000"
+                      style={{ width: '87%' }}
+                    />
+                  </div>
                 </div>
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-all duration-300 border-primary/20">
-              <CardContent className="p-6">
-                <div className="p-3 bg-gradient-to-br from-primary to-accent rounded-xl w-fit mb-4">
-                  <Award className="w-6 h-6 text-white" />
-                </div>
-                <h3 className="text-lg font-bold mb-2">ESG Compliance</h3>
-                <p className="text-muted-foreground mb-4">
-                  Maintaining rigorous environmental, social, and governance standards with transparent reporting and third-party auditing across all projects.
-                </p>
-                <div className="space-y-2">
-                  <div className="flex justify-between text-sm">
-                    <span>Standards</span>
-                    <span className="font-semibold text-primary">96%</span>
+            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-primary/30 hover:border-primary/60 hover:shadow-2xl transition-all duration-500 group">
+              {/* Decorative gradient orbs */}
+              <div className="absolute -top-20 -right-20 w-40 h-40 bg-primary/20 rounded-full blur-3xl group-hover:bg-primary/30 transition-all duration-700" />
+              <div className="absolute -bottom-10 -left-10 w-32 h-32 bg-accent/20 rounded-full blur-2xl" />
+              
+              <CardContent className="p-8 relative z-10">
+                <div className="flex items-start justify-between mb-4">
+                  <div className="p-3 bg-gradient-to-br from-primary via-accent to-primary rounded-xl shadow-lg shadow-primary/20">
+                    <Award className="w-7 h-7 text-white" />
                   </div>
-                  <Progress value={96} />
+                  <span className="px-3 py-1 bg-primary/20 border border-primary/40 rounded-full text-xs font-bold text-primary">
+                    CERTIFIED
+                  </span>
+                </div>
+                
+                <h3 className="text-2xl font-bold mb-3 text-white">ESG Compliance Excellence</h3>
+                
+                <p className="text-slate-200 mb-6 leading-relaxed">
+                  Maintaining rigorous Environmental, Social, and Governance (ESG) standards with comprehensive transparent reporting and third-party auditing across all construction projects. Our ESG framework encompasses carbon tracking, ethical labor practices, community engagement programs, and long-term sustainability goals. We ensure full compliance with international standards while delivering measurable positive impact on society and the environment.
+                </p>
+                
+                <div className="space-y-3 mb-6">
+                  <div className="flex items-center gap-2 text-slate-300">
+                    <Check className="w-4 h-4 text-primary shrink-0" />
+                    <span className="text-sm">Third-party ESG auditing</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-slate-300">
+                    <Check className="w-4 h-4 text-primary shrink-0" />
+                    <span className="text-sm">Transparent impact reporting</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-slate-300">
+                    <Check className="w-4 h-4 text-primary shrink-0" />
+                    <span className="text-sm">International compliance</span>
+                  </div>
+                </div>
+                
+                <div className="space-y-2 pt-4 border-t border-slate-700/50">
+                  <div className="flex justify-between text-sm">
+                    <span className="text-slate-400">Standards Met</span>
+                    <span className="font-bold text-primary text-lg">96%</span>
+                  </div>
+                  <div className="relative h-3 bg-slate-800 rounded-full overflow-hidden">
+                    <div className="absolute inset-0 bg-gradient-to-r from-primary via-accent to-primary opacity-20" />
+                    <div 
+                      className="h-full bg-gradient-to-r from-primary to-accent rounded-full shadow-lg shadow-primary/50 transition-all duration-1000"
+                      style={{ width: '96%' }}
+                    />
+                  </div>
                 </div>
               </CardContent>
             </Card>
