@@ -69,37 +69,55 @@ const MidRise = () => {
             ))}
           </div>
 
-          <Card className="p-8 bg-gradient-to-br from-card via-card to-muted/30 border-2 animate-fade-in">
-            <div className="grid md:grid-cols-2 gap-8">
-              <div>
-                <h3 className="text-2xl font-bold mb-4 text-foreground">Foundation Excellence</h3>
-                <p className="text-muted-foreground mb-4">
+          <Card className="p-10 bg-gradient-to-br from-slate-900/90 via-slate-800/90 to-slate-900/90 border-2 border-primary/30 shadow-2xl animate-fade-in relative overflow-hidden">
+            <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-accent/5"></div>
+            <div className="absolute top-0 right-0 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
+            <div className="absolute bottom-0 left-0 w-64 h-64 bg-accent/10 rounded-full blur-3xl"></div>
+            
+            <div className="grid md:grid-cols-2 gap-10 relative z-10">
+              <div className="space-y-5">
+                <div className="inline-block px-4 py-2 bg-primary/20 rounded-full border border-primary/30 mb-2">
+                  <span className="text-primary font-semibold text-sm">Core Technology</span>
+                </div>
+                <h3 className="text-3xl font-bold text-white mb-4 leading-tight">Foundation Excellence</h3>
+                <p className="text-slate-200 leading-relaxed text-base">
                   Our advanced foundation systems utilize state-of-the-art deep piling technology, 
                   engineered to provide unparalleled stability for mid-rise structures. Through comprehensive 
                   soil stabilization techniques and geotechnical analysis, we ensure optimal load distribution 
                   and long-term structural integrity.
                 </p>
-                <p className="text-muted-foreground mb-4">
+                <p className="text-slate-200 leading-relaxed text-base">
                   Each foundation is designed with earthquake-resistant capabilities, incorporating seismic 
                   isolation systems and flexible connection points that allow controlled movement during ground 
                   motion. Advanced waterproofing membranes and drainage systems protect against moisture 
                   intrusion and groundwater pressure.
                 </p>
+                <div className="flex items-center gap-3 pt-4">
+                  <div className="w-12 h-1 bg-gradient-to-r from-primary to-accent rounded-full"></div>
+                  <span className="text-primary font-semibold text-sm">Industry Leading</span>
+                </div>
               </div>
-              <div>
-                <h3 className="text-2xl font-bold mb-4 text-foreground">Technical Innovation</h3>
-                <p className="text-muted-foreground mb-4">
+              <div className="space-y-5">
+                <div className="inline-block px-4 py-2 bg-accent/20 rounded-full border border-accent/30 mb-2">
+                  <span className="text-accent font-semibold text-sm">Innovation</span>
+                </div>
+                <h3 className="text-3xl font-bold text-white mb-4 leading-tight">Technical Innovation</h3>
+                <p className="text-slate-200 leading-relaxed text-base">
                   We employ cutting-edge monitoring systems that continuously assess foundation performance, 
                   including settlement sensors and load cells that provide real-time data throughout the 
                   building's lifecycle. Our concrete mix designs incorporate high-performance additives for 
                   enhanced durability and resistance to environmental factors.
                 </p>
-                <p className="text-muted-foreground">
+                <p className="text-slate-200 leading-relaxed text-base">
                   Pre-construction soil testing and computer-aided foundation design ensure that every project 
                   meets or exceeds local building codes and international standards. Our commitment to quality 
                   includes comprehensive quality control procedures and third-party verification at every stage 
                   of foundation construction.
                 </p>
+                <div className="flex items-center gap-3 pt-4">
+                  <div className="w-12 h-1 bg-gradient-to-r from-accent to-primary rounded-full"></div>
+                  <span className="text-accent font-semibold text-sm">Certified Quality</span>
+                </div>
               </div>
             </div>
           </Card>
