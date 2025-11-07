@@ -174,30 +174,47 @@ const Interior = () => {
             ))}
           </div>
 
-          <div className="grid md:grid-cols-2 gap-12">
-            <div>
-              <h3 className="text-2xl font-semibold mb-4 text-accent">
-                Collaboration with Our Expert Designers
-              </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                Work directly with our award-winning design team who bring years of expertise and creative vision to your project. 
-                We believe in collaborative partnerships where your input shapes every decision. Through regular design reviews 
-                and interactive presentations, we ensure you're involved at every milestone. Our designers leverage cutting-edge 
-                technology including photorealistic 3D visualizations, allowing you to experience your space before construction begins.
-              </p>
-            </div>
-            <div>
-              <h3 className="text-2xl font-semibold mb-4 text-accent">
-                Seamless Execution with On-Time Delivery
-              </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                From material selection to final installation, we manage every detail with precision and care. Our dedicated 
-                project managers coordinate with skilled craftsmen and trusted vendors to ensure flawless execution. We maintain 
-                transparent communication throughout the process, providing regular updates and addressing concerns promptly. 
-                Quality assurance checks at each stage guarantee that the finished space exceeds your expectations while adhering 
-                to agreed timelines and budgets.
-              </p>
-            </div>
+          <div className="grid md:grid-cols-2 gap-8">
+            <Card className="group relative overflow-hidden bg-gradient-to-br from-primary/20 via-primary/10 to-transparent border-primary/30 hover:shadow-glow transition-all duration-500 hover:scale-[1.02]">
+              <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <CardContent className="p-8 relative z-10">
+                <div className="w-14 h-14 rounded-full bg-primary/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500">
+                  <svg className="w-7 h-7 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                  </svg>
+                </div>
+                <h3 className="text-2xl font-bold mb-4 text-foreground group-hover:text-primary transition-colors duration-300">
+                  Collaboration with Our Expert Designers
+                </h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  Work directly with our award-winning design team who bring years of expertise and creative vision to your project. 
+                  We believe in collaborative partnerships where your input shapes every decision. Through regular design reviews 
+                  and interactive presentations, we ensure you're involved at every milestone. Our designers leverage cutting-edge 
+                  technology including photorealistic 3D visualizations, allowing you to experience your space before construction begins.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="group relative overflow-hidden bg-gradient-to-br from-accent/20 via-accent/10 to-transparent border-accent/30 hover:shadow-glow transition-all duration-500 hover:scale-[1.02]">
+              <div className="absolute inset-0 bg-gradient-to-br from-accent/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <CardContent className="p-8 relative z-10">
+                <div className="w-14 h-14 rounded-full bg-accent/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500">
+                  <svg className="w-7 h-7 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <h3 className="text-2xl font-bold mb-4 text-foreground group-hover:text-accent transition-colors duration-300">
+                  Seamless Execution with On-Time Delivery
+                </h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  From material selection to final installation, we manage every detail with precision and care. Our dedicated 
+                  project managers coordinate with skilled craftsmen and trusted vendors to ensure flawless execution. We maintain 
+                  transparent communication throughout the process, providing regular updates and addressing concerns promptly. 
+                  Quality assurance checks at each stage guarantee that the finished space exceeds your expectations while adhering 
+                  to agreed timelines and budgets.
+                </p>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
