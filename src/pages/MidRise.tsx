@@ -402,15 +402,46 @@ const MidRise = () => {
 
           <div className="grid md:grid-cols-4 gap-6 mt-12">
             {[
-              { icon: "🏋️", title: "Fitness Center", desc: "Modern equipment & wellness facilities" },
-              { icon: "🌿", title: "Rooftop Gardens", desc: "Green spaces with panoramic views" },
-              { icon: "💼", title: "Co-Working Spaces", desc: "Professional work environments" },
-              { icon: "🎯", title: "Smart Technology", desc: "Integrated home automation systems" }
+              { 
+                icon: "🏋️", 
+                title: "Fitness Center", 
+                desc: "Modern equipment & wellness facilities",
+                gradient: "from-orange-500/20 via-red-500/20 to-pink-500/20",
+                iconBg: "bg-gradient-to-br from-orange-500 to-red-500"
+              },
+              { 
+                icon: "🌿", 
+                title: "Rooftop Gardens", 
+                desc: "Green spaces with panoramic views",
+                gradient: "from-green-500/20 via-emerald-500/20 to-teal-500/20",
+                iconBg: "bg-gradient-to-br from-green-500 to-emerald-500"
+              },
+              { 
+                icon: "💼", 
+                title: "Co-Working Spaces", 
+                desc: "Professional work environments",
+                gradient: "from-blue-500/20 via-indigo-500/20 to-purple-500/20",
+                iconBg: "bg-gradient-to-br from-blue-500 to-indigo-500"
+              },
+              { 
+                icon: "🎯", 
+                title: "Smart Technology", 
+                desc: "Integrated home automation systems",
+                gradient: "from-purple-500/20 via-fuchsia-500/20 to-pink-500/20",
+                iconBg: "bg-gradient-to-br from-purple-500 to-fuchsia-500"
+              }
             ].map((item, idx) => (
-              <Card key={idx} className="p-6 text-center hover-scale animate-fade-in bg-gradient-to-b from-card to-muted/30" style={{ animationDelay: `${idx * 0.1}s` }}>
-                <div className="text-4xl mb-3">{item.icon}</div>
-                <h3 className="text-lg font-bold mb-2 text-foreground">{item.title}</h3>
-                <p className="text-muted-foreground text-sm">{item.desc}</p>
+              <Card 
+                key={idx} 
+                className={`p-8 text-center hover-scale animate-fade-in bg-gradient-to-br ${item.gradient} backdrop-blur-sm border-2 border-white/10 shadow-lg hover:shadow-2xl transition-all duration-300 group relative overflow-hidden`} 
+                style={{ animationDelay: `${idx * 0.1}s` }}
+              >
+                <div className="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div className={`relative inline-flex items-center justify-center w-20 h-20 rounded-2xl ${item.iconBg} shadow-lg mb-4 transform group-hover:scale-110 group-hover:rotate-6 transition-all duration-300`}>
+                  <span className="text-4xl">{item.icon}</span>
+                </div>
+                <h3 className="text-xl font-bold mb-3 text-foreground relative">{item.title}</h3>
+                <p className="text-muted-foreground relative">{item.desc}</p>
               </Card>
             ))}
           </div>
