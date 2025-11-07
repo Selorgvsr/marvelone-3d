@@ -109,11 +109,13 @@ const Header = () => {
           </nav>
 
           {/* Contact Button */}
-          <Button 
-            className="bg-[#10b981] hover:bg-[#059669] text-white font-medium rounded-md px-6"
-          >
-            Contact Us
-          </Button>
+          <Link to="/contact">
+            <Button 
+              className="bg-[#10b981] hover:bg-[#059669] text-white font-medium rounded-md px-6"
+            >
+              Contact Us
+            </Button>
+          </Link>
         </div>
       </div>
     </header>
