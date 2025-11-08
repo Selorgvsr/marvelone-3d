@@ -1,12 +1,9 @@
 import { Linkedin, Youtube, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-
 const Footer = () => {
   const currentYear = new Date().getFullYear();
-
-  return (
-    <footer className="bg-gradient-to-b from-[#0a1628] to-[#050b16] text-primary-foreground py-16">
+  return <footer className="bg-gradient-to-b from-[#0a1628] to-[#050b16] text-primary-foreground py-16">
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Brand Info */}
@@ -26,7 +23,7 @@ const Footer = () => {
               <li><a href="/about" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">About Us</a></li>
               <li><a href="/sustainability" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Sustainability</a></li>
               <li><a href="/safety" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Safety</a></li>
-              <li><a href="#locations" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Locations</a></li>
+              
             </ul>
           </div>
 
@@ -46,11 +43,7 @@ const Footer = () => {
               Get the latest project updates and industry insights.
             </p>
             <div className="flex flex-col gap-2">
-              <Input 
-                type="email" 
-                placeholder="Enter your email" 
-                className="bg-background/10 border-primary-foreground/20 text-primary-foreground placeholder:text-primary-foreground/50"
-              />
+              <Input type="email" placeholder="Enter your email" className="bg-background/10 border-primary-foreground/20 text-primary-foreground placeholder:text-primary-foreground/50" />
               <Button className="bg-primary hover:bg-primary/90 text-white font-semibold">
                 Subscribe
               </Button>
@@ -76,8 +69,6 @@ const Footer = () => {
           </div>
         </div>
       </div>
-    </footer>
-  );
+    </footer>;
 };
-
 export default Footer;
