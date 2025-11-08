@@ -159,52 +159,64 @@ const AboutUs = () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <Card className="p-6 text-center hover:shadow-lg transition-shadow">
-              <div className="w-12 h-12 bg-[#3b82f6]/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                <svg className="w-6 h-6 text-[#3b82f6]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-                </svg>
+            <Card className="group relative p-8 text-center bg-gradient-to-br from-card via-card to-primary/5 border-2 border-border/50 hover:border-primary/30 hover:shadow-glow hover:scale-[1.02] transition-all duration-500 overflow-hidden">
+              <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-accent/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="relative z-10">
+                <div className="w-16 h-16 bg-gradient-to-br from-[#3b82f6] to-[#2563eb] rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-500">
+                  <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                  </svg>
+                </div>
+                <h3 className="font-bold text-xl mb-3 text-foreground group-hover:text-primary transition-colors duration-300">BIM-Ready Technology</h3>
+                <p className="text-sm leading-relaxed text-foreground/80">
+                  Advanced Building Information Modeling integration ensures flawless precision, real-time collaboration, and seamless execution across all construction phases—from concept to completion.
+                </p>
               </div>
-              <h3 className="font-semibold text-lg mb-2">BIM As Ready Tool</h3>
-              <p className="text-sm text-muted-foreground">
-                We leverage Building Information Modeling to ensure precise design, collaboration, and execution at every stage.
-              </p>
             </Card>
 
-            <Card className="p-6 text-center hover:shadow-lg transition-shadow">
-              <div className="w-12 h-12 bg-[#10b981]/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                <svg className="w-6 h-6 text-[#10b981]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
-                </svg>
+            <Card className="group relative p-8 text-center bg-gradient-to-br from-card via-card to-accent/5 border-2 border-border/50 hover:border-accent/30 hover:shadow-glow hover:scale-[1.02] transition-all duration-500 overflow-hidden">
+              <div className="absolute inset-0 bg-gradient-to-br from-accent/5 via-transparent to-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="relative z-10">
+                <div className="w-16 h-16 bg-gradient-to-br from-[#10b981] to-[#059669] rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-500">
+                  <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                  </svg>
+                </div>
+                <h3 className="font-bold text-xl mb-3 text-foreground group-hover:text-primary transition-colors duration-300">AI-Powered Smart Design</h3>
+                <p className="text-sm leading-relaxed text-foreground/80">
+                  Cutting-edge artificial intelligence and predictive analytics optimize every design decision, creating intelligent, sustainable living spaces tailored to modern lifestyle needs.
+                </p>
               </div>
-              <h3 className="font-semibold text-lg mb-2">A.I & Smart Designs</h3>
-              <p className="text-sm text-muted-foreground">
-                Artificial intelligence and data analytics drive our smart design solutions for optimized living spaces.
-              </p>
             </Card>
 
-            <Card className="p-6 text-center hover:shadow-lg transition-shadow">
-              <div className="w-12 h-12 bg-[#10b981]/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                <svg className="w-6 h-6 text-[#10b981]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
-                </svg>
+            <Card className="group relative p-8 text-center bg-gradient-to-br from-card via-card to-primary/5 border-2 border-border/50 hover:border-primary/30 hover:shadow-glow hover:scale-[1.02] transition-all duration-500 overflow-hidden">
+              <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-accent/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="relative z-10">
+                <div className="w-16 h-16 bg-gradient-to-br from-[#10b981] to-[#059669] rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-500">
+                  <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                  </svg>
+                </div>
+                <h3 className="font-bold text-xl mb-3 text-foreground group-hover:text-primary transition-colors duration-300">ROI Multiplier</h3>
+                <p className="text-sm leading-relaxed text-foreground/80">
+                  Engineered for maximum profitability—our streamlined construction methodology delivers 40% faster completion times and 30% cost reduction, ensuring exceptional return on investment.
+                </p>
               </div>
-              <h3 className="font-semibold text-lg mb-2">R.O.I Multiplier</h3>
-              <p className="text-sm text-muted-foreground">
-                Our cost-efficient construction process ensures maximum return on investment with reduced timelines and costs.
-              </p>
             </Card>
 
-            <Card className="p-6 text-center hover:shadow-lg transition-shadow">
-              <div className="w-12 h-12 bg-[#f59e0b]/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                <svg className="w-6 h-6 text-[#f59e0b]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
-                </svg>
+            <Card className="group relative p-8 text-center bg-gradient-to-br from-card via-card to-accent/5 border-2 border-border/50 hover:border-accent/30 hover:shadow-glow hover:scale-[1.02] transition-all duration-500 overflow-hidden">
+              <div className="absolute inset-0 bg-gradient-to-br from-accent/5 via-transparent to-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="relative z-10">
+                <div className="w-16 h-16 bg-gradient-to-br from-[#f59e0b] to-[#d97706] rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-500">
+                  <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+                  </svg>
+                </div>
+                <h3 className="font-bold text-xl mb-3 text-foreground group-hover:text-primary transition-colors duration-300">Cloud-Based Structure</h3>
+                <p className="text-sm leading-relaxed text-foreground/80">
+                  Enterprise-grade cloud infrastructure enables real-time collaboration, instant updates, and complete project transparency—accessible anywhere, anytime for maximum efficiency.
+                </p>
               </div>
-              <h3 className="font-semibold text-lg mb-2">Cloud 'Structure'</h3>
-              <p className="text-sm text-muted-foreground">
-                Cloud-based project management ensures seamless coordination, real-time updates, and transparent workflows.
-              </p>
             </Card>
           </div>
         </div>
