@@ -9,7 +9,8 @@ const Header = () => {
     "High-rise",
     "Interior",
     "Organic Homes",
-    "Projects"
+    "Projects",
+    "About Us"
   ];
 
   return (
@@ -102,6 +103,17 @@ const Header = () => {
                   <Link
                     key={item}
                     to="/projects"
+                    className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors"
+                  >
+                    {item}
+                  </Link>
+                );
+              }
+              if (item === "About Us") {
+                return (
+                  <Link
+                    key={item}
+                    to="/about"
                     className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors"
                   >
                     {item}
