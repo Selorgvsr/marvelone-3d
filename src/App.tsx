@@ -7,6 +7,10 @@ import Index from "./pages/Index";
 import Residential from "./pages/Residential";
 import ThreeDPrinting from "./pages/ThreeDPrinting";
 import MidRise from "./pages/MidRise";
+import HighRise from "./pages/HighRise";
+import Interior from "./pages/Interior";
+import OrganicHomes from "./pages/OrganicHomes";
+import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -22,6 +26,10 @@ const App = () => (
           <Route path="/residential" element={<Residential />} />
           <Route path="/3d-printing-home" element={<ThreeDPrinting />} />
           <Route path="/mid-rise" element={<MidRise />} />
+          <Route path="/high-rise" element={<HighRise />} />
+          <Route path="/interior" element={<Interior />} />
+          <Route path="/organic-homes" element={<OrganicHomes />} />
+          <Route path="/contact" element={<Contact />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

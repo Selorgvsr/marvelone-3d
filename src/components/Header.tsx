@@ -63,6 +63,39 @@ const Header = () => {
                   </Link>
                 );
               }
+              if (item === "High-rise") {
+                return (
+                  <Link
+                    key={item}
+                    to="/high-rise"
+                    className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors"
+                  >
+                    {item}
+                  </Link>
+                );
+              }
+              if (item === "Interior") {
+                return (
+                  <Link
+                    key={item}
+                    to="/interior"
+                    className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors"
+                  >
+                    {item}
+                  </Link>
+                );
+              }
+              if (item === "Organic Homes") {
+                return (
+                  <Link
+                    key={item}
+                    to="/organic-homes"
+                    className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors"
+                  >
+                    {item}
+                  </Link>
+                );
+              }
               return (
                 <a
                   key={item}
@@ -76,11 +109,13 @@ const Header = () => {
           </nav>
 
           {/* Contact Button */}
-          <Button 
-            className="bg-[#10b981] hover:bg-[#059669] text-white font-medium rounded-md px-6"
-          >
-            Contact Us
-          </Button>
+          <Link to="/contact">
+            <Button 
+              className="bg-[#10b981] hover:bg-[#059669] text-white font-medium rounded-md px-6"
+            >
+              Contact Us
+            </Button>
+          </Link>
         </div>
       </div>
     </header>

@@ -69,37 +69,55 @@ const MidRise = () => {
             ))}
           </div>
 
-          <Card className="p-8 bg-gradient-to-br from-card via-card to-muted/30 border-2 animate-fade-in">
-            <div className="grid md:grid-cols-2 gap-8">
-              <div>
-                <h3 className="text-2xl font-bold mb-4 text-foreground">Foundation Excellence</h3>
-                <p className="text-muted-foreground mb-4">
+          <Card className="p-10 bg-gradient-to-br from-slate-900/90 via-slate-800/90 to-slate-900/90 border-2 border-primary/30 shadow-2xl animate-fade-in relative overflow-hidden">
+            <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-accent/5"></div>
+            <div className="absolute top-0 right-0 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
+            <div className="absolute bottom-0 left-0 w-64 h-64 bg-accent/10 rounded-full blur-3xl"></div>
+            
+            <div className="grid md:grid-cols-2 gap-10 relative z-10">
+              <div className="space-y-5">
+                <div className="inline-block px-4 py-2 bg-primary/20 rounded-full border border-primary/30 mb-2">
+                  <span className="text-primary font-semibold text-sm">Core Technology</span>
+                </div>
+                <h3 className="text-3xl font-bold text-white mb-4 leading-tight">Foundation Excellence</h3>
+                <p className="text-slate-200 leading-relaxed text-base">
                   Our advanced foundation systems utilize state-of-the-art deep piling technology, 
                   engineered to provide unparalleled stability for mid-rise structures. Through comprehensive 
                   soil stabilization techniques and geotechnical analysis, we ensure optimal load distribution 
                   and long-term structural integrity.
                 </p>
-                <p className="text-muted-foreground mb-4">
+                <p className="text-slate-200 leading-relaxed text-base">
                   Each foundation is designed with earthquake-resistant capabilities, incorporating seismic 
                   isolation systems and flexible connection points that allow controlled movement during ground 
                   motion. Advanced waterproofing membranes and drainage systems protect against moisture 
                   intrusion and groundwater pressure.
                 </p>
+                <div className="flex items-center gap-3 pt-4">
+                  <div className="w-12 h-1 bg-gradient-to-r from-primary to-accent rounded-full"></div>
+                  <span className="text-primary font-semibold text-sm">Industry Leading</span>
+                </div>
               </div>
-              <div>
-                <h3 className="text-2xl font-bold mb-4 text-foreground">Technical Innovation</h3>
-                <p className="text-muted-foreground mb-4">
+              <div className="space-y-5">
+                <div className="inline-block px-4 py-2 bg-accent/20 rounded-full border border-accent/30 mb-2">
+                  <span className="text-accent font-semibold text-sm">Innovation</span>
+                </div>
+                <h3 className="text-3xl font-bold text-white mb-4 leading-tight">Technical Innovation</h3>
+                <p className="text-slate-200 leading-relaxed text-base">
                   We employ cutting-edge monitoring systems that continuously assess foundation performance, 
                   including settlement sensors and load cells that provide real-time data throughout the 
                   building's lifecycle. Our concrete mix designs incorporate high-performance additives for 
                   enhanced durability and resistance to environmental factors.
                 </p>
-                <p className="text-muted-foreground">
+                <p className="text-slate-200 leading-relaxed text-base">
                   Pre-construction soil testing and computer-aided foundation design ensure that every project 
                   meets or exceeds local building codes and international standards. Our commitment to quality 
                   includes comprehensive quality control procedures and third-party verification at every stage 
                   of foundation construction.
                 </p>
+                <div className="flex items-center gap-3 pt-4">
+                  <div className="w-12 h-1 bg-gradient-to-r from-accent to-primary rounded-full"></div>
+                  <span className="text-accent font-semibold text-sm">Certified Quality</span>
+                </div>
               </div>
             </div>
           </Card>
@@ -169,44 +187,86 @@ const MidRise = () => {
             ))}
           </div>
 
-          <Card className="p-8 bg-gradient-to-br from-primary/5 via-accent/5 to-card border-2 animate-fade-in">
-            <h3 className="text-2xl font-bold mb-6 text-foreground">Structural Engineering Excellence</h3>
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="space-y-4">
-                <p className="text-muted-foreground">
-                  Our structural framework solutions employ modern RCC and steel hybrid structures that combine 
-                  the compressive strength of concrete with the tensile capabilities of steel, creating buildings 
-                  that are both robust and flexible. Each structural element is precisely engineered using advanced 
-                  computational modeling to optimize material usage while maintaining superior safety margins.
-                </p>
-                <p className="text-muted-foreground">
-                  Seismic safety is integrated into every aspect of our framework design, with base isolators, 
-                  moment-resisting frames, and energy dissipation systems that protect occupants and property 
-                  during seismic events. Our structures meet and exceed international earthquake resistance standards.
-                </p>
-                <p className="text-muted-foreground">
-                  The use of modular structural components enables faster construction timelines without compromising 
-                  quality. These prefabricated elements are manufactured in controlled environments, ensuring consistent 
-                  quality and reducing on-site construction waste by up to 60%.
-                </p>
+          <Card className="p-10 bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-2 border-accent/30 shadow-2xl animate-fade-in relative overflow-hidden">
+            <div className="absolute inset-0 bg-gradient-to-br from-accent/5 via-transparent to-primary/5"></div>
+            <div className="absolute top-0 left-0 w-96 h-96 bg-accent/10 rounded-full blur-3xl"></div>
+            <div className="absolute bottom-0 right-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
+            
+            <div className="relative z-10">
+              <div className="flex items-center gap-4 mb-6">
+                <div className="inline-block px-4 py-2 bg-accent/20 rounded-full border border-accent/30">
+                  <span className="text-accent font-semibold text-sm">Structural Innovation</span>
+                </div>
+                <div className="flex-1 h-px bg-gradient-to-r from-accent/50 to-transparent"></div>
               </div>
-              <div className="space-y-4">
-                <p className="text-muted-foreground">
-                  Sustainable materials are at the core of our framework solutions, incorporating recycled steel, 
-                  low-carbon concrete alternatives, and eco-friendly additives that reduce the carbon footprint 
-                  of each project by up to 35%. We prioritize materials with Environmental Product Declarations 
-                  and third-party sustainability certifications.
-                </p>
-                <p className="text-muted-foreground">
-                  Advanced connection systems between structural elements ensure load transfer efficiency and 
-                  structural continuity throughout the building. These connections are designed for ease of 
-                  assembly while maintaining the highest standards of structural performance and long-term durability.
-                </p>
-                <p className="text-muted-foreground">
-                  Regular structural health monitoring systems can be integrated into the framework, providing 
-                  continuous assessment of building performance and early detection of any structural concerns, 
-                  ensuring peace of mind for building owners and occupants throughout the structure's lifespan.
-                </p>
+              
+              <h3 className="text-3xl font-bold mb-8 text-white leading-tight">Structural Engineering Excellence</h3>
+              
+              <div className="grid md:grid-cols-2 gap-10">
+                <div className="space-y-5">
+                  <div className="flex items-start gap-3">
+                    <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                    <p className="text-slate-200 leading-relaxed text-base">
+                      Our structural framework solutions employ modern RCC and steel hybrid structures that combine 
+                      the compressive strength of concrete with the tensile capabilities of steel, creating buildings 
+                      that are both robust and flexible. Each structural element is precisely engineered using advanced 
+                      computational modeling to optimize material usage while maintaining superior safety margins.
+                    </p>
+                  </div>
+                  
+                  <div className="flex items-start gap-3">
+                    <div className="w-2 h-2 rounded-full bg-accent mt-2 flex-shrink-0"></div>
+                    <p className="text-slate-200 leading-relaxed text-base">
+                      Seismic safety is integrated into every aspect of our framework design, with base isolators, 
+                      moment-resisting frames, and energy dissipation systems that protect occupants and property 
+                      during seismic events. Our structures meet and exceed international earthquake resistance standards.
+                    </p>
+                  </div>
+                  
+                  <div className="flex items-start gap-3">
+                    <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                    <p className="text-slate-200 leading-relaxed text-base">
+                      The use of modular structural components enables faster construction timelines without compromising 
+                      quality. These prefabricated elements are manufactured in controlled environments, ensuring consistent 
+                      quality and reducing on-site construction waste by up to 60%.
+                    </p>
+                  </div>
+                </div>
+                
+                <div className="space-y-5">
+                  <div className="flex items-start gap-3">
+                    <div className="w-2 h-2 rounded-full bg-accent mt-2 flex-shrink-0"></div>
+                    <p className="text-slate-200 leading-relaxed text-base">
+                      Sustainable materials are at the core of our framework solutions, incorporating recycled steel, 
+                      low-carbon concrete alternatives, and eco-friendly additives that reduce the carbon footprint 
+                      of each project by up to 35%. We prioritize materials with Environmental Product Declarations 
+                      and third-party sustainability certifications.
+                    </p>
+                  </div>
+                  
+                  <div className="flex items-start gap-3">
+                    <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                    <p className="text-slate-200 leading-relaxed text-base">
+                      Advanced connection systems between structural elements ensure load transfer efficiency and 
+                      structural continuity throughout the building. These connections are designed for ease of 
+                      assembly while maintaining the highest standards of structural performance and long-term durability.
+                    </p>
+                  </div>
+                  
+                  <div className="flex items-start gap-3">
+                    <div className="w-2 h-2 rounded-full bg-accent mt-2 flex-shrink-0"></div>
+                    <p className="text-slate-200 leading-relaxed text-base">
+                      Regular structural health monitoring systems can be integrated into the framework, providing 
+                      continuous assessment of building performance and early detection of any structural concerns, 
+                      ensuring peace of mind for building owners and occupants throughout the structure's lifespan.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="flex items-center gap-4 mt-8 pt-6 border-t border-white/10">
+                <div className="w-16 h-1 bg-gradient-to-r from-accent via-primary to-accent rounded-full"></div>
+                <span className="text-white/90 font-semibold text-sm">Certified & Tested Solutions</span>
               </div>
             </div>
           </Card>
@@ -365,52 +425,128 @@ const MidRise = () => {
             ))}
           </div>
 
-          <Card className="p-8 bg-gradient-to-br from-card via-accent/10 to-primary/10 border-2 animate-fade-in">
-            <div className="grid md:grid-cols-2 gap-8">
-              <div>
-                <h3 className="text-2xl font-bold mb-4 text-foreground">Lifestyle Amenities</h3>
-                <p className="text-muted-foreground mb-4">
-                  Our mid-rise developments redefine urban living with thoughtfully curated amenities that cater to modern 
-                  lifestyles. Rooftop gardens and green terraces provide serene outdoor spaces where residents can relax, 
-                  socialize, and enjoy stunning city views. These spaces feature sustainable landscaping, comfortable seating 
-                  areas, and often include outdoor kitchens and entertainment zones perfect for gatherings.
-                </p>
-                <p className="text-muted-foreground mb-4">
-                  Smart home technology is seamlessly integrated into every residence, offering residents complete control 
-                  over lighting, climate, security, and entertainment systems through intuitive mobile apps. Voice-activated 
-                  controls, automated blinds, and energy monitoring systems provide convenience while optimizing energy 
-                  efficiency and reducing utility costs.
-                </p>
+          <Card className="p-10 bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-2 border-primary/30 shadow-2xl animate-fade-in relative overflow-hidden">
+            <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-accent/5"></div>
+            <div className="absolute top-0 right-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
+            <div className="absolute bottom-0 left-0 w-96 h-96 bg-accent/10 rounded-full blur-3xl"></div>
+            
+            <div className="relative z-10">
+              <div className="flex items-center gap-4 mb-6">
+                <div className="inline-block px-4 py-2 bg-primary/20 rounded-full border border-primary/30">
+                  <span className="text-primary font-semibold text-sm">Premium Living</span>
+                </div>
+                <div className="flex-1 h-px bg-gradient-to-r from-primary/50 to-transparent"></div>
               </div>
-              <div>
-                <h3 className="text-2xl font-bold mb-4 text-foreground">Modern Interior Design</h3>
-                <p className="text-muted-foreground mb-4">
-                  Interior spaces feature open-concept layouts with floor-to-ceiling windows that maximize natural light 
-                  and create a sense of spaciousness. Premium finishes include engineered hardwood floors, quartz countertops, 
-                  designer fixtures, and custom cabinetry that blend aesthetic appeal with functional durability. Neutral 
-                  color palettes provide a sophisticated backdrop for personalization.
-                </p>
-                <p className="text-muted-foreground">
-                  Each building includes modern amenities such as state-of-the-art fitness centers, co-working spaces, 
-                  resident lounges, and secure package rooms. Energy-efficient HVAC systems maintain optimal comfort while 
-                  triple-glazed windows provide superior insulation and noise reduction, creating tranquil living environments 
-                  in the heart of the city. Dedicated storage and convenient parking complete the exceptional living experience.
-                </p>
+              
+              <div className="grid md:grid-cols-2 gap-10">
+                <div className="space-y-6">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-10 h-1 bg-gradient-to-r from-accent to-primary rounded-full"></div>
+                    <h3 className="text-2xl font-bold text-white">Lifestyle Amenities</h3>
+                  </div>
+                  
+                  <div className="space-y-4">
+                    <div className="flex items-start gap-3">
+                      <div className="w-2 h-2 rounded-full bg-accent mt-2 flex-shrink-0"></div>
+                      <p className="text-slate-200 leading-relaxed text-base">
+                        Our mid-rise developments redefine urban living with thoughtfully curated amenities that cater to modern 
+                        lifestyles. Rooftop gardens and green terraces provide serene outdoor spaces where residents can relax, 
+                        socialize, and enjoy stunning city views. These spaces feature sustainable landscaping, comfortable seating 
+                        areas, and often include outdoor kitchens and entertainment zones perfect for gatherings.
+                      </p>
+                    </div>
+                    
+                    <div className="flex items-start gap-3">
+                      <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                      <p className="text-slate-200 leading-relaxed text-base">
+                        Smart home technology is seamlessly integrated into every residence, offering residents complete control 
+                        over lighting, climate, security, and entertainment systems through intuitive mobile apps. Voice-activated 
+                        controls, automated blinds, and energy monitoring systems provide convenience while optimizing energy 
+                        efficiency and reducing utility costs.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                
+                <div className="space-y-6">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-10 h-1 bg-gradient-to-r from-primary to-accent rounded-full"></div>
+                    <h3 className="text-2xl font-bold text-white">Modern Interior Design</h3>
+                  </div>
+                  
+                  <div className="space-y-4">
+                    <div className="flex items-start gap-3">
+                      <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                      <p className="text-slate-200 leading-relaxed text-base">
+                        Interior spaces feature open-concept layouts with floor-to-ceiling windows that maximize natural light 
+                        and create a sense of spaciousness. Premium finishes include engineered hardwood floors, quartz countertops, 
+                        designer fixtures, and custom cabinetry that blend aesthetic appeal with functional durability. Neutral 
+                        color palettes provide a sophisticated backdrop for personalization.
+                      </p>
+                    </div>
+                    
+                    <div className="flex items-start gap-3">
+                      <div className="w-2 h-2 rounded-full bg-accent mt-2 flex-shrink-0"></div>
+                      <p className="text-slate-200 leading-relaxed text-base">
+                        Each building includes modern amenities such as state-of-the-art fitness centers, co-working spaces, 
+                        resident lounges, and secure package rooms. Energy-efficient HVAC systems maintain optimal comfort while 
+                        triple-glazed windows provide superior insulation and noise reduction, creating tranquil living environments 
+                        in the heart of the city. Dedicated storage and convenient parking complete the exceptional living experience.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="flex items-center gap-4 mt-8 pt-6 border-t border-white/10">
+                <div className="w-16 h-1 bg-gradient-to-r from-primary via-accent to-primary rounded-full"></div>
+                <span className="text-white/90 font-semibold text-sm">Luxury Urban Living Redefined</span>
               </div>
             </div>
           </Card>
 
           <div className="grid md:grid-cols-4 gap-6 mt-12">
             {[
-              { icon: "🏋️", title: "Fitness Center", desc: "Modern equipment & wellness facilities" },
-              { icon: "🌿", title: "Rooftop Gardens", desc: "Green spaces with panoramic views" },
-              { icon: "💼", title: "Co-Working Spaces", desc: "Professional work environments" },
-              { icon: "🎯", title: "Smart Technology", desc: "Integrated home automation systems" }
+              { 
+                icon: "🏋️", 
+                title: "Fitness Center", 
+                desc: "Modern equipment & wellness facilities",
+                gradient: "from-orange-500/20 via-red-500/20 to-pink-500/20",
+                iconBg: "bg-gradient-to-br from-orange-500 to-red-500"
+              },
+              { 
+                icon: "🌿", 
+                title: "Rooftop Gardens", 
+                desc: "Green spaces with panoramic views",
+                gradient: "from-green-500/20 via-emerald-500/20 to-teal-500/20",
+                iconBg: "bg-gradient-to-br from-green-500 to-emerald-500"
+              },
+              { 
+                icon: "💼", 
+                title: "Co-Working Spaces", 
+                desc: "Professional work environments",
+                gradient: "from-blue-500/20 via-indigo-500/20 to-purple-500/20",
+                iconBg: "bg-gradient-to-br from-blue-500 to-indigo-500"
+              },
+              { 
+                icon: "🎯", 
+                title: "Smart Technology", 
+                desc: "Integrated home automation systems",
+                gradient: "from-purple-500/20 via-fuchsia-500/20 to-pink-500/20",
+                iconBg: "bg-gradient-to-br from-purple-500 to-fuchsia-500"
+              }
             ].map((item, idx) => (
-              <Card key={idx} className="p-6 text-center hover-scale animate-fade-in bg-gradient-to-b from-card to-muted/30" style={{ animationDelay: `${idx * 0.1}s` }}>
-                <div className="text-4xl mb-3">{item.icon}</div>
-                <h3 className="text-lg font-bold mb-2 text-foreground">{item.title}</h3>
-                <p className="text-muted-foreground text-sm">{item.desc}</p>
+              <Card 
+                key={idx} 
+                className={`p-8 text-center hover-scale animate-fade-in bg-gradient-to-br ${item.gradient} backdrop-blur-sm border-2 border-white/10 shadow-lg hover:shadow-2xl transition-all duration-300 group relative overflow-hidden`} 
+                style={{ animationDelay: `${idx * 0.1}s` }}
+              >
+                <div className="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div className={`relative inline-flex items-center justify-center w-20 h-20 rounded-2xl ${item.iconBg} shadow-lg mb-4 transform group-hover:scale-110 group-hover:rotate-6 transition-all duration-300`}>
+                  <span className="text-4xl">{item.icon}</span>
+                </div>
+                <h3 className="text-xl font-bold mb-3 text-foreground relative">{item.title}</h3>
+                <p className="text-muted-foreground relative">{item.desc}</p>
               </Card>
             ))}
           </div>

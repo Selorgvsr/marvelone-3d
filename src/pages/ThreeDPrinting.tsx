@@ -42,9 +42,7 @@ const ThreeDPrinting = () => {
 
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 justify-center mt-8">
-              <Button size="lg" className="bg-primary hover:bg-primary/90 text-white text-lg px-8 py-6">
-                Learn More About 3D Printing
-              </Button>
+              
               
             </div>
           </div>
