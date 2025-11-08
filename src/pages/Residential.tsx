@@ -12,34 +12,47 @@ import familyHome from "@/assets/family-home.jpg";
 import smartAutomation from "@/assets/smart-automation.jpg";
 import foundationConcrete from "@/assets/foundation-concrete.jpg";
 import foundationTesting from "@/assets/foundation-testing.jpg";
-import { Home, Leaf, Building2, Lightbulb, Heart, Shield, HardHat, Gauge, CheckCircle, Layers, Settings, TreePine } from "lucide-react";
+import {
+  Home,
+  Leaf,
+  Building2,
+  Lightbulb,
+  Heart,
+  Shield,
+  HardHat,
+  Gauge,
+  CheckCircle,
+  Layers,
+  Settings,
+  TreePine,
+} from "lucide-react";
 
 const Residential = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      
+
       {/* Hero Section */}
       <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
-          <img 
-            src={residentialHero} 
-            alt="Luxury Modern Villa" 
-            className="w-full h-full object-cover"
-          />
+          <img src={residentialHero} alt="Luxury Modern Villa" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/60 to-background/90" />
         </div>
         <div className="container mx-auto px-4 relative z-10 text-center">
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 animate-fade-in">
             <span className="block text-foreground">Engineering Dream Homes</span>
-            <span className="block bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mt-2">
+            <span className="block bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mt-2 p-4">
               For Modern Living
             </span>
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto mb-8">
-            Build your dream with innovative design, sustainable materials, and smart technology that adapts to your lifestyle
+            Build your dream with innovative design, sustainable materials, and smart technology that adapts to your
+            lifestyle
           </p>
-          <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg rounded-full shadow-glow">
+          <Button
+            size="lg"
+            className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg rounded-full shadow-glow"
+          >
             Get Started Today
           </Button>
         </div>
@@ -60,7 +73,8 @@ const Residential = () => {
               </span>
             </h2>
             <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
-              Experience luxurious living with our premium villas and apartments designed for comfort, style, and sophistication
+              Experience luxurious living with our premium villas and apartments designed for comfort, style, and
+              sophistication
             </p>
           </div>
 
@@ -68,10 +82,14 @@ const Residential = () => {
             <div className="space-y-6 animate-fade-in">
               <h3 className="text-3xl font-bold text-foreground">Premium Villas & Apartments</h3>
               <p className="text-muted-foreground leading-relaxed">
-                Our residential properties redefine luxury living with meticulously crafted spaces that blend contemporary architecture with timeless elegance. Each home features spacious layouts, premium finishes, and thoughtful design elements that create an atmosphere of refined comfort.
+                Our residential properties redefine luxury living with meticulously crafted spaces that blend
+                contemporary architecture with timeless elegance. Each home features spacious layouts, premium finishes,
+                and thoughtful design elements that create an atmosphere of refined comfort.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                From exclusive villas with private gardens to sophisticated apartments with panoramic views, we deliver residential excellence that exceeds expectations. Every detail is carefully considered to enhance your lifestyle and provide lasting value.
+                From exclusive villas with private gardens to sophisticated apartments with panoramic views, we deliver
+                residential excellence that exceeds expectations. Every detail is carefully considered to enhance your
+                lifestyle and provide lasting value.
               </p>
               <div className="flex flex-wrap gap-4 pt-4">
                 <div className="flex items-center gap-2 text-primary">
@@ -85,9 +103,9 @@ const Residential = () => {
               </div>
             </div>
             <div className="relative group animate-fade-in" style={{ animationDelay: "0.2s" }}>
-              <img 
-                src={apartmentExterior} 
-                alt="Modern Apartment Building" 
+              <img
+                src={apartmentExterior}
+                alt="Modern Apartment Building"
                 className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
@@ -117,9 +135,9 @@ const Residential = () => {
 
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div className="relative group animate-fade-in order-2 md:order-1">
-              <img 
-                src={ecoHome} 
-                alt="Eco-Friendly Home" 
+              <img
+                src={ecoHome}
+                alt="Eco-Friendly Home"
                 className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-accent/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
@@ -127,10 +145,14 @@ const Residential = () => {
             <div className="space-y-6 animate-fade-in order-1 md:order-2" style={{ animationDelay: "0.2s" }}>
               <h3 className="text-3xl font-bold text-foreground">Green Living for a Better Tomorrow</h3>
               <p className="text-muted-foreground leading-relaxed">
-                Our eco-friendly homes are designed to harmonize with nature while reducing environmental impact. Each property incorporates solar panels for renewable energy, rainwater harvesting systems, and energy-efficient insulation that significantly lowers carbon footprint.
+                Our eco-friendly homes are designed to harmonize with nature while reducing environmental impact. Each
+                property incorporates solar panels for renewable energy, rainwater harvesting systems, and
+                energy-efficient insulation that significantly lowers carbon footprint.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                We use sustainable, locally-sourced materials and integrate green walls, natural ventilation, and passive cooling techniques. These homes not only benefit the environment but also create healthier living spaces that promote wellness and reduce utility costs.
+                We use sustainable, locally-sourced materials and integrate green walls, natural ventilation, and
+                passive cooling techniques. These homes not only benefit the environment but also create healthier
+                living spaces that promote wellness and reduce utility costs.
               </p>
               <div className="grid grid-cols-2 gap-4 pt-4">
                 <Card className="bg-card/60 border-accent/30">
@@ -174,10 +196,14 @@ const Residential = () => {
             <div className="space-y-6 animate-fade-in">
               <h3 className="text-3xl font-bold text-foreground">Timeless Design Meets Innovation</h3>
               <p className="text-muted-foreground leading-relaxed">
-                Our architectural philosophy combines contemporary aesthetics with functional excellence. Every space is designed to maximize natural light, optimize flow, and create an inviting atmosphere that feels both modern and timeless.
+                Our architectural philosophy combines contemporary aesthetics with functional excellence. Every space is
+                designed to maximize natural light, optimize flow, and create an inviting atmosphere that feels both
+                modern and timeless.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                From minimalist interiors with clean lines to bold architectural statements, we craft spaces that reflect your personality and lifestyle. Premium materials, sophisticated color palettes, and custom finishes ensure your home is truly one-of-a-kind.
+                From minimalist interiors with clean lines to bold architectural statements, we craft spaces that
+                reflect your personality and lifestyle. Premium materials, sophisticated color palettes, and custom
+                finishes ensure your home is truly one-of-a-kind.
               </p>
               <div className="space-y-3 pt-4">
                 <div className="flex items-start gap-3">
@@ -195,9 +221,9 @@ const Residential = () => {
               </div>
             </div>
             <div className="relative group animate-fade-in" style={{ animationDelay: "0.2s" }}>
-              <img 
-                src={smartInterior} 
-                alt="Modern Interior Design" 
+              <img
+                src={smartInterior}
+                alt="Modern Interior Design"
                 className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
@@ -227,9 +253,9 @@ const Residential = () => {
 
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div className="relative group animate-fade-in order-2 md:order-1">
-              <img 
-                src={smartAutomation} 
-                alt="Smart Home Automation" 
+              <img
+                src={smartAutomation}
+                alt="Smart Home Automation"
                 className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
@@ -237,10 +263,14 @@ const Residential = () => {
             <div className="space-y-6 animate-fade-in order-1 md:order-2" style={{ animationDelay: "0.2s" }}>
               <h3 className="text-3xl font-bold text-foreground">Technology That Thinks For You</h3>
               <p className="text-muted-foreground leading-relaxed">
-                Transform your living experience with intelligent home automation systems that provide seamless control over lighting, climate, security, and entertainment. Voice-activated controls and smartphone integration make managing your home effortless.
+                Transform your living experience with intelligent home automation systems that provide seamless control
+                over lighting, climate, security, and entertainment. Voice-activated controls and smartphone integration
+                make managing your home effortless.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                Our smart homes learn your preferences and adapt automatically, creating the perfect ambiance for every moment. Advanced security systems, energy monitoring, and automated schedules ensure peace of mind while optimizing efficiency.
+                Our smart homes learn your preferences and adapt automatically, creating the perfect ambiance for every
+                moment. Advanced security systems, energy monitoring, and automated schedules ensure peace of mind while
+                optimizing efficiency.
               </p>
               <div className="grid grid-cols-2 gap-4 pt-4">
                 <Card className="bg-card/60 border-primary/30 hover:shadow-glow transition-shadow duration-300">
@@ -363,7 +393,7 @@ const Residential = () => {
                   </CardContent>
                 </Card>
               </div>
-              
+
               {/* Efficiency Metrics */}
               <div className="grid grid-cols-2 gap-4 pt-6">
                 <Card className="border-2 border-accent/30 bg-gradient-to-br from-accent/10 via-card to-card hover:shadow-xl transition-all duration-300">
@@ -380,7 +410,7 @@ const Residential = () => {
                     </div>
                   </CardContent>
                 </Card>
-                
+
                 <Card className="border-2 border-primary/30 bg-gradient-to-br from-primary/10 via-card to-card hover:shadow-xl transition-all duration-300">
                   <CardContent className="p-5">
                     <div className="flex items-center gap-3 mb-3">
@@ -400,9 +430,9 @@ const Residential = () => {
 
             <div className="relative group animate-fade-in" style={{ animationDelay: "0.2s" }}>
               <div className="absolute -inset-4 bg-gradient-to-r from-accent/20 via-primary/20 to-accent/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-500 opacity-60" />
-              <img 
-                src={foundationConcrete} 
-                alt="Reinforced Foundation Construction" 
+              <img
+                src={foundationConcrete}
+                alt="Reinforced Foundation Construction"
                 className="relative w-full h-[550px] object-cover rounded-2xl shadow-2xl group-hover:scale-[1.02] transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-accent/30 via-transparent to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
@@ -413,9 +443,9 @@ const Residential = () => {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative group animate-fade-in order-2 md:order-1">
               <div className="absolute -inset-4 bg-gradient-to-r from-primary/20 via-accent/20 to-primary/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-500 opacity-60" />
-              <img 
-                src={foundationTesting} 
-                alt="Foundation Site Testing" 
+              <img
+                src={foundationTesting}
+                alt="Foundation Site Testing"
                 className="relative w-full h-[550px] object-cover rounded-2xl shadow-2xl group-hover:scale-[1.02] transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/30 via-transparent to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
@@ -556,16 +586,17 @@ const Residential = () => {
           <div className="grid md:grid-cols-3 gap-8">
             <Card className="group overflow-hidden border-border/50 hover:shadow-2xl hover:scale-105 transition-all duration-300 animate-fade-in">
               <div className="aspect-square overflow-hidden">
-                <img 
-                  src={familyHome} 
-                  alt="Happy Family" 
+                <img
+                  src={familyHome}
+                  alt="Happy Family"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
               </div>
               <CardContent className="p-6">
                 <h4 className="font-bold text-lg mb-2 text-foreground">The Johnson Family</h4>
                 <p className="text-muted-foreground text-sm leading-relaxed">
-                  "Our dream home became reality. The attention to detail and quality exceeded all expectations. We're finally living the lifestyle we always wanted."
+                  "Our dream home became reality. The attention to detail and quality exceeded all expectations. We're
+                  finally living the lifestyle we always wanted."
                 </p>
                 <div className="mt-4 flex items-center gap-1 text-primary">
                   <span className="text-xl">★★★★★</span>
@@ -573,18 +604,22 @@ const Residential = () => {
               </CardContent>
             </Card>
 
-            <Card className="group overflow-hidden border-border/50 hover:shadow-2xl hover:scale-105 transition-all duration-300 animate-fade-in" style={{ animationDelay: "0.1s" }}>
+            <Card
+              className="group overflow-hidden border-border/50 hover:shadow-2xl hover:scale-105 transition-all duration-300 animate-fade-in"
+              style={{ animationDelay: "0.1s" }}
+            >
               <div className="aspect-square overflow-hidden">
-                <img 
-                  src={residentialHero} 
-                  alt="Luxury Villa" 
+                <img
+                  src={residentialHero}
+                  alt="Luxury Villa"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
               </div>
               <CardContent className="p-6">
                 <h4 className="font-bold text-lg mb-2 text-foreground">Modern Living at Its Best</h4>
                 <p className="text-muted-foreground text-sm leading-relaxed">
-                  "The smart home features and sustainable design make every day feel special. It's not just a house, it's a lifestyle upgrade."
+                  "The smart home features and sustainable design make every day feel special. It's not just a house,
+                  it's a lifestyle upgrade."
                 </p>
                 <div className="mt-4 flex items-center gap-1 text-primary">
                   <span className="text-xl">★★★★★</span>
@@ -592,18 +627,22 @@ const Residential = () => {
               </CardContent>
             </Card>
 
-            <Card className="group overflow-hidden border-border/50 hover:shadow-2xl hover:scale-105 transition-all duration-300 animate-fade-in" style={{ animationDelay: "0.2s" }}>
+            <Card
+              className="group overflow-hidden border-border/50 hover:shadow-2xl hover:scale-105 transition-all duration-300 animate-fade-in"
+              style={{ animationDelay: "0.2s" }}
+            >
               <div className="aspect-square overflow-hidden">
-                <img 
-                  src={ecoHome} 
-                  alt="Eco-Friendly Home" 
+                <img
+                  src={ecoHome}
+                  alt="Eco-Friendly Home"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
               </div>
               <CardContent className="p-6">
                 <h4 className="font-bold text-lg mb-2 text-foreground">Sustainable Excellence</h4>
                 <p className="text-muted-foreground text-sm leading-relaxed">
-                  "Living in an eco-friendly home that's beautiful and efficient is amazing. Our energy bills are down 40% and we love the natural materials."
+                  "Living in an eco-friendly home that's beautiful and efficient is amazing. Our energy bills are down
+                  40% and we love the natural materials."
                 </p>
                 <div className="mt-4 flex items-center gap-1 text-primary">
                   <span className="text-xl">★★★★★</span>
