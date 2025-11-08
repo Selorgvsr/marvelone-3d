@@ -15,6 +15,7 @@ import Contact from "./pages/Contact";
 import AboutUs from "./pages/AboutUs";
 import Sustainability from "./pages/Sustainability";
 import Safety from "./pages/Safety";
+import TermsConditions from "./pages/TermsConditions";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -38,6 +39,7 @@ const App = () => (
           <Route path="/about" element={<AboutUs />} />
           <Route path="/sustainability" element={<Sustainability />} />
           <Route path="/safety" element={<Safety />} />
+          <Route path="/terms" element={<TermsConditions />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

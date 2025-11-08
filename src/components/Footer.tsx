@@ -31,7 +31,7 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold text-lg mb-4 text-white">Legal</h4>
             <ul className="space-y-3">
-              <li><a href="#terms" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Terms and condition</a></li>
+              <li><a href="/terms" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Terms and condition</a></li>
               <li><a href="#privacy" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Privacy Policy</a></li>
             </ul>
           </div>
