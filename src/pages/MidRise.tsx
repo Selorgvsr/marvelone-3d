@@ -1,422 +1,434 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Card } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { CheckCircle2, Zap, Shield, Target } from "lucide-react";
-import { useScrollAnimation } from "@/hooks/useScrollAnimation";
-import ecoHome from "@/assets/eco-home.jpg";
-import greenFacade from "@/assets/green-facade.jpg";
-import highRise from "@/assets/high-rise.jpg";
-import ecoComm from "@/assets/eco-community.jpg";
+import foundationConcrete from "@/assets/foundation-concrete.jpg";
+import foundationTesting from "@/assets/foundation-testing.jpg";
+import sitPreparation from "@/assets/site-preparation.jpg";
+import midRiseBuilding from "@/assets/mid-rise.jpg";
+import printingProcess from "@/assets/printing-process.jpg";
+import smartAutomation from "@/assets/smart-automation.jpg";
+import smartInterior from "@/assets/smart-interior.jpg";
+import smartInteriors from "@/assets/smart-interiors.jpg";
 
 const MidRise = () => {
-  const hero = useScrollAnimation();
-  const section1 = useScrollAnimation();
-  const section2 = useScrollAnimation();
-  const section3 = useScrollAnimation();
-  const section4 = useScrollAnimation();
-  const section5 = useScrollAnimation();
-
   return (
     <div className="min-h-screen bg-background">
       <Header />
       
       {/* Hero Section */}
-      <section className="relative min-h-[600px] flex items-center justify-center overflow-hidden bg-gradient-to-br from-[#1a2332] via-[#0f1923] to-[#1a2332]">
-        <div className="absolute inset-0 opacity-20">
-          <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxwYXRoIGQ9Ik0zNiAxOGMzLjMxNCAwIDYgMi42ODYgNiA2cy0yLjY4NiA2LTYgNi02LTIuNjg2LTYtNiAyLjY4Ni02IDYtNnoiIHN0cm9rZT0iIzEwYjk4MSIgc3Ryb2tlLXdpZHRoPSIxIiBvcGFjaXR5PSIuMiIvPjwvZz48L3N2Zz4=')] bg-repeat"></div>
+      <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
+        <div 
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: `url(${midRiseBuilding})` }}
+        >
+          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
-        
-        <div ref={hero.ref} className={`relative z-10 container mx-auto px-4 text-center transition-all duration-1000 ${hero.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4">
-            Crafting Tomorrow's<br />Spaces
+        <div className="relative z-10 container mx-auto px-4 text-center">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
+            Building Tomorrow's
           </h1>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
-            <span className="text-primary">Smart</span>, <span className="text-secondary">Sustainable</span>,<br />
-            and <span className="text-accent">Wellness-Driven</span>
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mb-8 animate-fade-in">
+            Urban Landscapes
           </h2>
-          <p className="text-base md:text-lg text-white/80 max-w-2xl mx-auto mb-8">
-            Using advanced 3D printing technology and eco-conscious engineering to revolutionize modern living spaces with innovative, sustainable, and wellness-centered designs.
+          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
+            Innovative mid-rise construction solutions combining cutting-edge technology, 
+            sustainable practices, and architectural excellence for modern urban living.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-primary hover:bg-primary/90">
-              Learn More
-            </Button>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
-              View Projects
-            </Button>
-          </div>
         </div>
       </section>
 
-      {/* Building the Future of Living */}
-      <section ref={section1.ref} className="py-20 bg-background">
-        <div className={`container mx-auto px-4 transition-all duration-1000 delay-200 ${section1.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            {/* Left Content */}
-            <div className="space-y-6">
-              <div className="inline-block px-4 py-2 bg-primary/10 rounded-full border border-primary/20 mb-2">
-                <span className="text-primary font-semibold text-sm">Our Mission</span>
-              </div>
-              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold">
-                Building the<br />
-                <span className="text-primary">Future of Living</span>
-              </h2>
-              <p className="text-muted-foreground leading-relaxed">
-                We are revolutionizing the construction industry by combining 3D printing technology with sustainable materials and smart design principles. Our mission is to create homes that are not only beautiful and functional but also environmentally responsible and technologically advanced.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-                Every project we undertake is built with precision, care, and a commitment to innovation. From eco-friendly materials to automated construction processes, we're redefining what it means to build for tomorrow.
-              </p>
-              <div className="space-y-3">
-                <div className="flex items-start gap-3">
-                  <CheckCircle2 className="w-6 h-6 text-primary flex-shrink-0 mt-0.5" />
-                  <span className="text-foreground">Advanced 3D printing for faster builds</span>
-                </div>
-                <div className="flex items-start gap-3">
-                  <CheckCircle2 className="w-6 h-6 text-primary flex-shrink-0 mt-0.5" />
-                  <span className="text-foreground">Sustainable materials and practices</span>
-                </div>
-                <div className="flex items-start gap-3">
-                  <CheckCircle2 className="w-6 h-6 text-primary flex-shrink-0 mt-0.5" />
-                  <span className="text-foreground">Smart home technology built-in</span>
-                </div>
-              </div>
-            </div>
+      {/* Advanced Foundation Systems */}
+      <section className="py-20 bg-gradient-to-b from-background to-muted/20">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16 animate-fade-in">
+            <h2 className="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+              Advanced Foundation Systems
+            </h2>
+            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
+              Engineering excellence from the ground up
+            </p>
+          </div>
 
-            {/* Right Image Card */}
-            <div className="relative">
-              <Card className="overflow-hidden border-2 border-primary/20 shadow-lg hover:shadow-xl transition-shadow">
-                <img 
-                  src={greenFacade} 
-                  alt="Smart Sustainable Wellness Living"
-                  className="w-full h-[400px] object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-                <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
-                  <h3 className="text-xl font-bold mb-2">Smart Sustainable Wellness Living</h3>
-                  <p className="text-sm text-white/90">Integrating nature, technology, and thoughtful design</p>
+          <div className="grid md:grid-cols-3 gap-8 mb-12">
+            {[
+              { img: foundationConcrete, title: "Deep Foundation Technology" },
+              { img: foundationTesting, title: "Structural Testing" },
+              { img: sitPreparation, title: "Site Preparation" }
+            ].map((item, idx) => (
+              <Card key={idx} className="overflow-hidden group hover-scale animate-fade-in" style={{ animationDelay: `${idx * 0.1}s` }}>
+                <div className="relative h-64 overflow-hidden">
+                  <img 
+                    src={item.img} 
+                    alt={item.title}
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+                  <h3 className="absolute bottom-4 left-4 text-white font-bold text-xl">{item.title}</h3>
                 </div>
               </Card>
-            </div>
+            ))}
           </div>
+
+          <Card className="p-8 bg-gradient-to-br from-card via-card to-muted/30 border-2 animate-fade-in">
+            <div className="grid md:grid-cols-2 gap-8">
+              <div>
+                <h3 className="text-2xl font-bold mb-4 text-foreground">Foundation Excellence</h3>
+                <p className="text-muted-foreground mb-4">
+                  Our advanced foundation systems utilize state-of-the-art deep piling technology, 
+                  engineered to provide unparalleled stability for mid-rise structures. Through comprehensive 
+                  soil stabilization techniques and geotechnical analysis, we ensure optimal load distribution 
+                  and long-term structural integrity.
+                </p>
+                <p className="text-muted-foreground mb-4">
+                  Each foundation is designed with earthquake-resistant capabilities, incorporating seismic 
+                  isolation systems and flexible connection points that allow controlled movement during ground 
+                  motion. Advanced waterproofing membranes and drainage systems protect against moisture 
+                  intrusion and groundwater pressure.
+                </p>
+              </div>
+              <div>
+                <h3 className="text-2xl font-bold mb-4 text-foreground">Technical Innovation</h3>
+                <p className="text-muted-foreground mb-4">
+                  We employ cutting-edge monitoring systems that continuously assess foundation performance, 
+                  including settlement sensors and load cells that provide real-time data throughout the 
+                  building's lifecycle. Our concrete mix designs incorporate high-performance additives for 
+                  enhanced durability and resistance to environmental factors.
+                </p>
+                <p className="text-muted-foreground">
+                  Pre-construction soil testing and computer-aided foundation design ensure that every project 
+                  meets or exceeds local building codes and international standards. Our commitment to quality 
+                  includes comprehensive quality control procedures and third-party verification at every stage 
+                  of foundation construction.
+                </p>
+              </div>
+            </div>
+          </Card>
         </div>
       </section>
 
-      {/* Revolutionizing Construction */}
-      <section ref={section2.ref} className="py-20 bg-muted/30">
-        <div className={`container mx-auto px-4 transition-all duration-1000 delay-200 ${section2.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <div className="text-center mb-12">
-            <div className="inline-block px-4 py-2 bg-accent/10 rounded-full border border-accent/20 mb-4">
-              <span className="text-accent font-semibold text-sm">Our Approach</span>
-            </div>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
-              Revolutionizing Construction<br />
-              <span className="text-primary">Through Innovation</span> & <span className="text-secondary">Purpose</span>
+      {/* Advanced Structural Framework Solutions */}
+      <section className="py-20 bg-gradient-to-b from-muted/20 to-background">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16 animate-fade-in">
+            <h2 className="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+              Advanced Structural Framework Solutions
             </h2>
+            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
+              Building strength, stability, and architectural beauty
+            </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid md:grid-cols-2 gap-8 mb-12">
+            <Card className="overflow-hidden group hover-scale animate-fade-in">
+              <div className="relative h-80 overflow-hidden">
+                <img 
+                  src={printingProcess} 
+                  alt="Structural Framework"
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+                <h3 className="absolute bottom-4 left-4 text-white font-bold text-2xl">Modern Construction</h3>
+              </div>
+            </Card>
+            <Card className="overflow-hidden group hover-scale animate-fade-in" style={{ animationDelay: '0.1s' }}>
+              <div className="relative h-80 overflow-hidden">
+                <img 
+                  src={smartAutomation} 
+                  alt="Smart Construction"
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+                <h3 className="absolute bottom-4 left-4 text-white font-bold text-2xl">Automated Systems</h3>
+              </div>
+            </Card>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-6 mb-12">
             {[
               {
-                icon: <Zap className="w-8 h-8" />,
-                title: "BIM & Digital Tools",
-                desc: "Advanced Building Information Modeling (BIM) ensures precision in every phase. From design to delivery, we use digital twins and real-time analytics for seamless project management.",
-                color: "from-blue-500 to-blue-600"
+                title: "Hybrid Steel-RCC Design",
+                desc: "Advanced combination of reinforced concrete and structural steel for optimal strength-to-weight ratio",
+                icon: "🏗️"
               },
               {
-                icon: <Shield className="w-8 h-8" />,
-                title: "3-D Smart Analytics",
-                desc: "Leverage AI-powered analytics and 3D modeling to predict outcomes, optimize resources, and enhance quality control throughout the construction lifecycle.",
-                color: "from-primary to-accent"
+                title: "Seismic Safety Systems",
+                desc: "Engineered dampers and flexible joints that absorb and dissipate earthquake energy effectively",
+                icon: "🛡️"
               },
               {
-                icon: <Target className="w-8 h-8" />,
-                title: "E.C.O - Engineers Certify Quality",
-                desc: "Every project undergoes rigorous quality checks by certified engineers. Our E.C.O framework ensures compliance with international standards and sustainable practices.",
-                color: "from-accent to-secondary"
-              },
-              {
-                icon: <CheckCircle2 className="w-8 h-8" />,
-                title: "KM#.ai Schedule Automation",
-                desc: "Smart scheduling powered by AI optimizes timelines, reduces delays, and automates milestone tracking to deliver projects faster without compromising quality.",
-                color: "from-yellow-500 to-orange-500"
+                title: "Modular Components",
+                desc: "Prefabricated structural elements that reduce construction time by up to 40% while ensuring precision",
+                icon: "⚡"
               }
             ].map((item, idx) => (
-              <Card key={idx} className="p-6 text-center hover-scale bg-white border-2 border-border/50 shadow-md">
-                <div className={`inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br ${item.color} text-white mb-4`}>
-                  {item.icon}
-                </div>
-                <h3 className="text-lg font-bold mb-3 text-foreground">{item.title}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
+              <Card key={idx} className="p-6 hover-scale animate-fade-in bg-gradient-to-br from-card to-muted/30" style={{ animationDelay: `${idx * 0.1}s` }}>
+                <div className="text-4xl mb-4">{item.icon}</div>
+                <h3 className="text-xl font-bold mb-3 text-foreground">{item.title}</h3>
+                <p className="text-muted-foreground">{item.desc}</p>
               </Card>
             ))}
           </div>
-        </div>
-      </section>
 
-      {/* Industry-Leading Innovation */}
-      <section ref={section3.ref} className="py-20 bg-background">
-        <div className={`container mx-auto px-4 transition-all duration-1000 delay-200 ${section3.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            {/* Left Image */}
-            <div className="order-2 lg:order-1">
-              <Card className="overflow-hidden border-2 border-secondary/20 shadow-lg">
-                <img 
-                  src={highRise} 
-                  alt="Construction Innovation"
-                  className="w-full h-[500px] object-cover"
-                />
-              </Card>
-            </div>
-
-            {/* Right Content */}
-            <div className="order-1 lg:order-2 space-y-6">
-              <div className="inline-block px-4 py-2 bg-secondary/10 rounded-full border border-secondary/20 mb-2">
-                <span className="text-secondary font-semibold text-sm">3-D Construction</span>
-              </div>
-              <h2 className="text-3xl md:text-4xl font-bold">
-                Industry-Leading<br />
-                <span className="text-primary">Innovation</span> & <span className="text-accent">Expertise</span>
-              </h2>
-              
+          <Card className="p-8 bg-gradient-to-br from-primary/5 via-accent/5 to-card border-2 animate-fade-in">
+            <h3 className="text-2xl font-bold mb-6 text-foreground">Structural Engineering Excellence</h3>
+            <div className="grid md:grid-cols-2 gap-8">
               <div className="space-y-4">
-                <div className="flex items-start gap-3">
-                  <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-                    <CheckCircle2 className="w-5 h-5 text-primary" />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-foreground mb-1">Smart 3-Custom Designs</h4>
-                    <p className="text-sm text-muted-foreground">Tailor-made 3D-printed structures designed to meet your unique vision while optimizing material efficiency and structural integrity.</p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-                    <CheckCircle2 className="w-5 h-5 text-primary" />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-foreground mb-1">Modular Test-Smart Systems</h4>
-                    <p className="text-sm text-muted-foreground">Pre-tested modular components ensure rapid assembly, reduced waste, and consistent quality across all construction phases.</p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-                    <CheckCircle2 className="w-5 h-5 text-primary" />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-foreground mb-1">AI-Driven Print Technology</h4>
-                    <p className="text-sm text-muted-foreground">Cutting-edge AI algorithms optimize printing paths and material usage, reducing construction time by up to 50% compared to traditional methods.</p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-                    <CheckCircle2 className="w-5 h-5 text-primary" />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-foreground mb-1">Sustainable Concrete Innovation</h4>
-                    <p className="text-sm text-muted-foreground">Eco-friendly concrete mixes with reduced carbon footprint, incorporating recycled materials without compromising strength or durability.</p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-                    <CheckCircle2 className="w-5 h-5 text-primary" />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-foreground mb-1">End-to-End Safety Standards</h4>
-                    <p className="text-sm text-muted-foreground">Comprehensive safety protocols certified by international bodies ensure worker safety and structural compliance at every stage.</p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-                    <CheckCircle2 className="w-5 h-5 text-primary" />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-foreground mb-1">Post-Delivery Site Training</h4>
-                    <p className="text-sm text-muted-foreground">Comprehensive training programs for facility managers and residents on maintenance, smart systems, and sustainable living practices.</p>
-                  </div>
-                </div>
+                <p className="text-muted-foreground">
+                  Our structural framework solutions employ modern RCC and steel hybrid structures that combine 
+                  the compressive strength of concrete with the tensile capabilities of steel, creating buildings 
+                  that are both robust and flexible. Each structural element is precisely engineered using advanced 
+                  computational modeling to optimize material usage while maintaining superior safety margins.
+                </p>
+                <p className="text-muted-foreground">
+                  Seismic safety is integrated into every aspect of our framework design, with base isolators, 
+                  moment-resisting frames, and energy dissipation systems that protect occupants and property 
+                  during seismic events. Our structures meet and exceed international earthquake resistance standards.
+                </p>
+                <p className="text-muted-foreground">
+                  The use of modular structural components enables faster construction timelines without compromising 
+                  quality. These prefabricated elements are manufactured in controlled environments, ensuring consistent 
+                  quality and reducing on-site construction waste by up to 60%.
+                </p>
+              </div>
+              <div className="space-y-4">
+                <p className="text-muted-foreground">
+                  Sustainable materials are at the core of our framework solutions, incorporating recycled steel, 
+                  low-carbon concrete alternatives, and eco-friendly additives that reduce the carbon footprint 
+                  of each project by up to 35%. We prioritize materials with Environmental Product Declarations 
+                  and third-party sustainability certifications.
+                </p>
+                <p className="text-muted-foreground">
+                  Advanced connection systems between structural elements ensure load transfer efficiency and 
+                  structural continuity throughout the building. These connections are designed for ease of 
+                  assembly while maintaining the highest standards of structural performance and long-term durability.
+                </p>
+                <p className="text-muted-foreground">
+                  Regular structural health monitoring systems can be integrated into the framework, providing 
+                  continuous assessment of building performance and early detection of any structural concerns, 
+                  ensuring peace of mind for building owners and occupants throughout the structure's lifespan.
+                </p>
               </div>
             </div>
-          </div>
+          </Card>
         </div>
       </section>
 
-      {/* From Vision to Reality */}
-      <section ref={section4.ref} className="py-20 bg-muted/30">
-        <div className={`container mx-auto px-4 transition-all duration-1000 delay-200 ${section4.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <div className="text-center mb-12">
-            <div className="inline-block px-4 py-2 bg-primary/10 rounded-full border border-primary/20 mb-4">
-              <span className="text-primary font-semibold text-sm">Our Process</span>
-            </div>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold">
-              From Vision to Reality<br />
-              <span className="text-secondary">In Five Strategic Phases</span>
+      {/* Advanced Construction Technologies */}
+      <section className="py-20 bg-gradient-to-b from-background via-muted/10 to-background">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16 animate-fade-in">
+            <h2 className="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+              Advanced Construction Technologies
             </h2>
+            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
+              Leveraging innovation for superior construction outcomes
+            </p>
           </div>
 
-          <div className="max-w-5xl mx-auto space-y-6">
+          <div className="grid lg:grid-cols-4 md:grid-cols-2 gap-6 mb-12">
             {[
               {
-                num: "01",
-                title: "Consultation & Site Analysis",
-                desc: "We start by understanding your vision, budget, and timeline. Our team conducts comprehensive site assessments, soil testing, and feasibility studies to ensure optimal project planning.",
-                color: "from-blue-500 to-blue-600"
+                title: "BIM Modeling",
+                desc: "Complete 3D digital twins for precise planning and clash detection",
+                gradient: "from-blue-500/20 to-cyan-500/20"
               },
               {
-                num: "02",
-                title: "3-D-M Visualization",
-                desc: "Using advanced 3D modeling and BIM tools, we create detailed digital twins of your project. This allows for virtual walkthroughs, design refinements, and early clash detection before construction begins.",
-                color: "from-primary to-accent"
+                title: "Smart Analytics",
+                desc: "Real-time data monitoring and predictive maintenance systems",
+                gradient: "from-purple-500/20 to-pink-500/20"
               },
               {
-                num: "03",
-                title: "Smart & Sustainable Planning",
-                desc: "Integration of smart home technology, sustainable materials selection, and energy-efficient systems. We develop eco-conscious strategies that minimize environmental impact while maximizing long-term value.",
-                color: "from-accent to-secondary"
+                title: "Robotic Construction",
+                desc: "Automated machinery for precision and efficiency in every task",
+                gradient: "from-green-500/20 to-emerald-500/20"
               },
               {
-                num: "04",
-                title: "Precision Printing & Construction",
-                desc: "Our automated 3D printing systems and skilled construction teams work in harmony to build your project with unprecedented speed and accuracy. Real-time monitoring ensures quality at every layer.",
-                color: "from-yellow-500 to-orange-500"
-              },
-              {
-                num: "05",
-                title: "Final Setup & Handover",
-                desc: "Comprehensive quality inspections, smart system installations, and detailed documentation. We provide training and ongoing support to ensure you're fully equipped to enjoy your new space.",
-                color: "from-purple-500 to-pink-500"
+                title: "Drone Surveillance",
+                desc: "Aerial monitoring and progress tracking with AI-powered insights",
+                gradient: "from-orange-500/20 to-red-500/20"
               }
-            ].map((phase, idx) => (
-              <Card key={idx} className="p-6 hover-scale bg-white border-2 border-border/50 shadow-md">
-                <div className="flex items-start gap-4">
-                  <div className={`flex-shrink-0 w-16 h-16 rounded-2xl bg-gradient-to-br ${phase.color} flex items-center justify-center text-white font-bold text-xl`}>
-                    {phase.num}
-                  </div>
-                  <div className="flex-1">
-                    <h3 className="text-xl font-bold mb-2 text-foreground">{phase.title}</h3>
-                    <p className="text-muted-foreground leading-relaxed">{phase.desc}</p>
+            ].map((item, idx) => (
+              <Card key={idx} className={`p-6 hover-scale animate-fade-in bg-gradient-to-br ${item.gradient} backdrop-blur-sm border-2`} style={{ animationDelay: `${idx * 0.1}s` }}>
+                <h3 className="text-xl font-bold mb-3 text-foreground">{item.title}</h3>
+                <p className="text-muted-foreground text-sm">{item.desc}</p>
+              </Card>
+            ))}
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8 mb-12">
+            <Card className="overflow-hidden group hover-scale animate-fade-in">
+              <div className="relative h-72 overflow-hidden">
+                <img 
+                  src={smartAutomation} 
+                  alt="Construction Technology"
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+                <div className="absolute bottom-4 left-4 right-4">
+                  <h3 className="text-white font-bold text-2xl mb-2">Digital Construction</h3>
+                  <p className="text-white/80 text-sm">Technology-driven precision at every stage</p>
+                </div>
+              </div>
+            </Card>
+            <Card className="overflow-hidden group hover-scale animate-fade-in" style={{ animationDelay: '0.1s' }}>
+              <div className="relative h-72 overflow-hidden">
+                <img 
+                  src={smartInterior} 
+                  alt="Smart Integration"
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+                <div className="absolute bottom-4 left-4 right-4">
+                  <h3 className="text-white font-bold text-2xl mb-2">Intelligent Systems</h3>
+                  <p className="text-white/80 text-sm">Smart building integration from day one</p>
+                </div>
+              </div>
+            </Card>
+          </div>
+
+          <Card className="p-8 bg-gradient-to-br from-card via-primary/5 to-accent/5 border-2 animate-fade-in">
+            <h3 className="text-2xl font-bold mb-6 text-foreground">Technology-Driven Construction Excellence</h3>
+            <div className="space-y-4">
+              <p className="text-muted-foreground">
+                Building Information Modeling (BIM) is at the heart of our construction process, creating comprehensive 
+                digital representations that allow for virtual construction before breaking ground. This technology enables 
+                clash detection, cost optimization, and seamless coordination between architectural, structural, and MEP 
+                systems, reducing costly errors and rework by up to 75%.
+              </p>
+              <p className="text-muted-foreground">
+                Our smart construction analytics platform collects and analyzes data from multiple sources including IoT 
+                sensors, equipment telematics, and progress tracking systems. Machine learning algorithms identify patterns 
+                and predict potential delays or quality issues before they occur, enabling proactive management and ensuring 
+                projects stay on schedule and within budget.
+              </p>
+              <p className="text-muted-foreground">
+                Robotic machinery and automated construction equipment deliver unprecedented precision and consistency in 
+                tasks ranging from concrete placement to finishing work. These systems work continuously with minimal 
+                supervision, dramatically improving productivity while maintaining the highest quality standards. Automated 
+                quality control systems using computer vision verify work quality in real-time.
+              </p>
+              <p className="text-muted-foreground">
+                Energy-efficient wall systems incorporating advanced insulation materials and thermal break technology 
+                minimize heat transfer, reducing heating and cooling costs by up to 40%. These walls also integrate 
+                acoustic insulation that exceeds industry standards, creating peaceful living environments even in dense 
+                urban settings with noise reduction ratings of STC 60+.
+              </p>
+              <p className="text-muted-foreground">
+                Green building certifications including LEED, BREEAM, and local environmental standards are integrated 
+                into every project from conception. Our sustainable construction practices include waste reduction strategies, 
+                water conservation systems, renewable energy preparation, and the use of low-VOC materials that contribute 
+                to superior indoor air quality and occupant health.
+              </p>
+              <p className="text-muted-foreground">
+                Drone technology provides unprecedented visibility into construction progress with daily or weekly aerial 
+                surveys that create detailed 3D models. These models are compared against BIM plans using AI algorithms to 
+                automatically identify deviations, ensuring construction accuracy and providing stakeholders with transparent, 
+                real-time project updates through intuitive web dashboards.
+              </p>
+            </div>
+          </Card>
+        </div>
+      </section>
+
+      {/* Urban Living Excellence */}
+      <section className="py-20 bg-gradient-to-b from-background to-muted/20">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16 animate-fade-in">
+            <h2 className="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+              Urban Living Excellence
+            </h2>
+            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
+              Modern lifestyle amenities meet architectural sophistication
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8 mb-12">
+            {[
+              { img: smartInteriors, title: "Smart Interiors", desc: "Intelligent home automation and climate control" },
+              { img: smartInterior, title: "Premium Finishes", desc: "Luxury materials and contemporary design" },
+              { img: midRiseBuilding, title: "Skyline Views", desc: "Panoramic urban vistas from every unit" }
+            ].map((item, idx) => (
+              <Card key={idx} className="overflow-hidden group hover-scale animate-fade-in" style={{ animationDelay: `${idx * 0.1}s` }}>
+                <div className="relative h-72 overflow-hidden">
+                  <img 
+                    src={item.img} 
+                    alt={item.title}
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent"></div>
+                  <div className="absolute bottom-4 left-4 right-4">
+                    <h3 className="text-white font-bold text-xl mb-2">{item.title}</h3>
+                    <p className="text-white/80 text-sm">{item.desc}</p>
                   </div>
                 </div>
+              </Card>
+            ))}
+          </div>
+
+          <Card className="p-8 bg-gradient-to-br from-card via-accent/10 to-primary/10 border-2 animate-fade-in">
+            <div className="grid md:grid-cols-2 gap-8">
+              <div>
+                <h3 className="text-2xl font-bold mb-4 text-foreground">Lifestyle Amenities</h3>
+                <p className="text-muted-foreground mb-4">
+                  Our mid-rise developments redefine urban living with thoughtfully curated amenities that cater to modern 
+                  lifestyles. Rooftop gardens and green terraces provide serene outdoor spaces where residents can relax, 
+                  socialize, and enjoy stunning city views. These spaces feature sustainable landscaping, comfortable seating 
+                  areas, and often include outdoor kitchens and entertainment zones perfect for gatherings.
+                </p>
+                <p className="text-muted-foreground mb-4">
+                  Smart home technology is seamlessly integrated into every residence, offering residents complete control 
+                  over lighting, climate, security, and entertainment systems through intuitive mobile apps. Voice-activated 
+                  controls, automated blinds, and energy monitoring systems provide convenience while optimizing energy 
+                  efficiency and reducing utility costs.
+                </p>
+              </div>
+              <div>
+                <h3 className="text-2xl font-bold mb-4 text-foreground">Modern Interior Design</h3>
+                <p className="text-muted-foreground mb-4">
+                  Interior spaces feature open-concept layouts with floor-to-ceiling windows that maximize natural light 
+                  and create a sense of spaciousness. Premium finishes include engineered hardwood floors, quartz countertops, 
+                  designer fixtures, and custom cabinetry that blend aesthetic appeal with functional durability. Neutral 
+                  color palettes provide a sophisticated backdrop for personalization.
+                </p>
+                <p className="text-muted-foreground">
+                  Each building includes modern amenities such as state-of-the-art fitness centers, co-working spaces, 
+                  resident lounges, and secure package rooms. Energy-efficient HVAC systems maintain optimal comfort while 
+                  triple-glazed windows provide superior insulation and noise reduction, creating tranquil living environments 
+                  in the heart of the city. Dedicated storage and convenient parking complete the exceptional living experience.
+                </p>
+              </div>
+            </div>
+          </Card>
+
+          <div className="grid md:grid-cols-4 gap-6 mt-12">
+            {[
+              { icon: "🏋️", title: "Fitness Center", desc: "Modern equipment & wellness facilities" },
+              { icon: "🌿", title: "Rooftop Gardens", desc: "Green spaces with panoramic views" },
+              { icon: "💼", title: "Co-Working Spaces", desc: "Professional work environments" },
+              { icon: "🎯", title: "Smart Technology", desc: "Integrated home automation systems" }
+            ].map((item, idx) => (
+              <Card key={idx} className="p-6 text-center hover-scale animate-fade-in bg-gradient-to-b from-card to-muted/30" style={{ animationDelay: `${idx * 0.1}s` }}>
+                <div className="text-4xl mb-3">{item.icon}</div>
+                <h3 className="text-lg font-bold mb-2 text-foreground">{item.title}</h3>
+                <p className="text-muted-foreground text-sm">{item.desc}</p>
               </Card>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Ready to Build Section */}
-      <section ref={section5.ref} className="py-20 bg-background">
-        <div className={`container mx-auto px-4 transition-all duration-1000 delay-200 ${section5.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <div className="max-w-4xl mx-auto">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                Ready to Build Your<br />
-                <span className="text-primary">Dream Project</span>?
-              </h2>
-              <p className="text-muted-foreground max-w-2xl mx-auto">
-                Let's turn your vision into reality. Fill out the form below and our team will get back to you within 24 hours to discuss your project requirements and next steps.
-              </p>
-            </div>
-
-            <Card className="p-8 shadow-xl border-2 border-primary/20">
-              <form className="space-y-6">
-                <div className="grid md:grid-cols-2 gap-6">
-                  <div className="space-y-2">
-                    <label className="text-sm font-medium text-foreground">Full Name</label>
-                    <Input placeholder="John Doe" className="border-2" />
-                  </div>
-                  <div className="space-y-2">
-                    <label className="text-sm font-medium text-foreground">Email</label>
-                    <Input type="email" placeholder="john@example.com" className="border-2" />
-                  </div>
-                </div>
-
-                <div className="grid md:grid-cols-2 gap-6">
-                  <div className="space-y-2">
-                    <label className="text-sm font-medium text-foreground">Phone Number</label>
-                    <Input placeholder="+1 (555) 000-0000" className="border-2" />
-                  </div>
-                  <div className="space-y-2">
-                    <label className="text-sm font-medium text-foreground">Project Type</label>
-                    <Select>
-                      <SelectTrigger className="border-2">
-                        <SelectValue placeholder="Select type" />
-                      </SelectTrigger>
-                      <SelectContent>
-                        <SelectItem value="residential">Residential</SelectItem>
-                        <SelectItem value="commercial">Commercial</SelectItem>
-                        <SelectItem value="midrise">Mid-Rise</SelectItem>
-                        <SelectItem value="highrise">High-Rise</SelectItem>
-                      </SelectContent>
-                    </Select>
-                  </div>
-                </div>
-
-                <div className="space-y-2">
-                  <label className="text-sm font-medium text-foreground">Budget Range</label>
-                  <Select>
-                    <SelectTrigger className="border-2">
-                      <SelectValue placeholder="Select budget" />
-                    </SelectTrigger>
-                    <SelectContent>
-                      <SelectItem value="50k-100k">$50k - $100k</SelectItem>
-                      <SelectItem value="100k-250k">$100k - $250k</SelectItem>
-                      <SelectItem value="250k-500k">$250k - $500k</SelectItem>
-                      <SelectItem value="500k+">$500k+</SelectItem>
-                    </SelectContent>
-                  </Select>
-                </div>
-
-                <div className="space-y-2">
-                  <label className="text-sm font-medium text-foreground">Project Details</label>
-                  <Textarea 
-                    placeholder="Tell us about your project requirements, timeline, and any specific features you'd like..."
-                    rows={5}
-                    className="border-2"
-                  />
-                </div>
-
-                <Button 
-                  type="submit" 
-                  size="lg" 
-                  className="w-full bg-primary hover:bg-primary/90 text-lg font-semibold"
-                >
-                  Submit Consultation Request
-                </Button>
-              </form>
-            </Card>
-
-            <div className="mt-12 grid md:grid-cols-3 gap-6 text-center">
-              <div className="p-4">
-                <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-primary/10 mb-3">
-                  <CheckCircle2 className="w-6 h-6 text-primary" />
-                </div>
-                <h4 className="font-semibold mb-1">Quick Response</h4>
-                <p className="text-sm text-muted-foreground">24-hour response time guaranteed</p>
-              </div>
-              <div className="p-4">
-                <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-primary/10 mb-3">
-                  <Shield className="w-6 h-6 text-primary" />
-                </div>
-                <h4 className="font-semibold mb-1">Free Consultation</h4>
-                <p className="text-sm text-muted-foreground">No-obligation initial meeting</p>
-              </div>
-              <div className="p-4">
-                <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-primary/10 mb-3">
-                  <Target className="w-6 h-6 text-primary" />
-                </div>
-                <h4 className="font-semibold mb-1">Custom Solutions</h4>
-                <p className="text-sm text-muted-foreground">Tailored to your specific needs</p>
-              </div>
-            </div>
-          </div>
+      {/* CTA Section */}
+      <section className="py-20 bg-gradient-to-b from-muted/20 to-background">
+        <div className="container mx-auto px-4">
+          <Card className="p-12 text-center bg-gradient-to-br from-primary/10 via-accent/10 to-primary/5 border-2 animate-fade-in">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-foreground">Ready to Build Your Urban Vision?</h2>
+            <p className="text-muted-foreground text-lg mb-8 max-w-2xl mx-auto">
+              Partner with us to create exceptional mid-rise developments that set new standards in urban living.
+            </p>
+            <button className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-4 rounded-lg transition-all hover-scale">
+              Start Your Project
+            </button>
+          </Card>
         </div>
       </section>
 
