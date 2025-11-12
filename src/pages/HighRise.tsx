@@ -12,24 +12,18 @@ import apartmentExterior from "@/assets/apartment-exterior.jpg";
 import foundationConcrete from "@/assets/foundation-concrete.jpg";
 import foundationTesting from "@/assets/foundation-testing.jpg";
 import printingProcess from "@/assets/printing-process.jpg";
-
 const HighRise = () => {
   const constructionSection = useScrollAnimation();
   const sustainabilitySection = useScrollAnimation();
   const institutionalSection = useScrollAnimation();
   const lcaSection = useScrollAnimation();
-  return (
-    <div className="min-h-screen bg-background">
+  return <div className="min-h-screen bg-background">
       <Header />
       
       {/* Hero Section */}
       <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-[hsl(217,91%,25%)] via-[hsl(210,100%,18%)] to-[hsl(210,100%,12%)]">
-          <img 
-            src={highRiseImage} 
-            alt="High-rise construction" 
-            className="w-full h-full object-cover opacity-30"
-          />
+          <img src={highRiseImage} alt="High-rise construction" className="w-full h-full object-cover opacity-30" />
         </div>
         <div className="relative z-10 text-center text-white px-4 max-w-4xl mx-auto animate-fade-in">
           <h1 className="text-6xl font-bold mb-4">
@@ -66,22 +60,13 @@ const HighRise = () => {
             </p>
           </div>
 
-          <div 
-            ref={constructionSection.ref}
-            className={`grid md:grid-cols-3 gap-8 transition-all duration-700 ${
-              constructionSection.isVisible 
-                ? 'opacity-100 translate-y-0' 
-                : 'opacity-0 translate-y-20'
-            }`}
-          >
+          <div ref={constructionSection.ref} className={`grid md:grid-cols-3 gap-8 transition-all duration-700 ${constructionSection.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-20'}`}>
             {/* Card 1: Next-Gen Tech */}
-            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-primary/20 hover:border-primary/50" style={{ transitionDelay: '0ms' }}>
+            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-primary/20 hover:border-primary/50" style={{
+            transitionDelay: '0ms'
+          }}>
               <div className="aspect-video overflow-hidden">
-                <img 
-                  src={highRiseImage} 
-                  alt="High-rise building" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+                <img src={highRiseImage} alt="High-rise building" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
               <CardContent className="p-6">
                 <div className="flex items-center gap-2 mb-3">
@@ -104,13 +89,11 @@ const HighRise = () => {
             </Card>
 
             {/* Card 2: Modular Systems */}
-            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-secondary/20 hover:border-secondary/50" style={{ transitionDelay: '100ms' }}>
+            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-secondary/20 hover:border-secondary/50" style={{
+            transitionDelay: '100ms'
+          }}>
               <div className="aspect-video overflow-hidden">
-                <img 
-                  src={midRiseImage} 
-                  alt="Modular construction" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+                <img src={midRiseImage} alt="Modular construction" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
               <CardContent className="p-6">
                 <div className="flex items-center gap-2 mb-3">
@@ -133,13 +116,11 @@ const HighRise = () => {
             </Card>
 
             {/* Card 3: Smart Materials */}
-            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-accent/20 hover:border-accent/50" style={{ transitionDelay: '200ms' }}>
+            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-accent/20 hover:border-accent/50" style={{
+            transitionDelay: '200ms'
+          }}>
               <div className="aspect-video overflow-hidden">
-                <img 
-                  src={apartmentExterior} 
-                  alt="Modern materials" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+                <img src={apartmentExterior} alt="Modern materials" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
               <CardContent className="p-6">
                 <div className="flex items-center gap-2 mb-3">
@@ -162,13 +143,11 @@ const HighRise = () => {
             </Card>
 
             {/* Card 4: Steel Innovation */}
-            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-primary/20 hover:border-primary/50" style={{ transitionDelay: '300ms' }}>
+            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-primary/20 hover:border-primary/50" style={{
+            transitionDelay: '300ms'
+          }}>
               <div className="aspect-video overflow-hidden">
-                <img 
-                  src={foundationConcrete} 
-                  alt="Steel framework" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+                <img src={foundationConcrete} alt="Steel framework" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
               <CardContent className="p-6">
                 <div className="flex items-center gap-2 mb-3">
@@ -191,13 +170,11 @@ const HighRise = () => {
             </Card>
 
             {/* Card 5: Glass Façades */}
-            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-secondary/20 hover:border-secondary/50" style={{ transitionDelay: '400ms' }}>
+            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-secondary/20 hover:border-secondary/50" style={{
+            transitionDelay: '400ms'
+          }}>
               <div className="aspect-video overflow-hidden">
-                <img 
-                  src={foundationTesting} 
-                  alt="Glass technology" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+                <img src={foundationTesting} alt="Glass technology" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
               <CardContent className="p-6">
                 <div className="flex items-center gap-2 mb-3">
@@ -220,13 +197,11 @@ const HighRise = () => {
             </Card>
 
             {/* Card 6: Digital Surveying */}
-            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-accent/20 hover:border-accent/50" style={{ transitionDelay: '500ms' }}>
+            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-accent/20 hover:border-accent/50" style={{
+            transitionDelay: '500ms'
+          }}>
               <div className="aspect-video overflow-hidden">
-                <img 
-                  src={printingProcess} 
-                  alt="Digital surveying" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+                <img src={printingProcess} alt="Digital surveying" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
               <CardContent className="p-6">
                 <div className="flex items-center gap-2 mb-3">
@@ -259,15 +234,21 @@ const HighRise = () => {
               <div className="text-5xl font-bold text-primary mb-2">48%</div>
               <p className="text-slate-300">Cost Reduction</p>
             </div>
-            <div className="animate-fade-in" style={{ animationDelay: "0.1s" }}>
+            <div className="animate-fade-in" style={{
+            animationDelay: "0.1s"
+          }}>
               <div className="text-5xl font-bold text-accent mb-2">30%</div>
               <p className="text-slate-300">Faster Delivery</p>
             </div>
-            <div className="animate-fade-in" style={{ animationDelay: "0.2s" }}>
+            <div className="animate-fade-in" style={{
+            animationDelay: "0.2s"
+          }}>
               <div className="text-5xl font-bold text-secondary mb-2">95%</div>
               <p className="text-slate-300">Client Satisfaction</p>
             </div>
-            <div className="animate-fade-in" style={{ animationDelay: "0.3s" }}>
+            <div className="animate-fade-in" style={{
+            animationDelay: "0.3s"
+          }}>
               <div className="text-5xl font-bold text-primary mb-2">99%</div>
               <p className="text-slate-300">Safety Rating</p>
             </div>
@@ -289,11 +270,7 @@ const HighRise = () => {
           {/* Hero Card */}
           <div className="mb-12 relative rounded-2xl overflow-hidden shadow-2xl group">
             <div className="aspect-[21/9] relative">
-              <img 
-                src={highRiseImage} 
-                alt="Sustainable skyline" 
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-              />
+              <img src={highRiseImage} alt="Sustainable skyline" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
               <div className="absolute inset-0 bg-gradient-to-t from-[hsl(217,91%,15%)] via-[hsl(217,91%,15%)]/70 to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-8 text-white">
                 <h3 className="text-3xl font-bold mb-2">Carbon-Smart Buildings</h3>
@@ -305,15 +282,10 @@ const HighRise = () => {
           </div>
 
           {/* Sustainability Cards */}
-          <div 
-            ref={sustainabilitySection.ref}
-            className={`grid md:grid-cols-4 gap-6 transition-all duration-700 ${
-              sustainabilitySection.isVisible 
-                ? 'opacity-100 translate-y-0' 
-                : 'opacity-0 translate-y-20'
-            }`}
-          >
-            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-primary/30 hover:border-primary/60 hover:shadow-2xl transition-all duration-500 group" style={{ transitionDelay: '0ms' }}>
+          <div ref={sustainabilitySection.ref} className={`grid md:grid-cols-4 gap-6 transition-all duration-700 ${sustainabilitySection.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-20'}`}>
+            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-primary/30 hover:border-primary/60 hover:shadow-2xl transition-all duration-500 group" style={{
+            transitionDelay: '0ms'
+          }}>
               {/* Decorative gradient orbs */}
               <div className="absolute -top-20 -right-20 w-40 h-40 bg-primary/20 rounded-full blur-3xl group-hover:bg-primary/30 transition-all duration-700" />
               <div className="absolute -bottom-10 -left-10 w-32 h-32 bg-accent/20 rounded-full blur-2xl" />
@@ -356,16 +328,17 @@ const HighRise = () => {
                   </div>
                   <div className="relative h-3 bg-slate-800 rounded-full overflow-hidden">
                     <div className="absolute inset-0 bg-gradient-to-r from-primary via-accent to-primary opacity-20" />
-                    <div 
-                      className="h-full bg-gradient-to-r from-primary to-accent rounded-full shadow-lg shadow-primary/50 transition-all duration-1000"
-                      style={{ width: '98%' }}
-                    />
+                    <div className="h-full bg-gradient-to-r from-primary to-accent rounded-full shadow-lg shadow-primary/50 transition-all duration-1000" style={{
+                    width: '98%'
+                  }} />
                   </div>
                 </div>
               </CardContent>
             </Card>
 
-            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-secondary/30 hover:border-secondary/60 hover:shadow-2xl transition-all duration-500 group" style={{ transitionDelay: '100ms' }}>
+            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-secondary/30 hover:border-secondary/60 hover:shadow-2xl transition-all duration-500 group" style={{
+            transitionDelay: '100ms'
+          }}>
               {/* Decorative gradient orbs */}
               <div className="absolute -top-20 -right-20 w-40 h-40 bg-secondary/20 rounded-full blur-3xl group-hover:bg-secondary/30 transition-all duration-700" />
               <div className="absolute -bottom-10 -left-10 w-32 h-32 bg-primary/20 rounded-full blur-2xl" />
@@ -408,16 +381,17 @@ const HighRise = () => {
                   </div>
                   <div className="relative h-3 bg-slate-800 rounded-full overflow-hidden">
                     <div className="absolute inset-0 bg-gradient-to-r from-secondary via-primary to-secondary opacity-20" />
-                    <div 
-                      className="h-full bg-gradient-to-r from-secondary to-primary rounded-full shadow-lg shadow-secondary/50 transition-all duration-1000"
-                      style={{ width: '91%' }}
-                    />
+                    <div className="h-full bg-gradient-to-r from-secondary to-primary rounded-full shadow-lg shadow-secondary/50 transition-all duration-1000" style={{
+                    width: '91%'
+                  }} />
                   </div>
                 </div>
               </CardContent>
             </Card>
 
-            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-accent/30 hover:border-accent/60 hover:shadow-2xl transition-all duration-500 group" style={{ transitionDelay: '200ms' }}>
+            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-accent/30 hover:border-accent/60 hover:shadow-2xl transition-all duration-500 group" style={{
+            transitionDelay: '200ms'
+          }}>
               {/* Decorative gradient orbs */}
               <div className="absolute -top-20 -right-20 w-40 h-40 bg-accent/20 rounded-full blur-3xl group-hover:bg-accent/30 transition-all duration-700" />
               <div className="absolute -bottom-10 -left-10 w-32 h-32 bg-secondary/20 rounded-full blur-2xl" />
@@ -460,16 +434,17 @@ const HighRise = () => {
                   </div>
                   <div className="relative h-3 bg-slate-800 rounded-full overflow-hidden">
                     <div className="absolute inset-0 bg-gradient-to-r from-accent via-secondary to-accent opacity-20" />
-                    <div 
-                      className="h-full bg-gradient-to-r from-accent to-secondary rounded-full shadow-lg shadow-accent/50 transition-all duration-1000"
-                      style={{ width: '87%' }}
-                    />
+                    <div className="h-full bg-gradient-to-r from-accent to-secondary rounded-full shadow-lg shadow-accent/50 transition-all duration-1000" style={{
+                    width: '87%'
+                  }} />
                   </div>
                 </div>
               </CardContent>
             </Card>
 
-            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-primary/30 hover:border-primary/60 hover:shadow-2xl transition-all duration-500 group" style={{ transitionDelay: '300ms' }}>
+            <Card className="relative overflow-hidden bg-gradient-to-br from-slate-900/95 via-slate-800/95 to-slate-900/95 border-primary/30 hover:border-primary/60 hover:shadow-2xl transition-all duration-500 group" style={{
+            transitionDelay: '300ms'
+          }}>
               {/* Decorative gradient orbs */}
               <div className="absolute -top-20 -right-20 w-40 h-40 bg-primary/20 rounded-full blur-3xl group-hover:bg-primary/30 transition-all duration-700" />
               <div className="absolute -bottom-10 -left-10 w-32 h-32 bg-accent/20 rounded-full blur-2xl" />
@@ -512,10 +487,9 @@ const HighRise = () => {
                   </div>
                   <div className="relative h-3 bg-slate-800 rounded-full overflow-hidden">
                     <div className="absolute inset-0 bg-gradient-to-r from-primary via-accent to-primary opacity-20" />
-                    <div 
-                      className="h-full bg-gradient-to-r from-primary to-accent rounded-full shadow-lg shadow-primary/50 transition-all duration-1000"
-                      style={{ width: '96%' }}
-                    />
+                    <div className="h-full bg-gradient-to-r from-primary to-accent rounded-full shadow-lg shadow-primary/50 transition-all duration-1000" style={{
+                    width: '96%'
+                  }} />
                   </div>
                 </div>
               </CardContent>
@@ -534,15 +508,10 @@ const HighRise = () => {
             </p>
           </div>
 
-          <div 
-            ref={lcaSection.ref}
-            className={`grid md:grid-cols-3 gap-8 transition-all duration-700 ${
-              lcaSection.isVisible 
-                ? 'opacity-100 translate-y-0' 
-                : 'opacity-0 translate-y-20'
-            }`}
-          >
-            <Card style={{ transitionDelay: '0ms' }}>
+          <div ref={lcaSection.ref} className={`grid md:grid-cols-3 gap-8 transition-all duration-700 ${lcaSection.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-20'}`}>
+            <Card style={{
+            transitionDelay: '0ms'
+          }}>
               <CardContent className="p-8">
                 <h3 className="font-bold mb-6 text-center text-xl">Construction Phase</h3>
                 <div className="space-y-4">
@@ -571,7 +540,9 @@ const HighRise = () => {
               </CardContent>
             </Card>
 
-            <Card style={{ transitionDelay: '100ms' }}>
+            <Card style={{
+            transitionDelay: '100ms'
+          }}>
               <CardContent className="p-8">
                 <h3 className="font-bold mb-6 text-center text-xl">Operational Phase</h3>
                 <div className="space-y-4">
@@ -600,7 +571,9 @@ const HighRise = () => {
               </CardContent>
             </Card>
 
-            <Card style={{ transitionDelay: '200ms' }}>
+            <Card style={{
+            transitionDelay: '200ms'
+          }}>
               <CardContent className="p-8">
                 <h3 className="font-bold mb-6 text-center text-xl">End-of-Life</h3>
                 <div className="space-y-4">
@@ -667,16 +640,11 @@ const HighRise = () => {
             </p>
           </div>
 
-          <div 
-            ref={institutionalSection.ref}
-            className={`grid md:grid-cols-3 gap-8 transition-all duration-700 ${
-              institutionalSection.isVisible 
-                ? 'opacity-100 translate-y-0' 
-                : 'opacity-0 translate-y-20'
-            }`}
-          >
+          <div ref={institutionalSection.ref} className={`grid md:grid-cols-3 gap-8 transition-all duration-700 ${institutionalSection.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-20'}`}>
             {/* Excellence Card 1 */}
-            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-primary/50" style={{ transitionDelay: '0ms' }}>
+            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-primary/50" style={{
+            transitionDelay: '0ms'
+          }}>
               <CardContent className="p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <div className="p-3 bg-gradient-to-br from-primary to-accent rounded-xl">
@@ -688,7 +656,7 @@ const HighRise = () => {
                   </div>
                 </div>
                 <p className="text-muted-foreground mb-6 leading-relaxed">
-                  Implementing modular construction frameworks that scale from 20-story mid-rises to 80+ story skyscrapers. Our systematic approach ensures consistent quality, reduced timelines, and cost optimization across projects of any magnitude while maintaining structural excellence and safety standards.
+                  Implementing modular construction frameworks that scale from 20-story mid-rises to 80+ story skyscrapers. Our systematic approach ensures consistent quality, reduced timelines, and cost optimization                                       
                 </p>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
@@ -708,7 +676,9 @@ const HighRise = () => {
             </Card>
 
             {/* Excellence Card 2 */}
-            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-secondary/50" style={{ transitionDelay: '100ms' }}>
+            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-secondary/50" style={{
+            transitionDelay: '100ms'
+          }}>
               <CardContent className="p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <div className="p-3 bg-gradient-to-br from-secondary to-primary rounded-xl">
@@ -720,7 +690,7 @@ const HighRise = () => {
                   </div>
                 </div>
                 <p className="text-muted-foreground mb-6 leading-relaxed">
-                  Maintaining industry-leading safety protocols certified by international standards bodies. Our comprehensive safety management system includes continuous monitoring, risk assessment, worker training programs, and emergency response planning to ensure zero-incident construction sites.
+                  Maintaining industry-leading safety protocols certified by international standards bodies. Our comprehensive safety management system includes continuous monitoring, ri                                                                                                                                                                                        
                 </p>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
@@ -740,7 +710,9 @@ const HighRise = () => {
             </Card>
 
             {/* Excellence Card 3 */}
-            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-accent/50" style={{ transitionDelay: '200ms' }}>
+            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-accent/50" style={{
+            transitionDelay: '200ms'
+          }}>
               <CardContent className="p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <div className="p-3 bg-gradient-to-br from-accent to-secondary rounded-xl">
@@ -752,7 +724,7 @@ const HighRise = () => {
                   </div>
                 </div>
                 <p className="text-muted-foreground mb-6 leading-relaxed">
-                  Deploying PMI-certified project managers with decades of high-rise experience. Our integrated project delivery method combines real-time tracking, stakeholder communication, budget optimization, and milestone management to ensure on-time, on-budget completion.
+                  Deploying PMI-certified project managers with decades of high-rise experience. Our integrated project delivery method combines real-time tracking, stakeholder communication, budget optimization, and milestone                                          
                 </p>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
@@ -772,7 +744,9 @@ const HighRise = () => {
             </Card>
 
             {/* Excellence Card 4 */}
-            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-primary/50" style={{ transitionDelay: '300ms' }}>
+            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-primary/50" style={{
+            transitionDelay: '300ms'
+          }}>
               <CardContent className="p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <div className="p-3 bg-gradient-to-br from-primary to-secondary rounded-xl">
@@ -784,7 +758,7 @@ const HighRise = () => {
                   </div>
                 </div>
                 <p className="text-muted-foreground mb-6 leading-relaxed">
-                  Embedding IoT sensors, smart building systems, and automation throughout construction and operation. Our technology integration includes predictive maintenance, energy management, occupancy optimization, and seamless connectivity for future-ready intelligent buildings.
+                  Embedding IoT sensors, smart building systems, and automation throughout construction and operation.                                  
                 </p>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
@@ -804,7 +778,9 @@ const HighRise = () => {
             </Card>
 
             {/* Excellence Card 5 */}
-            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-secondary/50" style={{ transitionDelay: '400ms' }}>
+            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-secondary/50" style={{
+            transitionDelay: '400ms'
+          }}>
               <CardContent className="p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <div className="p-3 bg-gradient-to-br from-secondary to-accent rounded-xl">
@@ -836,7 +812,9 @@ const HighRise = () => {
             </Card>
 
             {/* Excellence Card 6 */}
-            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-accent/50" style={{ transitionDelay: '500ms' }}>
+            <Card className="group hover:shadow-2xl transition-all duration-500 border-2 hover:border-accent/50" style={{
+            transitionDelay: '500ms'
+          }}>
               <CardContent className="p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <div className="p-3 bg-gradient-to-br from-accent to-primary rounded-xl">
@@ -887,9 +865,7 @@ const HighRise = () => {
                   <span className="text-2xl font-bold text-white">1</span>
                 </div>
                 <h3 className="font-bold mb-2">Strategic Planning</h3>
-                <p className="text-sm text-muted-foreground">
-                  Comprehensive site analysis, feasibility studies, and design development.
-                </p>
+                
               </CardContent>
             </Card>
 
@@ -899,9 +875,7 @@ const HighRise = () => {
                   <span className="text-2xl font-bold text-white">2</span>
                 </div>
                 <h3 className="font-bold mb-2">Engineering Design</h3>
-                <p className="text-sm text-muted-foreground">
-                  Advanced structural engineering with BIM modeling and simulations.
-                </p>
+                
               </CardContent>
             </Card>
 
@@ -911,9 +885,7 @@ const HighRise = () => {
                   <span className="text-2xl font-bold text-white">3</span>
                 </div>
                 <h3 className="font-bold mb-2">Smart Construction</h3>
-                <p className="text-sm text-muted-foreground">
-                  IoT-enabled building with real-time monitoring and quality control.
-                </p>
+                
               </CardContent>
             </Card>
 
@@ -923,9 +895,7 @@ const HighRise = () => {
                   <span className="text-2xl font-bold text-white">4</span>
                 </div>
                 <h3 className="font-bold mb-2">Delivery & Support</h3>
-                <p className="text-sm text-muted-foreground">
-                  Seamless handover with ongoing maintenance and operational support.
-                </p>
+                
               </CardContent>
             </Card>
           </div>
@@ -948,8 +918,6 @@ const HighRise = () => {
       </section>
 
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default HighRise;
