@@ -22,17 +22,16 @@ const HighRise = () => {
       
       {/* Hero Section */}
       <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
-        <div 
-          className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${highRiseImage})` }}
-        >
+        <div className="absolute inset-0 bg-cover bg-center" style={{
+        backgroundImage: `url(${highRiseImage})`
+      }}>
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
         <div className="relative z-10 container mx-auto px-4 text-center">
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
             Reaching New Heights
           </h1>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mb-8 animate-fade-in">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-red-600">
             In Urban Architecture
           </h2>
           <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
@@ -45,7 +44,7 @@ const HighRise = () => {
       <section className="py-20 px-4 bg-gradient-to-b from-muted/30 to-background">
         <div className="container mx-auto max-w-7xl">
           <div className="text-center mb-12 animate-fade-in">
-            <span className="text-primary font-semibold uppercase tracking-wider">Our Expertise</span>
+            <span className="font-semibold uppercase tracking-wider text-red-600">Our Expertise</span>
             <h2 className="text-4xl font-bold mt-2 mb-4">Cutting-Edge Construction Solutions</h2>
             <p className="text-muted-foreground max-w-3xl mx-auto text-lg">
               Leveraging advanced technologies and innovative methodologies to deliver exceptional high-rise structures that redefine urban skylines with precision and sustainability.
@@ -625,7 +624,7 @@ const HighRise = () => {
       <section className="py-20 px-4 bg-background">
         <div className="container mx-auto max-w-7xl">
           <div className="text-center mb-12 animate-fade-in">
-            <span className="text-primary font-semibold uppercase tracking-wider">Premium Standards</span>
+            <span className="font-semibold uppercase tracking-wider text-red-600">Premium Standards</span>
             <h2 className="text-4xl font-bold mt-2 mb-4">Institutional-Grade Excellence</h2>
             <p className="text-muted-foreground max-w-3xl mx-auto text-lg">
               Delivering world-class construction standards that meet the most demanding institutional requirements with uncompromising quality and precision.
@@ -853,7 +852,7 @@ const HighRise = () => {
           <div className="grid md:grid-cols-4 gap-6">
             <Card className="text-center hover:shadow-lg transition-all duration-300">
               <CardContent className="p-8">
-                <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center">
+                <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center bg-red-600">
                   <span className="text-2xl font-bold text-white">1</span>
                 </div>
                 <h3 className="font-bold mb-2">Strategic Planning</h3>
@@ -863,7 +862,7 @@ const HighRise = () => {
 
             <Card className="text-center hover:shadow-lg transition-all duration-300">
               <CardContent className="p-8">
-                <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-secondary to-primary rounded-full flex items-center justify-center">
+                <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-secondary to-primary rounded-full flex items-center justify-center bg-red-600">
                   <span className="text-2xl font-bold text-white">2</span>
                 </div>
                 <h3 className="font-bold mb-2">Engineering Design</h3>
@@ -873,7 +872,7 @@ const HighRise = () => {
 
             <Card className="text-center hover:shadow-lg transition-all duration-300">
               <CardContent className="p-8">
-                <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-accent to-secondary rounded-full flex items-center justify-center">
+                <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-accent to-secondary rounded-full flex items-center justify-center bg-red-600">
                   <span className="text-2xl font-bold text-white">3</span>
                 </div>
                 <h3 className="font-bold mb-2">Smart Construction</h3>
@@ -883,7 +882,7 @@ const HighRise = () => {
 
             <Card className="text-center hover:shadow-lg transition-all duration-300">
               <CardContent className="p-8">
-                <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center">
+                <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center bg-red-600">
                   <span className="text-2xl font-bold text-white">4</span>
                 </div>
                 <h3 className="font-bold mb-2">Delivery & Support</h3>
