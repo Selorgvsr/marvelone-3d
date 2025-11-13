@@ -23,7 +23,7 @@ const ThreeDPrinting = () => {
         <div className="container mx-auto px-4 z-10">
           <div className="max-w-4xl mx-auto text-center space-y-8 animate-fade-in">
             <h1 className="text-5xl md:text-7xl font-bold text-white leading-tight">
-              The Future of Home Building: <span className="text-primary">3D-Printed Homes</span>
+              The Future of Home Building: <span className="text-red-600">3D-Printed Homes</span>
             </h1>
             <p className="text-xl md:text-2xl text-white/90 leading-relaxed">Experience the next generation of home construction — faster, greener, and more precise. </p>
             
@@ -53,8 +53,8 @@ const ThreeDPrinting = () => {
       <section className="py-20 bg-gradient-to-b from-background to-primary/5">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16 animate-fade-in">
-            <h2 className="text-4xl md:text-5xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+            <h2 className="text-4xl md:text-5xl font-bold mb-4 text-red-600">
+              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-red-600">
                 Printed by Robots. Perfected by Design.
               </span>
             </h2>
@@ -104,7 +104,7 @@ const ThreeDPrinting = () => {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="animate-fade-in">
               <h2 className="text-4xl md:text-5xl font-bold mb-6">
-                Precision Groundwork for a <span className="text-primary">Perfect Foundation</span>
+                Precision Groundwork for a <span className="text-red-600">Perfect Foundation</span>
               </h2>
               <p className="text-xl text-foreground/80 mb-8 leading-relaxed">
                 Before printing begins, the site undergoes detailed preparation using smart surveying and IoT systems. 
@@ -133,7 +133,7 @@ const ThreeDPrinting = () => {
             </div>
             <div className="order-1 lg:order-2 animate-fade-in">
               <h2 className="text-4xl md:text-5xl font-bold mb-6">
-                Building with <span className="text-primary">Robotic Precision</span>
+                Building with <span className="text-red-600">Robotic Precision</span>
               </h2>
               <p className="text-xl text-foreground/80 mb-8 leading-relaxed">
                 Using robotic arms and composite materials, structures are printed layer-by-layer under AI supervision. 
@@ -156,7 +156,7 @@ const ThreeDPrinting = () => {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="animate-fade-in">
               <h2 className="text-4xl md:text-5xl font-bold mb-6">
-                Where Innovation Meets <span className="text-primary">Comfort</span>
+                Where Innovation Meets <span className="text-red-600">Comfort</span>
               </h2>
               <p className="text-xl text-foreground/80 mb-8 leading-relaxed">
                 Every home is completed with precision finishes that promote sustainability, health, and convenience. 
@@ -181,7 +181,7 @@ const ThreeDPrinting = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16 animate-fade-in">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
-              Transforming How the World <span className="text-primary">Builds</span>
+              Transforming How the World <span className="text-red-600">Builds</span>
             </h2>
             <p className="text-xl text-foreground/80 max-w-3xl mx-auto leading-relaxed">
               3D printing isn't just a method — it's a movement toward smarter, faster, and greener construction. 
@@ -257,7 +257,7 @@ const ThreeDPrinting = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16 animate-fade-in">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
-              From Blueprint to <span className="text-primary">Reality</span>
+              From Blueprint to <span className="text-red-600">Reality</span>
             </h2>
             <p className="text-xl text-foreground/80 max-w-3xl mx-auto">Four Stages of Smart Construction</p>
           </div>
@@ -300,7 +300,7 @@ const ThreeDPrinting = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-12 animate-fade-in">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
-              Ready to Build Your <span className="text-primary">Dream Project?</span>
+              Ready to Build Your <span className="text-red-500">Dream Project?</span>
             </h2>
             <p className="text-xl text-foreground/80 max-w-2xl mx-auto">
               Get in touch with us to explore how 3D printing technology can transform your vision into reality.
