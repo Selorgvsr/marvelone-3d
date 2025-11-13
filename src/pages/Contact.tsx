@@ -8,9 +8,10 @@ import { useToast } from "@/hooks/use-toast";
 import consultationBg from "@/assets/consultation.jpg";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-
 const Contact = () => {
-  const { toast } = useToast();
+  const {
+    toast
+  } = useToast();
   const [formData, setFormData] = useState({
     fullName: "",
     email: "",
@@ -20,47 +21,42 @@ const Contact = () => {
     timeline: "",
     projectDetails: ""
   });
-
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     toast({
       title: "Consultation Scheduled!",
-      description: "We'll contact you within 2 hours to schedule your consultation.",
+      description: "We'll contact you within 2 hours to schedule your consultation."
     });
-    setFormData({ 
-      fullName: "", 
-      email: "", 
-      phone: "", 
+    setFormData({
+      fullName: "",
+      email: "",
+      phone: "",
       projectType: "",
       budgetRange: "",
       timeline: "",
-      projectDetails: "" 
+      projectDetails: ""
     });
   };
-
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setFormData(prev => ({
       ...prev,
       [e.target.name]: e.target.value
     }));
   };
-
   const handleSelectChange = (name: string, value: string) => {
     setFormData(prev => ({
       ...prev,
       [name]: value
     }));
   };
-
-  return (
-    <div className="min-h-screen bg-background">
+  return <div className="min-h-screen bg-background">
       <Header />
       
       {/* Hero Section */}
       <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 bg-cover bg-center" style={{
-          backgroundImage: `url(${consultationBg})`
-        }}>
+        backgroundImage: `url(${consultationBg})`
+      }}>
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
         <div className="relative z-10 container mx-auto px-4 text-center">
@@ -70,9 +66,7 @@ const Contact = () => {
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-red-600">
             Ready to Build Your Dream Space?
           </h2>
-          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
-            Connect with our expert team for personalized consultation. From concept to completion, we're here to bring your vision to life with precision and innovation.
-          </p>
+          
         </div>
       </section>
 
@@ -134,30 +128,13 @@ const Contact = () => {
                       <label htmlFor="fullName" className="block text-sm font-medium text-foreground mb-2">
                         Full Name *
                       </label>
-                      <Input
-                        id="fullName"
-                        name="fullName"
-                        value={formData.fullName}
-                        onChange={handleChange}
-                        placeholder="Enter your name"
-                        className="bg-background/50 border-border/50 focus:border-emerald-500 transition-colors h-12"
-                        required
-                      />
+                      <Input id="fullName" name="fullName" value={formData.fullName} onChange={handleChange} placeholder="Enter your name" className="bg-background/50 border-border/50 focus:border-emerald-500 transition-colors h-12" required />
                     </div>
                     <div>
                       <label htmlFor="email" className="block text-sm font-medium text-foreground mb-2">
                         Email Address *
                       </label>
-                      <Input
-                        id="email"
-                        name="email"
-                        type="email"
-                        value={formData.email}
-                        onChange={handleChange}
-                        placeholder="Enter your email"
-                        className="bg-background/50 border-border/50 focus:border-emerald-500 transition-colors h-12"
-                        required
-                      />
+                      <Input id="email" name="email" type="email" value={formData.email} onChange={handleChange} placeholder="Enter your email" className="bg-background/50 border-border/50 focus:border-emerald-500 transition-colors h-12" required />
                     </div>
                   </div>
 
@@ -167,22 +144,13 @@ const Contact = () => {
                       <label htmlFor="phone" className="block text-sm font-medium text-foreground mb-2">
                         Phone Number *
                       </label>
-                      <Input
-                        id="phone"
-                        name="phone"
-                        type="tel"
-                        value={formData.phone}
-                        onChange={handleChange}
-                        placeholder="+91 9444126444"
-                        className="bg-background/50 border-border/50 focus:border-emerald-500 transition-colors h-12"
-                        required
-                      />
+                      <Input id="phone" name="phone" type="tel" value={formData.phone} onChange={handleChange} placeholder="+91 9444126444" className="bg-background/50 border-border/50 focus:border-emerald-500 transition-colors h-12" required />
                     </div>
                     <div>
                       <label htmlFor="projectType" className="block text-sm font-medium text-foreground mb-2">
                         Project Type *
                       </label>
-                      <Select value={formData.projectType} onValueChange={(value) => handleSelectChange("projectType", value)} required>
+                      <Select value={formData.projectType} onValueChange={value => handleSelectChange("projectType", value)} required>
                         <SelectTrigger className="bg-background/50 border-border/50 focus:border-emerald-500 h-12">
                           <SelectValue placeholder="Select project type" />
                         </SelectTrigger>
@@ -204,7 +172,7 @@ const Contact = () => {
                       <label htmlFor="budgetRange" className="block text-sm font-medium text-foreground mb-2">
                         Budget Range
                       </label>
-                      <Select value={formData.budgetRange} onValueChange={(value) => handleSelectChange("budgetRange", value)}>
+                      <Select value={formData.budgetRange} onValueChange={value => handleSelectChange("budgetRange", value)}>
                         <SelectTrigger className="bg-background/50 border-border/50 focus:border-emerald-500 h-12">
                           <SelectValue placeholder="Select budget range" />
                         </SelectTrigger>
@@ -220,7 +188,7 @@ const Contact = () => {
                       <label htmlFor="timeline" className="block text-sm font-medium text-foreground mb-2">
                         Timeline
                       </label>
-                      <Select value={formData.timeline} onValueChange={(value) => handleSelectChange("timeline", value)}>
+                      <Select value={formData.timeline} onValueChange={value => handleSelectChange("timeline", value)}>
                         <SelectTrigger className="bg-background/50 border-border/50 focus:border-emerald-500 h-12">
                           <SelectValue placeholder="Select timeline" />
                         </SelectTrigger>
@@ -239,22 +207,10 @@ const Contact = () => {
                     <label htmlFor="projectDetails" className="block text-sm font-medium text-foreground mb-2">
                       Project Details
                     </label>
-                    <Textarea
-                      id="projectDetails"
-                      name="projectDetails"
-                      value={formData.projectDetails}
-                      onChange={handleChange}
-                      placeholder="Tell us about your project vision, requirements, location, and any specific details..."
-                      rows={5}
-                      className="bg-background/50 border-border/50 focus:border-emerald-500 transition-colors resize-none"
-                      required
-                    />
+                    <Textarea id="projectDetails" name="projectDetails" value={formData.projectDetails} onChange={handleChange} placeholder="Tell us about your project vision, requirements, location, and any specific details..." rows={5} className="bg-background/50 border-border/50 focus:border-emerald-500 transition-colors resize-none" required />
                   </div>
 
-                  <Button 
-                    type="submit" 
-                    className="w-full h-14 text-lg font-semibold bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white shadow-lg shadow-emerald-500/30 hover:shadow-emerald-500/50 transition-all"
-                  >
+                  <Button type="submit" className="w-full h-14 text-lg font-semibold bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white shadow-lg shadow-emerald-500/30 hover:shadow-emerald-500/50 transition-all">
                     <Calendar className="w-5 h-5 mr-2" />
                     Schedule Free Consultation
                   </Button>
@@ -275,8 +231,6 @@ const Contact = () => {
       </section>
 
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default Contact;
