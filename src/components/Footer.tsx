@@ -1,6 +1,7 @@
 import { Linkedin, Youtube, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import logo from "@/assets/marvelone-logo.svg";
 const Footer = () => {
   const currentYear = new Date().getFullYear();
   return <footer className="bg-gradient-to-b from-[#0a1628] to-[#050b16] text-primary-foreground py-16">
@@ -8,9 +9,11 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Brand Info */}
           <div>
-            <div className="inline-block bg-primary px-4 py-2 rounded-md mb-4">
-              <h3 className="text-lg font-bold text-white">marvelone3d</h3>
-            </div>
+            <img 
+              src={logo} 
+              alt="Marvelone3D Logo" 
+              className="h-16 w-auto mb-4"
+            />
             <p className="text-primary-foreground/70 text-sm leading-relaxed">
               Building exceptional spaces with precision, innovation, and sustainable practices since 1985.
             </p>

@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
+import logo from "@/assets/marvelone-logo.svg";
 
 const Header = () => {
   const navItems = [
@@ -18,13 +19,12 @@ const Header = () => {
         <div className="flex h-16 items-center justify-between">
           {/* Logo/Brand */}
           <div className="flex items-center">
-            <Link to="/">
-              <Button 
-                variant="default" 
-                className="bg-[#2a2a2a] hover:bg-[#3a3a3a] text-white font-medium rounded-md px-6"
-              >
-                marvelone3d
-              </Button>
+            <Link to="/" className="flex items-center">
+              <img 
+                src={logo} 
+                alt="Marvelone3D Logo" 
+                className="h-12 w-auto hover:opacity-90 transition-opacity"
+              />
             </Link>
           </div>
 
