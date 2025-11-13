@@ -34,27 +34,22 @@ const Residential = () => {
 
       {/* Hero Section */}
       <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0">
-          <img src={residentialHero} alt="Luxury Modern Villa" className="w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/60 to-background/90" />
+        <div 
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: `url(${residentialHero})` }}
+        >
+          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
-        <div className="container mx-auto px-4 relative z-10 text-center">
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 animate-fade-in">
-            <span className="block text-foreground">Engineering Dream Homes</span>
-            <span className="block bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mt-2 p-4">
-              For Modern Living
-            </span>
+        <div className="relative z-10 container mx-auto px-4 text-center">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
+            Engineering Dream Homes
           </h1>
-          <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto mb-8">
-            Build your dream with innovative design, sustainable materials, and smart technology that adapts to your
-            lifestyle
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mb-8 animate-fade-in">
+            For Modern Living
+          </h2>
+          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
+            Build your dream with innovative design, sustainable materials, and smart technology that adapts to your lifestyle.
           </p>
-          <Button
-            size="lg"
-            className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg rounded-full shadow-glow"
-          >
-            Get Started Today
-          </Button>
         </div>
       </section>
 

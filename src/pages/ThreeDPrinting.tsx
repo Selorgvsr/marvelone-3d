@@ -14,38 +14,23 @@ const ThreeDPrinting = () => {
       <Header />
 
       {/* Hero Section */}
-      <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden" style={{
-      backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.5)), url(${heroBg})`,
-      backgroundSize: 'cover',
-      backgroundPosition: 'center',
-      backgroundAttachment: 'fixed'
-    }}>
-        <div className="container mx-auto px-4 z-10">
-          <div className="max-w-4xl mx-auto text-center space-y-8 animate-fade-in">
-            <h1 className="text-5xl md:text-7xl font-bold text-white leading-tight">
-              The Future of Home Building: <span className="text-red-600">3D-Printed Homes</span>
-            </h1>
-            <p className="text-xl md:text-2xl text-white/90 leading-relaxed">Experience the next generation of home construction — faster, greener, and more precise. </p>
-            
-            {/* Info Tags */}
-            <div className="flex flex-wrap justify-center gap-4 mt-8">
-              <div className="bg-primary/20 backdrop-blur-sm border border-primary/40 px-6 py-3 rounded-full">
-                <span className="text-white font-semibold">⚡ 24 hrs Build Time</span>
-              </div>
-              <div className="bg-primary/20 backdrop-blur-sm border border-primary/40 px-6 py-3 rounded-full">
-                <span className="text-white font-semibold">🤖 AI-Driven Precision</span>
-              </div>
-              <div className="bg-primary/20 backdrop-blur-sm border border-primary/40 px-6 py-3 rounded-full">
-                <span className="text-white font-semibold">♻️ Zero Waste Construction</span>
-              </div>
-            </div>
-
-            {/* CTA Buttons */}
-            <div className="flex flex-col sm:flex-row gap-4 justify-center mt-8">
-              
-              
-            </div>
-          </div>
+      <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
+        <div 
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: `url(${heroBg})` }}
+        >
+          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
+        </div>
+        <div className="relative z-10 container mx-auto px-4 text-center">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
+            The Future of Home Building
+          </h1>
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mb-8 animate-fade-in">
+            3D-Printed Homes
+          </h2>
+          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
+            Experience the next generation of home construction — faster, greener, and more precise with AI-driven precision and zero waste construction.
+          </p>
         </div>
       </section>
 
