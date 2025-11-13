@@ -22,30 +22,22 @@ const HighRise = () => {
       
       {/* Hero Section */}
       <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-[hsl(217,91%,25%)] via-[hsl(210,100%,18%)] to-[hsl(210,100%,12%)]">
-          <img src={highRiseImage} alt="High-rise construction" className="w-full h-full object-cover opacity-30" />
+        <div 
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: `url(${highRiseImage})` }}
+        >
+          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
-        <div className="relative z-10 text-center text-white px-4 max-w-4xl mx-auto animate-fade-in">
-          <h1 className="text-6xl font-bold mb-4">
-            Reaching <br />New Heights
+        <div className="relative z-10 container mx-auto px-4 text-center">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
+            Reaching New Heights
           </h1>
-          <h2 className="text-5xl font-bold mb-6">
-            In Urban <br />
-            <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-              Architecture
-            </span>
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mb-8 animate-fade-in">
+            In Urban Architecture
           </h2>
-          <p className="text-xl mb-8 text-slate-200 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
             Pioneering next-generation skyscrapers with cutting-edge technology, sustainable design, and unmatched precision engineering for urban development.
           </p>
-          <div className="flex gap-4 justify-center flex-wrap">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-white shadow-glow">
-              Learn More
-            </Button>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
-              View Projects
-            </Button>
-          </div>
         </div>
       </section>
 

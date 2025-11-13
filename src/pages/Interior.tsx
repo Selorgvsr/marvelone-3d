@@ -76,25 +76,26 @@ const Interior = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative min-h-[600px] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          <img src={interiorHero} alt="Interior Design Services" className="w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-b from-foreground/90 via-foreground/80 to-foreground/90" />
+      <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
+        <div 
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: `url(${interiorHero})` }}
+        >
+          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
-        
-        <div className="relative z-10 container mx-auto px-4 py-20 text-center">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground mb-6 leading-tight animate-fade-in">
+        <div className="relative z-10 container mx-auto px-4 text-center">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
             Interior Design Services
           </h1>
-          <p className="text-lg md:text-xl text-primary-foreground/90 mb-8 max-w-3xl mx-auto animate-slide-up">
-            Transform your home or workspace with our award-winning interior design solutions. 
-            Blending aesthetics, excellence, and functional precision.
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mb-8 animate-fade-in">
+            Aesthetics & Functional Precision
+          </h2>
+          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
+            Transform your home or workspace with our award-winning interior design solutions blending aesthetics, excellence, and functional precision.
           </p>
-          <Button variant="hero" size="lg" className="animate-scale-in">
-            Schedule a Visit
-          </Button>
         </div>
       </section>
+
 
       {/* Our Design Process Section */}
       <section ref={processAnimation.ref} className="py-20 bg-gradient-light">

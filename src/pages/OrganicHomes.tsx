@@ -30,28 +30,23 @@ const OrganicHomes = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative min-h-[700px] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          <img 
-            src={organicHero} 
-            alt="Organic Homes: Where Wellness Meets Sustainable Living" 
-            className="w-full h-full object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-foreground/85 via-foreground/75 to-foreground/85" />
+      <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
+        <div 
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: `url(${organicHero})` }}
+        >
+          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
-        
-        <div className="relative z-10 container mx-auto px-4 py-24 text-center">
-          <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold text-primary-foreground mb-6 leading-tight animate-fade-in">
-            Organic Homes: Where <span className="text-green-400">Wellness</span><br />
-            Meets <span className="text-emerald-400">Sustainable Living</span>
+        <div className="relative z-10 container mx-auto px-4 text-center">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
+            Organic Homes
           </h1>
-          <p className="text-lg md:text-xl text-primary-foreground/90 mb-8 max-w-3xl mx-auto animate-slide-up leading-relaxed">
-            Experience the perfect harmony of nature and modern technology. Our organic homes blend eco-friendly architecture 
-            with cutting-edge smart systems to create living spaces that nurture both you and the environment.
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mb-8 animate-fade-in">
+            Where Wellness Meets Sustainable Living
+          </h2>
+          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
+            Experience the perfect harmony of nature and modern technology with eco-friendly architecture and cutting-edge smart systems.
           </p>
-          <Button variant="hero" size="lg" className="animate-scale-in bg-green-600 hover:bg-green-700 text-white">
-            Explore Organic Living
-          </Button>
         </div>
       </section>
 

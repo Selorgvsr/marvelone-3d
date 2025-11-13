@@ -20,21 +20,23 @@ const Safety = () => {
       <Header />
       
       {/* Hero Section */}
-      <section ref={hero.ref} className="relative min-h-[70vh] flex items-center justify-center overflow-hidden" style={{
-      backgroundImage: `linear-gradient(rgba(10, 22, 40, 0.85), rgba(10, 22, 40, 0.85)), url(${safetyHero})`,
-      backgroundSize: 'cover',
-      backgroundPosition: 'center'
-    }}>
-        <div className={`container mx-auto px-4 text-center transition-all duration-1000 ${hero.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <div className="inline-block bg-primary/20 backdrop-blur-sm px-6 py-2 rounded-full mb-6 border border-primary/30">
-            <p className="text-primary text-sm font-semibold tracking-wide">Safety Excellence Since 2010</p>
-          </div>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6">
-            <span className="text-white">Safety in Construction:</span><br />
-            <span className="text-primary">Built to Protect</span>,<br />
-            <span className="text-blue-400">Engineered to Endure</span>
+      <section ref={hero.ref} className="relative h-[600px] flex items-center justify-center overflow-hidden">
+        <div 
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: `url(${safetyHero})` }}
+        >
+          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
+        </div>
+        <div className={`relative z-10 container mx-auto px-4 text-center transition-all duration-1000 ${hero.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
+            Safety in Construction
           </h1>
-          <p className="text-primary-foreground/80 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">Our commitment to safety goes beyond compliance — it's embedded in every aspect of our construction process.</p>
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mb-8 animate-fade-in">
+            Built to Protect, Engineered to Endure
+          </h2>
+          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
+            Our commitment to safety goes beyond compliance — it's embedded in every aspect of our construction process.
+          </p>
         </div>
       </section>
 

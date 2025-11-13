@@ -28,31 +28,23 @@ const Sustainability = () => {
       <Header />
 
       {/* Hero Section */}
-      <section className="relative h-[70vh] flex items-center justify-center overflow-hidden">
-        <div
+      <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
+        <div 
           className="absolute inset-0 bg-cover bg-center"
-          style={{
-            backgroundImage: `url(${heroImage})`,
-          }}
+          style={{ backgroundImage: `url(${heroImage})` }}
         >
-          <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
         <div className="relative z-10 container mx-auto px-4 text-center">
-          <div className="inline-block bg-primary/20 backdrop-blur-sm border border-primary/30 px-4 py-2 rounded-full mb-6">
-            <span className="text-primary font-semibold text-sm tracking-wide">OUR COMMITMENT</span>
-          </div>
-          <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
-            Powering <span className="text-primary">Tomorrow's</span>
-            <br />
-            Sustainable Future
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
+            Powering Tomorrow's
           </h1>
-          <p className="text-xl text-white/90 max-w-3xl mx-auto mb-8">
-            Leading the transition to green real estate, we integrate next-generation renewable 
-            technologies to minimize carbon impact and energy consumption.
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mb-8 animate-fade-in">
+            Sustainable Future
+          </h2>
+          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
+            Leading the transition to green real estate, we integrate next-generation renewable technologies to minimize carbon impact and energy consumption.
           </p>
-          <Button size="lg" className="bg-primary hover:bg-primary/90 text-white font-semibold">
-            LEARN MORE
-          </Button>
         </div>
       </section>
 

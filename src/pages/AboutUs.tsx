@@ -40,7 +40,7 @@ const AboutUs = () => {
       {/* Hero Section */}
       <section 
         ref={heroAnimation.ref}
-        className={`relative h-[500px] flex items-center justify-center overflow-hidden transition-all duration-1000 ${
+        className={`relative h-[600px] flex items-center justify-center overflow-hidden transition-all duration-1000 ${
           heroAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
@@ -48,30 +48,18 @@ const AboutUs = () => {
           className="absolute inset-0 bg-cover bg-center"
           style={{ backgroundImage: `url(${aboutHero})` }}
         >
-          <div className="absolute inset-0 bg-gradient-to-r from-[#1a1f2e]/95 to-[#1a1f2e]/80"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
-        
-        <div className="container relative z-10 mx-auto px-4 text-center">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
+        <div className="relative z-10 container mx-auto px-4 text-center">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
             Crafting Tomorrow's Spaces
           </h1>
-          <p className="text-2xl md:text-3xl lg:text-4xl font-semibold mb-2">
-            <span className="text-[#10b981]">Smart</span>
-            <span className="text-white">, </span>
-            <span className="text-[#3b82f6]">Sustainable</span>
-            <span className="text-white">,</span>
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mb-8 animate-fade-in">
+            Smart, Sustainable, and Wellness-Driven
+          </h2>
+          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
+            We're at the forefront of transforming living spaces into smart, sustainable environments that enrich lives with innovative, eco-conscious designs.
           </p>
-          <p className="text-2xl md:text-3xl lg:text-4xl font-semibold mb-4">
-            <span className="text-white">and </span>
-            <span className="text-[#10b981]">Wellness-Driven</span>
-          </p>
-          <p className="text-sm md:text-base text-white/80 max-w-2xl mx-auto mb-8">
-            We're at the forefront of transforming living spaces into smart, sustainable environments that enrich lives.<br />
-            Our innovative approaches merge technology with eco-conscious designs for better communities.
-          </p>
-          <Button className="bg-[#10b981] hover:bg-[#059669] text-white px-8 py-6 text-lg rounded-lg">
-            Learn More →
-          </Button>
         </div>
       </section>
 
