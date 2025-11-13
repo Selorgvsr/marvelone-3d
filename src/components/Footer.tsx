@@ -12,7 +12,7 @@ const Footer = () => {
             <img 
               src={logo} 
               alt="Marvelone3D Logo" 
-              className="h-16 w-auto mb-4"
+              className="h-24 w-auto mb-4"
             />
             <p className="text-primary-foreground/70 text-sm leading-relaxed">
               Building exceptional spaces with precision, innovation, and sustainable practices since 1985.
