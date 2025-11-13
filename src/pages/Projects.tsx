@@ -26,7 +26,6 @@ import residentials from "@/assets/residentials.jpg";
 import threeDPrintingHomes from "@/assets/3d-printing-homes.jpg";
 import organicHomes from "@/assets/organic-homes.jpg";
 import cityscapeBlur from "@/assets/cityscape-blur.jpg";
-
 const Projects = () => {
   const heroSection = useScrollAnimation();
   const featuredSection = useScrollAnimation();
@@ -35,96 +34,121 @@ const Projects = () => {
   const behindBuildSection = useScrollAnimation();
   const gallerySection = useScrollAnimation();
   const contactSection = useScrollAnimation();
-  const { toast } = useToast();
-
+  const {
+    toast
+  } = useToast();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
     phone: "",
     projectType: "",
-    message: "",
+    message: ""
   });
-
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     toast({
       title: "Message Sent!",
-      description: "We'll get back to you within 24 hours.",
+      description: "We'll get back to you within 24 hours."
     });
-    setFormData({ name: "", email: "", phone: "", projectType: "", message: "" });
+    setFormData({
+      name: "",
+      email: "",
+      phone: "",
+      projectType: "",
+      message: ""
+    });
   };
-
-  const featuredProjects = [
-    {
-      name: "SkyGrid Towers",
-      description: "Next-gen high-rise featuring 3D concrete printing and smart energy systems",
-      location: "Chennai",
-      status: "Completed",
-      image: projectSkyward,
-    },
-    {
-      name: "EcoNest Villas",
-      description: "Sustainable organic homes with solar roofing and smart automation",
-      location: "Bengaluru",
-      status: "Ongoing",
-      image: projectEconest,
-    },
-    {
-      name: "PrintSphere Residences",
-      description: "AI-printed homes optimized for minimal environmental impact",
-      location: "Hyderabad",
-      status: "Completed",
-      image: projectPrintsphere,
-    },
-    {
-      name: "Azure Heights",
-      description: "Modern luxury apartments with contemporary design and smart features",
-      location: "Pune",
-      status: "Ongoing",
-      image: project1,
-    },
-    {
-      name: "Curve Residences",
-      description: "3D-printed villas with organic curved architecture",
-      location: "Coimbatore",
-      status: "Completed",
-      image: project2,
-    },
-    {
-      name: "Urban Living Townhouses",
-      description: "Smart luxury townhouses with glass facades and modern amenities",
-      location: "Chennai",
-      status: "Ongoing",
-      image: project3,
-    },
-  ];
-
-  const galleryImages = [
-    { image: highRise, title: "High-Rise Excellence", category: "High-Rise" },
-    { image: midRise, title: "Mid-Rise Innovation", category: "Mid-Rise" },
-    { image: residentials, title: "Residential Comfort", category: "Residential" },
-    { image: threeDPrintingHomes, title: "3D Printing Revolution", category: "3D Printing" },
-    { image: organicHomes, title: "Organic Living", category: "Organic Homes" },
-    { image: projectSkyward, title: "Modern Architecture", category: "High-Rise" },
-  ];
-
-  const cities = [
-    { name: "Chennai", projects: 8, image: project1 },
-    { name: "Bengaluru", projects: 6, image: projectEconest },
-    { name: "Hyderabad", projects: 5, image: projectPrintsphere },
-    { name: "Coimbatore", projects: 4, image: project2 },
-    { name: "Pune", projects: 3, image: project3 },
-  ];
-
-  return (
-    <div className="min-h-screen bg-background">
+  const featuredProjects = [{
+    name: "SkyGrid Towers",
+    description: "Next-gen high-rise featuring 3D concrete printing and smart energy systems",
+    location: "Chennai",
+    status: "Completed",
+    image: projectSkyward
+  }, {
+    name: "EcoNest Villas",
+    description: "Sustainable organic homes with solar roofing and smart automation",
+    location: "Bengaluru",
+    status: "Ongoing",
+    image: projectEconest
+  }, {
+    name: "PrintSphere Residences",
+    description: "AI-printed homes optimized for minimal environmental impact",
+    location: "Hyderabad",
+    status: "Completed",
+    image: projectPrintsphere
+  }, {
+    name: "Azure Heights",
+    description: "Modern luxury apartments with contemporary design and smart features",
+    location: "Pune",
+    status: "Ongoing",
+    image: project1
+  }, {
+    name: "Curve Residences",
+    description: "3D-printed villas with organic curved architecture",
+    location: "Coimbatore",
+    status: "Completed",
+    image: project2
+  }, {
+    name: "Urban Living Townhouses",
+    description: "Smart luxury townhouses with glass facades and modern amenities",
+    location: "Chennai",
+    status: "Ongoing",
+    image: project3
+  }];
+  const galleryImages = [{
+    image: highRise,
+    title: "High-Rise Excellence",
+    category: "High-Rise"
+  }, {
+    image: midRise,
+    title: "Mid-Rise Innovation",
+    category: "Mid-Rise"
+  }, {
+    image: residentials,
+    title: "Residential Comfort",
+    category: "Residential"
+  }, {
+    image: threeDPrintingHomes,
+    title: "3D Printing Revolution",
+    category: "3D Printing"
+  }, {
+    image: organicHomes,
+    title: "Organic Living",
+    category: "Organic Homes"
+  }, {
+    image: projectSkyward,
+    title: "Modern Architecture",
+    category: "High-Rise"
+  }];
+  const cities = [{
+    name: "Chennai",
+    projects: 8,
+    image: project1
+  }, {
+    name: "Bengaluru",
+    projects: 6,
+    image: projectEconest
+  }, {
+    name: "Hyderabad",
+    projects: 5,
+    image: projectPrintsphere
+  }, {
+    name: "Coimbatore",
+    projects: 4,
+    image: project2
+  }, {
+    name: "Pune",
+    projects: 3,
+    image: project3
+  }];
+  return <div className="min-h-screen bg-background">
       <Header />
 
       {/* Hero Section */}
       <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 bg-cover bg-center" style={{
-          backgroundImage: `url(${projectsHero})`
-        }}>
+        backgroundImage: `url(${projectsHero})`
+      }}>
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
         <div className="relative z-10 container mx-auto px-4 text-center">
@@ -134,22 +158,13 @@ const Projects = () => {
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-red-600">
             Shaping the Future, One Build at a Time
           </h2>
-          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
-            Explore our latest 3D-printed homes, residential towers, and organic living spaces built with precision, technology, and sustainability.
-          </p>
+          
         </div>
       </section>
 
       {/* Featured Projects Section */}
-      <section
-        ref={featuredSection.ref}
-        className="py-20 bg-gradient-light"
-      >
-        <div
-          className={`container mx-auto px-4 transition-all duration-1000 ${
-            featuredSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
-          }`}
-        >
+      <section ref={featuredSection.ref} className="py-20 bg-gradient-light">
+        <div className={`container mx-auto px-4 transition-all duration-1000 ${featuredSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
               Where Innovation Meets Architecture
@@ -163,25 +178,11 @@ const Projects = () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {featuredProjects.map((project, index) => (
-              <Card
-                key={index}
-                className="group overflow-hidden border-border/50 hover:shadow-glow transition-all duration-500 hover:scale-[1.02]"
-              >
+            {featuredProjects.map((project, index) => <Card key={index} className="group overflow-hidden border-border/50 hover:shadow-glow transition-all duration-500 hover:scale-[1.02]">
                 <div className="relative aspect-[4/3] overflow-hidden">
-                  <img
-                    src={project.image}
-                    alt={project.name}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                  />
+                  <img src={project.image} alt={project.name} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                   <div className="absolute inset-0 bg-gradient-to-t from-foreground/80 via-foreground/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                  <Badge
-                    className={`absolute top-4 right-4 ${
-                      project.status === "Completed"
-                        ? "bg-primary text-primary-foreground"
-                        : "bg-secondary text-secondary-foreground"
-                    }`}
-                  >
+                  <Badge className={`absolute top-4 right-4 ${project.status === "Completed" ? "bg-primary text-primary-foreground" : "bg-secondary text-secondary-foreground"}`}>
                     {project.status}
                   </Badge>
                 </div>
@@ -199,22 +200,14 @@ const Projects = () => {
                     View Details
                   </Button>
                 </div>
-              </Card>
-            ))}
+              </Card>)}
           </div>
         </div>
       </section>
 
       {/* Project Locations Map Section */}
-      <section
-        ref={locationsSection.ref}
-        className="py-20 bg-background"
-      >
-        <div
-          className={`container mx-auto px-4 transition-all duration-1000 ${
-            locationsSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
-          }`}
-        >
+      <section ref={locationsSection.ref} className="py-20 bg-background">
+        <div className={`container mx-auto px-4 transition-all duration-1000 ${locationsSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
               Expanding Our Footprint
@@ -225,17 +218,9 @@ const Projects = () => {
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
-            {cities.map((city, index) => (
-              <Card
-                key={index}
-                className="group overflow-hidden border-border/50 hover:shadow-glow transition-all duration-500 hover:scale-[1.05] cursor-pointer"
-              >
+            {cities.map((city, index) => <Card key={index} className="group overflow-hidden border-border/50 hover:shadow-glow transition-all duration-500 hover:scale-[1.05] cursor-pointer">
                 <div className="relative aspect-square overflow-hidden">
-                  <img
-                    src={city.image}
-                    alt={city.name}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                  />
+                  <img src={city.image} alt={city.name} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                   <div className="absolute inset-0 bg-gradient-to-t from-foreground/90 via-foreground/30 to-transparent" />
                   
                   <div className="absolute inset-0 flex flex-col items-center justify-center text-primary-foreground">
@@ -243,22 +228,14 @@ const Projects = () => {
                     <p className="text-sm opacity-90">{city.projects} Projects</p>
                   </div>
                 </div>
-              </Card>
-            ))}
+              </Card>)}
           </div>
         </div>
       </section>
 
       {/* Signature Projects Section */}
-      <section
-        ref={signatureSection.ref}
-        className="py-20 bg-gradient-light"
-      >
-        <div
-          className={`container mx-auto px-4 transition-all duration-1000 ${
-            signatureSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
-          }`}
-        >
+      <section ref={signatureSection.ref} className="py-20 bg-gradient-light">
+        <div className={`container mx-auto px-4 transition-all duration-1000 ${signatureSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
               Building Icons of Tomorrow
@@ -285,22 +262,14 @@ const Projects = () => {
                 </Button>
               </div>
               <div className="order-1 md:order-2 relative aspect-video overflow-hidden rounded-lg shadow-lg">
-                <img
-                  src={projectSkyward}
-                  alt="SkyGrid Towers"
-                  className="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
-                />
+                <img src={projectSkyward} alt="SkyGrid Towers" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
               </div>
             </div>
 
             {/* Project 2 - EcoNest Villas */}
             <div className="grid md:grid-cols-2 gap-8 items-center">
               <div className="relative aspect-video overflow-hidden rounded-lg shadow-lg">
-                <img
-                  src={projectEconest}
-                  alt="EcoNest Villas"
-                  className="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
-                />
+                <img src={projectEconest} alt="EcoNest Villas" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
               </div>
               <div>
                 <h3 className="text-3xl font-bold text-foreground mb-4">EcoNest Villas</h3>
@@ -334,11 +303,7 @@ const Projects = () => {
                 </Button>
               </div>
               <div className="order-1 md:order-2 relative aspect-video overflow-hidden rounded-lg shadow-lg">
-                <img
-                  src={projectPrintsphere}
-                  alt="PrintSphere Residences"
-                  className="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
-                />
+                <img src={projectPrintsphere} alt="PrintSphere Residences" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
               </div>
             </div>
           </div>
@@ -346,15 +311,8 @@ const Projects = () => {
       </section>
 
       {/* Behind the Build Section */}
-      <section
-        ref={behindBuildSection.ref}
-        className="py-20 bg-background"
-      >
-        <div
-          className={`container mx-auto px-4 transition-all duration-1000 ${
-            behindBuildSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
-          }`}
-        >
+      <section ref={behindBuildSection.ref} className="py-20 bg-background">
+        <div className={`container mx-auto px-4 transition-all duration-1000 ${behindBuildSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
@@ -378,26 +336,15 @@ const Projects = () => {
             </div>
             
             <div className="relative aspect-video overflow-hidden rounded-lg shadow-glow">
-              <img
-                src={behindBuild}
-                alt="Construction Technology"
-                className="w-full h-full object-cover"
-              />
+              <img src={behindBuild} alt="Construction Technology" className="w-full h-full object-cover" />
             </div>
           </div>
         </div>
       </section>
 
       {/* Project Gallery Section */}
-      <section
-        ref={gallerySection.ref}
-        className="py-20 bg-gradient-light"
-      >
-        <div
-          className={`container mx-auto px-4 transition-all duration-1000 ${
-            gallerySection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
-          }`}
-        >
+      <section ref={gallerySection.ref} className="py-20 bg-gradient-light">
+        <div className={`container mx-auto px-4 transition-all duration-1000 ${gallerySection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
               Experience Our Work Up Close
@@ -408,17 +355,9 @@ const Projects = () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {galleryImages.map((item, index) => (
-              <Card
-                key={index}
-                className="group overflow-hidden border-border/50 hover:shadow-glow transition-all duration-500 hover:scale-[1.02] cursor-pointer"
-              >
+            {galleryImages.map((item, index) => <Card key={index} className="group overflow-hidden border-border/50 hover:shadow-glow transition-all duration-500 hover:scale-[1.02] cursor-pointer">
                 <div className="relative aspect-[4/3] overflow-hidden">
-                  <img
-                    src={item.image}
-                    alt={item.title}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                  />
+                  <img src={item.image} alt={item.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                   <div className="absolute inset-0 bg-gradient-to-t from-foreground/90 via-foreground/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                   
                   <div className="absolute bottom-0 left-0 right-0 p-6 text-primary-foreground translate-y-full group-hover:translate-y-0 transition-transform duration-500">
@@ -426,8 +365,7 @@ const Projects = () => {
                     <h3 className="text-xl font-bold">{item.title}</h3>
                   </div>
                 </div>
-              </Card>
-            ))}
+              </Card>)}
           </div>
         </div>
       </section>
@@ -457,24 +395,13 @@ const Projects = () => {
       </section>
 
       {/* Contact Section */}
-      <section
-        ref={contactSection.ref}
-        className="py-20 relative overflow-hidden"
-      >
+      <section ref={contactSection.ref} className="py-20 relative overflow-hidden">
         <div className="absolute inset-0">
-          <img
-            src={cityscapeBlur}
-            alt="Cityscape Background"
-            className="w-full h-full object-cover"
-          />
+          <img src={cityscapeBlur} alt="Cityscape Background" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-b from-foreground/80 to-foreground/90" />
         </div>
 
-        <div
-          className={`container mx-auto px-4 relative z-10 transition-all duration-1000 ${
-            contactSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
-          }`}
-        >
+        <div className={`container mx-auto px-4 relative z-10 transition-all duration-1000 ${contactSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
           <div className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl font-bold text-primary-foreground mb-6">
               Let's Build Together
@@ -489,47 +416,36 @@ const Projects = () => {
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="space-y-2">
                   <label className="text-sm font-medium text-foreground">Full Name</label>
-                  <Input
-                    required
-                    value={formData.name}
-                    onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    placeholder="Your name"
-                    className="border-border bg-background"
-                  />
+                  <Input required value={formData.name} onChange={e => setFormData({
+                  ...formData,
+                  name: e.target.value
+                })} placeholder="Your name" className="border-border bg-background" />
                 </div>
                 
                 <div className="space-y-2">
                   <label className="text-sm font-medium text-foreground">Email</label>
-                  <Input
-                    type="email"
-                    required
-                    value={formData.email}
-                    onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                    placeholder="your.email@example.com"
-                    className="border-border bg-background"
-                  />
+                  <Input type="email" required value={formData.email} onChange={e => setFormData({
+                  ...formData,
+                  email: e.target.value
+                })} placeholder="your.email@example.com" className="border-border bg-background" />
                 </div>
               </div>
 
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="space-y-2">
                   <label className="text-sm font-medium text-foreground">Phone Number</label>
-                  <Input
-                    type="tel"
-                    required
-                    value={formData.phone}
-                    onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                    placeholder="+91 98765 43210"
-                    className="border-border bg-background"
-                  />
+                  <Input type="tel" required value={formData.phone} onChange={e => setFormData({
+                  ...formData,
+                  phone: e.target.value
+                })} placeholder="+91 98765 43210" className="border-border bg-background" />
                 </div>
                 
                 <div className="space-y-2">
                   <label className="text-sm font-medium text-foreground">Project Type</label>
-                  <Select
-                    value={formData.projectType}
-                    onValueChange={(value) => setFormData({ ...formData, projectType: value })}
-                  >
+                  <Select value={formData.projectType} onValueChange={value => setFormData({
+                  ...formData,
+                  projectType: value
+                })}>
                     <SelectTrigger className="border-border bg-background">
                       <SelectValue placeholder="Select project type" />
                     </SelectTrigger>
@@ -547,21 +463,13 @@ const Projects = () => {
 
               <div className="space-y-2">
                 <label className="text-sm font-medium text-foreground">Project Details</label>
-                <Textarea
-                  required
-                  value={formData.message}
-                  onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                  placeholder="Tell us about your project requirements..."
-                  rows={5}
-                  className="border-border bg-background"
-                />
+                <Textarea required value={formData.message} onChange={e => setFormData({
+                ...formData,
+                message: e.target.value
+              })} placeholder="Tell us about your project requirements..." rows={5} className="border-border bg-background" />
               </div>
 
-              <Button 
-                type="submit" 
-                size="lg" 
-                className="w-full bg-primary hover:bg-primary/90 text-primary-foreground shadow-glow"
-              >
+              <Button type="submit" size="lg" className="w-full bg-primary hover:bg-primary/90 text-primary-foreground shadow-glow">
                 Schedule a Consultation
               </Button>
             </form>
@@ -570,8 +478,6 @@ const Projects = () => {
       </section>
 
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default Projects;
