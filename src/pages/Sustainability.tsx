@@ -10,36 +10,31 @@ import waterConservation from "@/assets/water-conservation.jpg";
 import sustainableMaterials from "@/assets/sustainable-materials.jpg";
 import greenCertification from "@/assets/green-certification.jpg";
 import healthImpact from "@/assets/health-impact.jpg";
-
 const Sustainability = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
-
   const section1 = useScrollAnimation();
   const section2 = useScrollAnimation();
   const section3 = useScrollAnimation();
   const section4 = useScrollAnimation();
   const section5 = useScrollAnimation();
   const section6 = useScrollAnimation();
-
-  return (
-    <div className="min-h-screen bg-background">
+  return <div className="min-h-screen bg-background">
       <Header />
 
       {/* Hero Section */}
       <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
-        <div 
-          className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${heroImage})` }}
-        >
+        <div className="absolute inset-0 bg-cover bg-center" style={{
+        backgroundImage: `url(${heroImage})`
+      }}>
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
         <div className="relative z-10 container mx-auto px-4 text-center">
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
             Powering Tomorrow's
           </h1>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mb-8 animate-fade-in">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-red-600">
             Sustainable Future
           </h2>
           <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
@@ -51,9 +46,7 @@ const Sustainability = () => {
       {/* Rooftop Solar Integration */}
       <section ref={section1.ref} className="py-20 bg-background">
         <div className="container mx-auto px-4">
-          <div className={`grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${
-            section1.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${section1.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <div>
               <div className="inline-block bg-primary/10 px-4 py-2 rounded-full mb-6">
                 <span className="text-primary font-semibold text-sm">SOLAR TECHNOLOGY</span>
@@ -87,11 +80,7 @@ const Sustainability = () => {
               </div>
             </div>
             <div className="relative">
-              <img 
-                src={rooftopSolar} 
-                alt="Rooftop Solar Integration" 
-                className="rounded-2xl shadow-2xl w-full h-[500px] object-cover"
-              />
+              <img src={rooftopSolar} alt="Rooftop Solar Integration" className="rounded-2xl shadow-2xl w-full h-[500px] object-cover" />
             </div>
           </div>
         </div>
@@ -100,15 +89,9 @@ const Sustainability = () => {
       {/* Energy Efficiency */}
       <section ref={section2.ref} className="py-20 bg-muted/30">
         <div className="container mx-auto px-4">
-          <div className={`grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${
-            section2.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${section2.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <div className="order-2 md:order-1 relative">
-              <img 
-                src={energyEfficiency} 
-                alt="Energy Efficiency" 
-                className="rounded-2xl shadow-2xl w-full h-[500px] object-cover"
-              />
+              <img src={energyEfficiency} alt="Energy Efficiency" className="rounded-2xl shadow-2xl w-full h-[500px] object-cover" />
             </div>
             <div className="order-1 md:order-2">
               <div className="inline-block bg-primary/10 px-4 py-2 rounded-full mb-6">
@@ -148,9 +131,7 @@ const Sustainability = () => {
       {/* Water Conservation */}
       <section ref={section3.ref} className="py-20 bg-background">
         <div className="container mx-auto px-4">
-          <div className={`grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${
-            section3.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${section3.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <div>
               <div className="inline-block bg-primary/10 px-4 py-2 rounded-full mb-6">
                 <span className="text-primary font-semibold text-sm">WATER MANAGEMENT</span>
@@ -183,11 +164,7 @@ const Sustainability = () => {
               </div>
             </div>
             <div className="relative">
-              <img 
-                src={waterConservation} 
-                alt="Water Conservation" 
-                className="rounded-2xl shadow-2xl w-full h-[500px] object-cover"
-              />
+              <img src={waterConservation} alt="Water Conservation" className="rounded-2xl shadow-2xl w-full h-[500px] object-cover" />
             </div>
           </div>
         </div>
@@ -196,15 +173,9 @@ const Sustainability = () => {
       {/* Sustainable Materials */}
       <section ref={section4.ref} className="py-20 bg-muted/30">
         <div className="container mx-auto px-4">
-          <div className={`grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${
-            section4.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${section4.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <div className="order-2 md:order-1 relative">
-              <img 
-                src={sustainableMaterials} 
-                alt="Sustainable Materials" 
-                className="rounded-2xl shadow-2xl w-full h-[500px] object-cover"
-              />
+              <img src={sustainableMaterials} alt="Sustainable Materials" className="rounded-2xl shadow-2xl w-full h-[500px] object-cover" />
             </div>
             <div className="order-1 md:order-2">
               <div className="inline-block bg-primary/10 px-4 py-2 rounded-full mb-6">
@@ -245,9 +216,7 @@ const Sustainability = () => {
       {/* Green Building Certification */}
       <section ref={section5.ref} className="py-20 bg-background">
         <div className="container mx-auto px-4">
-          <div className={`grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${
-            section5.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${section5.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <div>
               <div className="inline-block bg-primary/10 px-4 py-2 rounded-full mb-6">
                 <span className="text-primary font-semibold text-sm">CERTIFICATIONS</span>
@@ -281,11 +250,7 @@ const Sustainability = () => {
               </div>
             </div>
             <div className="relative">
-              <img 
-                src={greenCertification} 
-                alt="Green Building Certification" 
-                className="rounded-2xl shadow-2xl w-full h-[500px] object-cover"
-              />
+              <img src={greenCertification} alt="Green Building Certification" className="rounded-2xl shadow-2xl w-full h-[500px] object-cover" />
             </div>
           </div>
         </div>
@@ -294,15 +259,9 @@ const Sustainability = () => {
       {/* Social & Health Impact */}
       <section ref={section6.ref} className="py-20 bg-muted/30">
         <div className="container mx-auto px-4">
-          <div className={`grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${
-            section6.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${section6.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <div className="order-2 md:order-1 relative">
-              <img 
-                src={healthImpact} 
-                alt="Social & Health Impact" 
-                className="rounded-2xl shadow-2xl w-full h-[500px] object-cover"
-              />
+              <img src={healthImpact} alt="Social & Health Impact" className="rounded-2xl shadow-2xl w-full h-[500px] object-cover" />
             </div>
             <div className="order-1 md:order-2">
               <div className="inline-block bg-primary/10 px-4 py-2 rounded-full mb-6">
@@ -343,7 +302,7 @@ const Sustainability = () => {
       <section className="py-20 bg-gradient-to-br from-primary/5 via-primary/10 to-primary/5">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
-            Start Your <span className="text-primary">Sustainable</span> Journey
+            Start Your <span className="text-red-600">Sustainable</span> Journey
           </h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto mb-8 leading-relaxed">
             Join hands with our sustainability experts to explore innovative solutions that shape a greener 
@@ -353,19 +312,19 @@ const Sustainability = () => {
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto mb-10">
             <div className="p-6 bg-background rounded-lg shadow-sm">
-              <div className="text-3xl font-bold text-primary mb-2">300+</div>
+              <div className="text-3xl font-bold text-primary mb-2 bg-slate-50">300+</div>
               <div className="text-sm text-muted-foreground">Green Projects</div>
             </div>
             <div className="p-6 bg-background rounded-lg shadow-sm">
-              <div className="text-3xl font-bold text-primary mb-2">95%</div>
+              <div className="text-3xl font-bold text-primary mb-2 bg-zinc-50">95%</div>
               <div className="text-sm text-muted-foreground">Energy Efficient</div>
             </div>
             <div className="p-6 bg-background rounded-lg shadow-sm">
-              <div className="text-3xl font-bold text-primary mb-2">100%</div>
+              <div className="text-3xl font-bold text-primary mb-2 bg-neutral-50">100%</div>
               <div className="text-sm text-muted-foreground">Eco-Materials</div>
             </div>
             <div className="p-6 bg-background rounded-lg shadow-sm">
-              <div className="text-3xl font-bold text-primary mb-2">10k+</div>
+              <div className="text-3xl font-bold text-primary mb-2 bg-zinc-50">10k+</div>
               <div className="text-sm text-muted-foreground">Happy Residents</div>
             </div>
           </div>
@@ -376,8 +335,6 @@ const Sustainability = () => {
       </section>
 
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default Sustainability;
