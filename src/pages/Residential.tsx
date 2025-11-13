@@ -93,7 +93,7 @@ const Residential = () => {
 
       {/* Sustainable & Eco-Friendly Homes */}
       <section className="py-24 bg-gradient-to-br from-accent/5 via-background to-accent/5">
-        <div className="container mx-auto px-4">
+        <div className="container mx-auto px-4 text-red-600">
           <div className="text-center mb-16 animate-fade-in">
             <div className="flex items-center justify-center gap-3 mb-6">
               <div className="h-[2px] w-12 bg-gradient-to-r from-transparent via-accent to-accent rounded-full" />
@@ -152,7 +152,7 @@ const Residential = () => {
       <section className="py-24 bg-gradient-to-br from-background via-primary/5 to-background">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16 animate-fade-in">
-            <div className="flex items-center justify-center gap-3 mb-6">
+            <div className="flex items-center justify-center gap-3 mb-6 text-red-600">
               <div className="h-[2px] w-12 bg-gradient-to-r from-transparent via-primary to-primary rounded-full" />
               <Building2 className="w-6 h-6 text-primary" />
               <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-primary to-primary rounded-full" />
