@@ -89,9 +89,7 @@ const Interior = () => {
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-red-600">
             Aesthetics & Functional Precision
           </h2>
-          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
-            Transform your home or workspace with our award-winning interior design solutions blending aesthetics, excellence, and functional precision.
-          </p>
+          
         </div>
       </section>
 
