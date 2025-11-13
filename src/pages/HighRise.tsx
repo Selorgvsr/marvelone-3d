@@ -249,7 +249,7 @@ const HighRise = () => {
       <section className="py-20 px-4 bg-gradient-to-b from-[hsl(180,50%,97%)] to-background">
         <div className="container mx-auto max-w-7xl">
           <div className="text-center mb-12 animate-fade-in">
-            <span className="text-primary font-semibold uppercase tracking-wider">Sustainability First</span>
+            <span className="font-semibold uppercase tracking-wider text-red-600">Sustainability First</span>
             <h2 className="text-4xl font-bold mt-2 mb-4">Building Tomorrow's Sustainable Skylines</h2>
             <p className="text-muted-foreground max-w-3xl mx-auto text-lg">
               Pioneering eco-conscious architecture that harmonizes urban growth with environmental responsibility, creating structures that benefit communities and the planet for generations.
