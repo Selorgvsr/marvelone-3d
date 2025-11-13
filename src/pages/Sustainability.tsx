@@ -34,7 +34,7 @@ const Sustainability = () => {
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
             Powering Tomorrow's
           </h1>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-red-600">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-lime-500">
             Sustainable Future
           </h2>
           <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
@@ -302,7 +302,7 @@ const Sustainability = () => {
       <section className="py-20 bg-gradient-to-br from-primary/5 via-primary/10 to-primary/5">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
-            Start Your <span className="text-red-600">Sustainable</span> Journey
+            Start Your <span className="text-lime-500">Sustainable</span> Journey
           </h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto mb-8 leading-relaxed">
             Join hands with our sustainability experts to explore innovative solutions that shape a greener 
