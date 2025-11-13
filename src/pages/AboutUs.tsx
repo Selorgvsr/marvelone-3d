@@ -11,7 +11,6 @@ import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import aboutHero from "@/assets/about-hero.jpg";
 import futureLiving from "@/assets/future-living.jpg";
 import innovationExpertise from "@/assets/innovation-expertise.jpg";
-
 const AboutUs = () => {
   const heroAnimation = useScrollAnimation();
   const buildingAnimation = useScrollAnimation();
@@ -19,7 +18,6 @@ const AboutUs = () => {
   const industryAnimation = useScrollAnimation();
   const visionAnimation = useScrollAnimation();
   const contactAnimation = useScrollAnimation();
-
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -27,34 +25,25 @@ const AboutUs = () => {
     projectType: "",
     message: ""
   });
-
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     console.log("Form submitted:", formData);
   };
-
-  return (
-    <div className="min-h-screen bg-background">
+  return <div className="min-h-screen bg-background">
       <Header />
       
       {/* Hero Section */}
-      <section 
-        ref={heroAnimation.ref}
-        className={`relative h-[600px] flex items-center justify-center overflow-hidden transition-all duration-1000 ${
-          heroAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-        }`}
-      >
-        <div 
-          className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${aboutHero})` }}
-        >
+      <section ref={heroAnimation.ref} className={`relative h-[600px] flex items-center justify-center overflow-hidden transition-all duration-1000 ${heroAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
+        <div className="absolute inset-0 bg-cover bg-center" style={{
+        backgroundImage: `url(${aboutHero})`
+      }}>
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
         <div className="relative z-10 container mx-auto px-4 text-center">
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
             Crafting Tomorrow's Spaces
           </h1>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mb-8 animate-fade-in">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-red-600">
             Smart, Sustainable, and Wellness-Driven
           </h2>
           <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
@@ -64,12 +53,7 @@ const AboutUs = () => {
       </section>
 
       {/* Building the Future of Living */}
-      <section 
-        ref={buildingAnimation.ref}
-        className={`py-20 transition-all duration-1000 ${
-          buildingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-        }`}
-      >
+      <section ref={buildingAnimation.ref} className={`py-20 transition-all duration-1000 ${buildingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
         <div className="container mx-auto px-4">
           <div className="flex flex-col lg:flex-row items-center gap-12">
             <div className="lg:w-1/2">
@@ -107,11 +91,7 @@ const AboutUs = () => {
 
             <div className="lg:w-1/2">
               <Card className="overflow-hidden shadow-xl">
-                <img 
-                  src={futureLiving} 
-                  alt="Smart sustainable home with wellness design" 
-                  className="w-full h-[400px] object-cover"
-                />
+                <img src={futureLiving} alt="Smart sustainable home with wellness design" className="w-full h-[400px] object-cover" />
                 <div className="p-6 bg-white">
                   <h3 className="font-semibold text-lg mb-2">
                     Smart, Sustainable, Wellness-Driven
@@ -127,12 +107,7 @@ const AboutUs = () => {
       </section>
 
       {/* Revolutionizing Construction */}
-      <section 
-        ref={revolutionAnimation.ref}
-        className={`py-20 bg-muted/30 transition-all duration-1000 ${
-          revolutionAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-        }`}
-      >
+      <section ref={revolutionAnimation.ref} className={`py-20 bg-muted/30 transition-all duration-1000 ${revolutionAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <div className="inline-block bg-[#f59e0b]/10 text-[#f59e0b] px-4 py-2 rounded-full text-sm font-medium mb-4">
@@ -211,20 +186,11 @@ const AboutUs = () => {
       </section>
 
       {/* Industry-Leading Innovation */}
-      <section 
-        ref={industryAnimation.ref}
-        className={`py-20 transition-all duration-1000 ${
-          industryAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-        }`}
-      >
+      <section ref={industryAnimation.ref} className={`py-20 transition-all duration-1000 ${industryAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
         <div className="container mx-auto px-4">
           <div className="flex flex-col lg:flex-row items-center gap-12">
             <div className="lg:w-1/2">
-              <img 
-                src={innovationExpertise} 
-                alt="3D printing construction technology" 
-                className="w-full h-[500px] object-cover rounded-lg shadow-xl"
-              />
+              <img src={innovationExpertise} alt="3D printing construction technology" className="w-full h-[500px] object-cover rounded-lg shadow-xl" />
             </div>
 
             <div className="lg:w-1/2">
@@ -303,12 +269,7 @@ const AboutUs = () => {
       </section>
 
       {/* From Vision to Reality */}
-      <section 
-        ref={visionAnimation.ref}
-        className={`py-20 bg-muted/30 transition-all duration-1000 ${
-          visionAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-        }`}
-      >
+      <section ref={visionAnimation.ref} className={`py-20 bg-muted/30 transition-all duration-1000 ${visionAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <div className="inline-block bg-[#3b82f6]/10 text-[#3b82f6] px-4 py-2 rounded-full text-sm font-medium mb-4">
@@ -402,12 +363,7 @@ const AboutUs = () => {
       </section>
 
       {/* Contact Section */}
-      <section 
-        ref={contactAnimation.ref}
-        className={`py-20 transition-all duration-1000 ${
-          contactAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-        }`}
-      >
+      <section ref={contactAnimation.ref} className={`py-20 transition-all duration-1000 ${contactAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-12">
@@ -427,41 +383,34 @@ const AboutUs = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div>
                     <label className="block text-sm font-medium mb-2">Full Name</label>
-                    <Input 
-                      placeholder="Enter your name"
-                      value={formData.name}
-                      onChange={(e) => setFormData({...formData, name: e.target.value})}
-                      required
-                    />
+                    <Input placeholder="Enter your name" value={formData.name} onChange={e => setFormData({
+                    ...formData,
+                    name: e.target.value
+                  })} required />
                   </div>
                   <div>
                     <label className="block text-sm font-medium mb-2">Email</label>
-                    <Input 
-                      type="email"
-                      placeholder="your@email.com"
-                      value={formData.email}
-                      onChange={(e) => setFormData({...formData, email: e.target.value})}
-                      required
-                    />
+                    <Input type="email" placeholder="your@email.com" value={formData.email} onChange={e => setFormData({
+                    ...formData,
+                    email: e.target.value
+                  })} required />
                   </div>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div>
                     <label className="block text-sm font-medium mb-2">City</label>
-                    <Input 
-                      placeholder="Your city"
-                      value={formData.city}
-                      onChange={(e) => setFormData({...formData, city: e.target.value})}
-                      required
-                    />
+                    <Input placeholder="Your city" value={formData.city} onChange={e => setFormData({
+                    ...formData,
+                    city: e.target.value
+                  })} required />
                   </div>
                   <div>
                     <label className="block text-sm font-medium mb-2">Project Type</label>
-                    <Select 
-                      value={formData.projectType}
-                      onValueChange={(value) => setFormData({...formData, projectType: value})}
-                    >
+                    <Select value={formData.projectType} onValueChange={value => setFormData({
+                    ...formData,
+                    projectType: value
+                  })}>
                       <SelectTrigger>
                         <SelectValue placeholder="Select project type" />
                       </SelectTrigger>
@@ -479,19 +428,13 @@ const AboutUs = () => {
 
                 <div>
                   <label className="block text-sm font-medium mb-2">Project Details</label>
-                  <Textarea 
-                    placeholder="Tell us about your project vision, requirements, and timeline..."
-                    rows={5}
-                    value={formData.message}
-                    onChange={(e) => setFormData({...formData, message: e.target.value})}
-                    required
-                  />
+                  <Textarea placeholder="Tell us about your project vision, requirements, and timeline..." rows={5} value={formData.message} onChange={e => setFormData({
+                  ...formData,
+                  message: e.target.value
+                })} required />
                 </div>
 
-                <Button 
-                  type="submit"
-                  className="w-full bg-[#10b981] hover:bg-[#059669] text-white py-6 text-lg"
-                >
+                <Button type="submit" className="w-full bg-[#10b981] hover:bg-[#059669] text-white py-6 text-lg">
                   Submit Your Inquiry →
                 </Button>
               </form>
@@ -522,8 +465,6 @@ const AboutUs = () => {
       </section>
 
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default AboutUs;
