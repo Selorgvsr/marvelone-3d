@@ -14,9 +14,7 @@ const Hero = () => {
         <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-red-600">
           Smart, Sustainable, and Wellness-Driven
         </h2>
-        <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
-          We transform architectural visions into reality, creating spaces that enhance well-being and sustainability for future generations.
-        </p>
+        
       </div>
     </section>;
 };
