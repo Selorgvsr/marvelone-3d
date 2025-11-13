@@ -37,9 +37,7 @@ const Sustainability = () => {
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-lime-500">
             Sustainable Future
           </h2>
-          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
-            Leading the transition to green real estate, we integrate next-generation renewable technologies to minimize carbon impact and energy consumption.
-          </p>
+          
         </div>
       </section>
 
