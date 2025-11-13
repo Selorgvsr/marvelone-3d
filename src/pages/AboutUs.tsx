@@ -61,7 +61,7 @@ const AboutUs = () => {
                 Our Vision
               </div>
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
-                Building the <span className="text-[#10b981]">Future of Living</span>
+                Building the <span className="text-red-600">Future of Living</span>
               </h2>
               <p className="text-muted-foreground mb-8 leading-relaxed">
                 At the intersection of architecture and innovation, we specialize in creating smart, sustainable structures using cutting-edge 3D printing technology. Our mission is to revolutionize the construction industry by delivering eco-friendly, cost-effective, and aesthetically stunning homes and buildings. We believe that modern living spaces should not only meet today's demands but also anticipate tomorrow's challenges, integrating wellness-driven designs that enhance quality of life while minimizing environmental impact.
