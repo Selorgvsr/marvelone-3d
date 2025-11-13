@@ -40,9 +40,7 @@ const OrganicHomes = () => {
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-lime-500">
             Where Wellness Meets Sustainable Living
           </h2>
-          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
-            Experience the perfect harmony of nature and modern technology with eco-friendly architecture and cutting-edge smart systems.
-          </p>
+          
         </div>
       </section>
 
