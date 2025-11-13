@@ -12,39 +12,23 @@ import familyHome from "@/assets/family-home.jpg";
 import smartAutomation from "@/assets/smart-automation.jpg";
 import foundationConcrete from "@/assets/foundation-concrete.jpg";
 import foundationTesting from "@/assets/foundation-testing.jpg";
-import {
-  Home,
-  Leaf,
-  Building2,
-  Lightbulb,
-  Heart,
-  Shield,
-  HardHat,
-  Gauge,
-  CheckCircle,
-  Layers,
-  Settings,
-  TreePine,
-} from "lucide-react";
-
+import { Home, Leaf, Building2, Lightbulb, Heart, Shield, HardHat, Gauge, CheckCircle, Layers, Settings, TreePine } from "lucide-react";
 const Residential = () => {
-  return (
-    <div className="min-h-screen">
+  return <div className="min-h-screen">
       <Header />
 
       {/* Hero Section */}
       <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
-        <div 
-          className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${residentialHero})` }}
-        >
+        <div className="absolute inset-0 bg-cover bg-center" style={{
+        backgroundImage: `url(${residentialHero})`
+      }}>
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
         <div className="relative z-10 container mx-auto px-4 text-center">
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
             Engineering Dream Homes
           </h1>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mb-8 animate-fade-in">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-red-600">
             For Modern Living
           </h2>
           <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
@@ -63,7 +47,7 @@ const Residential = () => {
               <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-primary to-primary rounded-full" />
             </div>
             <h2 className="text-4xl md:text-5xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-red-600">
                 Elegant Residential Living Spaces
               </span>
             </h2>
@@ -97,12 +81,10 @@ const Residential = () => {
                 </div>
               </div>
             </div>
-            <div className="relative group animate-fade-in" style={{ animationDelay: "0.2s" }}>
-              <img
-                src={apartmentExterior}
-                alt="Modern Apartment Building"
-                className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500"
-              />
+            <div className="relative group animate-fade-in" style={{
+            animationDelay: "0.2s"
+          }}>
+              <img src={apartmentExterior} alt="Modern Apartment Building" className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500" />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
             </div>
           </div>
@@ -119,7 +101,7 @@ const Residential = () => {
               <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-accent to-accent rounded-full" />
             </div>
             <h2 className="text-4xl md:text-5xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-accent via-primary to-accent bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-accent via-primary to-accent bg-clip-text text-red-600">
                 Sustainable & Eco-Friendly Homes
               </span>
             </h2>
@@ -130,14 +112,12 @@ const Residential = () => {
 
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div className="relative group animate-fade-in order-2 md:order-1">
-              <img
-                src={ecoHome}
-                alt="Eco-Friendly Home"
-                className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500"
-              />
+              <img src={ecoHome} alt="Eco-Friendly Home" className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500" />
               <div className="absolute inset-0 bg-gradient-to-t from-accent/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
             </div>
-            <div className="space-y-6 animate-fade-in order-1 md:order-2" style={{ animationDelay: "0.2s" }}>
+            <div className="space-y-6 animate-fade-in order-1 md:order-2" style={{
+            animationDelay: "0.2s"
+          }}>
               <h3 className="text-3xl font-bold text-foreground">Green Living for a Better Tomorrow</h3>
               <p className="text-muted-foreground leading-relaxed">
                 Our eco-friendly homes are designed to harmonize with nature while reducing environmental impact. Each
@@ -178,7 +158,7 @@ const Residential = () => {
               <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-primary to-primary rounded-full" />
             </div>
             <h2 className="text-4xl md:text-5xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-red-600">
                 Modern Architecture & Interior Design
               </span>
             </h2>
@@ -215,12 +195,10 @@ const Residential = () => {
                 </div>
               </div>
             </div>
-            <div className="relative group animate-fade-in" style={{ animationDelay: "0.2s" }}>
-              <img
-                src={smartInterior}
-                alt="Modern Interior Design"
-                className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500"
-              />
+            <div className="relative group animate-fade-in" style={{
+            animationDelay: "0.2s"
+          }}>
+              <img src={smartInterior} alt="Modern Interior Design" className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500" />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
             </div>
           </div>
@@ -237,7 +215,7 @@ const Residential = () => {
               <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-primary to-primary rounded-full" />
             </div>
             <h2 className="text-4xl md:text-5xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-red-600">
                 Smart Living Solutions
               </span>
             </h2>
@@ -248,14 +226,12 @@ const Residential = () => {
 
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div className="relative group animate-fade-in order-2 md:order-1">
-              <img
-                src={smartAutomation}
-                alt="Smart Home Automation"
-                className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500"
-              />
+              <img src={smartAutomation} alt="Smart Home Automation" className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500" />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
             </div>
-            <div className="space-y-6 animate-fade-in order-1 md:order-2" style={{ animationDelay: "0.2s" }}>
+            <div className="space-y-6 animate-fade-in order-1 md:order-2" style={{
+            animationDelay: "0.2s"
+          }}>
               <h3 className="text-3xl font-bold text-foreground">Technology That Thinks For You</h3>
               <p className="text-muted-foreground leading-relaxed">
                 Transform your living experience with intelligent home automation systems that provide seamless control
@@ -299,7 +275,7 @@ const Residential = () => {
               <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-accent to-accent rounded-full" />
             </div>
             <h2 className="text-4xl md:text-5xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-accent via-primary to-accent bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-accent via-primary to-accent bg-clip-text text-red-600">
                 Traditional Construction Excellence
               </span>
             </h2>
@@ -423,13 +399,11 @@ const Residential = () => {
               </div>
             </div>
 
-            <div className="relative group animate-fade-in" style={{ animationDelay: "0.2s" }}>
+            <div className="relative group animate-fade-in" style={{
+            animationDelay: "0.2s"
+          }}>
               <div className="absolute -inset-4 bg-gradient-to-r from-accent/20 via-primary/20 to-accent/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-500 opacity-60" />
-              <img
-                src={foundationConcrete}
-                alt="Reinforced Foundation Construction"
-                className="relative w-full h-[550px] object-cover rounded-2xl shadow-2xl group-hover:scale-[1.02] transition-transform duration-500"
-              />
+              <img src={foundationConcrete} alt="Reinforced Foundation Construction" className="relative w-full h-[550px] object-cover rounded-2xl shadow-2xl group-hover:scale-[1.02] transition-transform duration-500" />
               <div className="absolute inset-0 bg-gradient-to-t from-accent/30 via-transparent to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
             </div>
           </div>
@@ -438,15 +412,13 @@ const Residential = () => {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative group animate-fade-in order-2 md:order-1">
               <div className="absolute -inset-4 bg-gradient-to-r from-primary/20 via-accent/20 to-primary/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-500 opacity-60" />
-              <img
-                src={foundationTesting}
-                alt="Foundation Site Testing"
-                className="relative w-full h-[550px] object-cover rounded-2xl shadow-2xl group-hover:scale-[1.02] transition-transform duration-500"
-              />
+              <img src={foundationTesting} alt="Foundation Site Testing" className="relative w-full h-[550px] object-cover rounded-2xl shadow-2xl group-hover:scale-[1.02] transition-transform duration-500" />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/30 via-transparent to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
             </div>
 
-            <div className="space-y-6 animate-fade-in order-1 md:order-2" style={{ animationDelay: "0.2s" }}>
+            <div className="space-y-6 animate-fade-in order-1 md:order-2" style={{
+            animationDelay: "0.2s"
+          }}>
               <div className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-primary/20 to-accent/20 rounded-full mb-4">
                 <Settings className="w-5 h-5 text-primary" />
                 <span className="text-sm font-semibold text-foreground">Engineering Precision</span>
@@ -569,7 +541,7 @@ const Residential = () => {
               <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-accent to-accent rounded-full" />
             </div>
             <h2 className="text-4xl md:text-5xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-accent via-primary to-accent bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-accent via-primary to-accent bg-clip-text text-red-600">
                 Happy Families, Beautiful Homes
               </span>
             </h2>
@@ -581,11 +553,7 @@ const Residential = () => {
           <div className="grid md:grid-cols-3 gap-8">
             <Card className="group overflow-hidden border-border/50 hover:shadow-2xl hover:scale-105 transition-all duration-300 animate-fade-in">
               <div className="aspect-square overflow-hidden">
-                <img
-                  src={familyHome}
-                  alt="Happy Family"
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                />
+                <img src={familyHome} alt="Happy Family" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
               </div>
               <CardContent className="p-6">
                 <h4 className="font-bold text-lg mb-2 text-foreground">The Johnson Family</h4>
@@ -599,16 +567,11 @@ const Residential = () => {
               </CardContent>
             </Card>
 
-            <Card
-              className="group overflow-hidden border-border/50 hover:shadow-2xl hover:scale-105 transition-all duration-300 animate-fade-in"
-              style={{ animationDelay: "0.1s" }}
-            >
+            <Card className="group overflow-hidden border-border/50 hover:shadow-2xl hover:scale-105 transition-all duration-300 animate-fade-in" style={{
+            animationDelay: "0.1s"
+          }}>
               <div className="aspect-square overflow-hidden">
-                <img
-                  src={residentialHero}
-                  alt="Luxury Villa"
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                />
+                <img src={residentialHero} alt="Luxury Villa" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
               </div>
               <CardContent className="p-6">
                 <h4 className="font-bold text-lg mb-2 text-foreground">Modern Living at Its Best</h4>
@@ -622,16 +585,11 @@ const Residential = () => {
               </CardContent>
             </Card>
 
-            <Card
-              className="group overflow-hidden border-border/50 hover:shadow-2xl hover:scale-105 transition-all duration-300 animate-fade-in"
-              style={{ animationDelay: "0.2s" }}
-            >
+            <Card className="group overflow-hidden border-border/50 hover:shadow-2xl hover:scale-105 transition-all duration-300 animate-fade-in" style={{
+            animationDelay: "0.2s"
+          }}>
               <div className="aspect-square overflow-hidden">
-                <img
-                  src={ecoHome}
-                  alt="Eco-Friendly Home"
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                />
+                <img src={ecoHome} alt="Eco-Friendly Home" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
               </div>
               <CardContent className="p-6">
                 <h4 className="font-bold text-lg mb-2 text-foreground">Sustainable Excellence</h4>
@@ -653,8 +611,6 @@ const Residential = () => {
 
       {/* Footer */}
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default Residential;
