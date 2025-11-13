@@ -16,7 +16,6 @@ import ecoPlanning from "@/assets/eco-planning.jpg";
 import natureWorkspace from "@/assets/nature-workspace.jpg";
 import organicInterior from "@/assets/organic-interior.jpg";
 import organicLifestyle from "@/assets/organic-lifestyle.jpg";
-
 const OrganicHomes = () => {
   const natureAnimation = useScrollAnimation();
   const blendingAnimation = useScrollAnimation();
@@ -24,24 +23,21 @@ const OrganicHomes = () => {
   const differAnimation = useScrollAnimation();
   const processAnimation = useScrollAnimation();
   const experienceAnimation = useScrollAnimation();
-
-  return (
-    <div className="min-h-screen bg-background">
+  return <div className="min-h-screen bg-background">
       <Header />
       
       {/* Hero Section */}
       <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
-        <div 
-          className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${organicHero})` }}
-        >
+        <div className="absolute inset-0 bg-cover bg-center" style={{
+        backgroundImage: `url(${organicHero})`
+      }}>
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
         <div className="relative z-10 container mx-auto px-4 text-center">
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
             Organic Homes
           </h1>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mb-8 animate-fade-in">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-red-600">
             Where Wellness Meets Sustainable Living
           </h2>
           <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
@@ -53,9 +49,7 @@ const OrganicHomes = () => {
       {/* Where Nature and Technology Unite Section */}
       <section ref={natureAnimation.ref} className="py-20 bg-gradient-to-br from-green-50 via-emerald-50 to-teal-50 dark:from-green-950/20 dark:via-emerald-950/20 dark:to-teal-950/20">
         <div className="container mx-auto px-4">
-          <div className={`text-center mb-16 transition-all duration-700 ${
-            natureAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`text-center mb-16 transition-all duration-700 ${natureAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Where <span className="text-green-600 dark:text-green-400">Nature</span> and <span className="text-blue-600 dark:text-blue-400">Technology</span> Unite
             </h2>
@@ -65,35 +59,21 @@ const OrganicHomes = () => {
           </div>
 
           <div className="grid md:grid-cols-2 gap-12 mb-16">
-            <Card className={`group overflow-hidden border-green-200 dark:border-green-800 hover:shadow-glow transition-all duration-500 ${
-              natureAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
-            }`}>
+            <Card className={`group overflow-hidden border-green-200 dark:border-green-800 hover:shadow-glow transition-all duration-500 ${natureAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
               <div className="aspect-[4/3] overflow-hidden">
-                <img 
-                  src={natureTechUnite} 
-                  alt="Green Building with Solar Panels" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+                <img src={natureTechUnite} alt="Green Building with Solar Panels" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
             </Card>
 
-            <Card className={`group overflow-hidden border-blue-200 dark:border-blue-800 hover:shadow-glow transition-all duration-500 ${
-              natureAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'
-            }`}>
+            <Card className={`group overflow-hidden border-blue-200 dark:border-blue-800 hover:shadow-glow transition-all duration-500 ${natureAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
               <div className="aspect-[4/3] overflow-hidden">
-                <img 
-                  src={energyDashboard} 
-                  alt="Smart Energy Dashboard" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+                <img src={energyDashboard} alt="Smart Energy Dashboard" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
             </Card>
           </div>
 
           <div className="space-y-12">
-            <div className={`transition-all duration-700 delay-200 ${
-              natureAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-            }`}>
+            <div className={`transition-all duration-700 delay-200 ${natureAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-green-700 dark:text-green-400">
                 A Streamlined Journey from Idea to Reality
               </h3>
@@ -109,9 +89,7 @@ const OrganicHomes = () => {
               </p>
             </div>
 
-            <div className={`transition-all duration-700 delay-300 ${
-              natureAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-            }`}>
+            <div className={`transition-all duration-700 delay-300 ${natureAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-blue-700 dark:text-blue-400">
                 Collaboration with Our Expert Designers
               </h3>
@@ -126,9 +104,7 @@ const OrganicHomes = () => {
               </p>
             </div>
 
-            <div className={`transition-all duration-700 delay-400 ${
-              natureAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-            }`}>
+            <div className={`transition-all duration-700 delay-400 ${natureAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-teal-700 dark:text-teal-400">
                 Seamless Execution with On-Time Delivery
               </h3>
@@ -149,9 +125,7 @@ const OrganicHomes = () => {
       {/* Blending Nature, Science & Technology Section */}
       <section ref={blendingAnimation.ref} className="py-20 bg-gradient-to-br from-background via-accent/5 to-background">
         <div className="container mx-auto px-4">
-          <div className={`text-center mb-16 transition-all duration-700 ${
-            blendingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`text-center mb-16 transition-all duration-700 ${blendingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Blending <span className="text-green-600 dark:text-green-400">Nature</span>, <span className="text-yellow-600 dark:text-yellow-400">Science</span> & <span className="text-blue-600 dark:text-blue-400">Technology</span>
             </h2>
@@ -161,35 +135,21 @@ const OrganicHomes = () => {
           </div>
 
           <div className="grid md:grid-cols-2 gap-12 mb-16">
-            <Card className={`group overflow-hidden border-green-200 dark:border-green-800 hover:shadow-glow transition-all duration-500 ${
-              blendingAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
-            }`}>
+            <Card className={`group overflow-hidden border-green-200 dark:border-green-800 hover:shadow-glow transition-all duration-500 ${blendingAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
               <div className="aspect-[4/3] overflow-hidden">
-                <img 
-                  src={greenFacade} 
-                  alt="Green Facade Architecture" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+                <img src={greenFacade} alt="Green Facade Architecture" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
             </Card>
 
-            <Card className={`group overflow-hidden border-amber-200 dark:border-amber-800 hover:shadow-glow transition-all duration-500 ${
-              blendingAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'
-            }`}>
+            <Card className={`group overflow-hidden border-amber-200 dark:border-amber-800 hover:shadow-glow transition-all duration-500 ${blendingAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
               <div className="aspect-[4/3] overflow-hidden">
-                <img 
-                  src={solarAtrium} 
-                  alt="Solar Atrium Design" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+                <img src={solarAtrium} alt="Solar Atrium Design" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
             </Card>
           </div>
 
           <div className="space-y-12">
-            <div className={`transition-all duration-700 delay-200 ${
-              blendingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-            }`}>
+            <div className={`transition-all duration-700 delay-200 ${blendingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-green-700 dark:text-green-400">
                 Discover Your Unique Design Aesthetic
               </h3>
@@ -206,9 +166,7 @@ const OrganicHomes = () => {
               </p>
             </div>
 
-            <div className={`transition-all duration-700 delay-300 ${
-              blendingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-            }`}>
+            <div className={`transition-all duration-700 delay-300 ${blendingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-yellow-700 dark:text-yellow-400">
                 From Contemporary to Classic: Tailored for Every Lifestyle
               </h3>
@@ -224,9 +182,7 @@ const OrganicHomes = () => {
               </p>
             </div>
 
-            <div className={`transition-all duration-700 delay-400 ${
-              blendingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-            }`}>
+            <div className={`transition-all duration-700 delay-400 ${blendingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-blue-700 dark:text-blue-400">
                 Visualize Your Space in Every Style
               </h3>
@@ -247,9 +203,7 @@ const OrganicHomes = () => {
       {/* Smart Wellness Systems Section */}
       <section ref={wellnessAnimation.ref} className="py-20 bg-gradient-to-br from-green-50 via-blue-50 to-purple-50 dark:from-green-950/20 dark:via-blue-950/20 dark:to-purple-950/20">
         <div className="container mx-auto px-4">
-          <div className={`text-center mb-16 transition-all duration-700 ${
-            wellnessAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`text-center mb-16 transition-all duration-700 ${wellnessAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Smart <span className="text-green-600 dark:text-green-400">Wellness</span> Systems
             </h2>
@@ -259,35 +213,21 @@ const OrganicHomes = () => {
           </div>
 
           <div className="grid md:grid-cols-2 gap-12 mb-16">
-            <Card className={`group overflow-hidden border-green-200 dark:border-green-800 hover:shadow-glow transition-all duration-500 ${
-              wellnessAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
-            }`}>
+            <Card className={`group overflow-hidden border-green-200 dark:border-green-800 hover:shadow-glow transition-all duration-500 ${wellnessAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
               <div className="aspect-[4/3] overflow-hidden">
-                <img 
-                  src={wellnessInterior} 
-                  alt="Wellness Interior Space" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+                <img src={wellnessInterior} alt="Wellness Interior Space" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
             </Card>
 
-            <Card className={`group overflow-hidden border-blue-200 dark:border-blue-800 hover:shadow-glow transition-all duration-500 ${
-              wellnessAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'
-            }`}>
+            <Card className={`group overflow-hidden border-blue-200 dark:border-blue-800 hover:shadow-glow transition-all duration-500 ${wellnessAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
               <div className="aspect-[4/3] overflow-hidden">
-                <img 
-                  src={wellnessTech} 
-                  alt="Wellness Technology Devices" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+                <img src={wellnessTech} alt="Wellness Technology Devices" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
             </Card>
           </div>
 
           <div className="space-y-12">
-            <div className={`transition-all duration-700 delay-200 ${
-              wellnessAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-            }`}>
+            <div className={`transition-all duration-700 delay-200 ${wellnessAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-green-700 dark:text-green-400">
                 Smart Design for Every Inch of Space
               </h3>
@@ -304,9 +244,7 @@ const OrganicHomes = () => {
               </p>
             </div>
 
-            <div className={`transition-all duration-700 delay-300 ${
-              wellnessAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-            }`}>
+            <div className={`transition-all duration-700 delay-300 ${wellnessAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-blue-700 dark:text-blue-400">
                 Creative Storage Without Compromise
               </h3>
@@ -321,9 +259,7 @@ const OrganicHomes = () => {
               </p>
             </div>
 
-            <div className={`transition-all duration-700 delay-400 ${
-              wellnessAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-            }`}>
+            <div className={`transition-all duration-700 delay-400 ${wellnessAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-purple-700 dark:text-purple-400">
                 Compact Living with Maximum Comfort
               </h3>
@@ -344,9 +280,7 @@ const OrganicHomes = () => {
       {/* How Organic Homes Differ Section */}
       <section ref={differAnimation.ref} className="py-20 bg-gradient-to-br from-background via-green-50 to-emerald-50 dark:via-green-950/10 dark:to-emerald-950/10">
         <div className="container mx-auto px-4">
-          <div className={`text-center mb-16 transition-all duration-700 ${
-            differAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`text-center mb-16 transition-all duration-700 ${differAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               How <span className="text-green-600 dark:text-green-400">Organic Homes</span> Differ
             </h2>
@@ -356,35 +290,21 @@ const OrganicHomes = () => {
           </div>
 
           <div className="grid md:grid-cols-2 gap-12 mb-16">
-            <Card className={`group overflow-hidden border-green-200 dark:border-green-800 hover:shadow-glow transition-all duration-500 ${
-              differAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
-            }`}>
+            <Card className={`group overflow-hidden border-green-200 dark:border-green-800 hover:shadow-glow transition-all duration-500 ${differAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
               <div className="aspect-[4/3] overflow-hidden">
-                <img 
-                  src={ecoCommunity} 
-                  alt="Eco Community Living" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+                <img src={ecoCommunity} alt="Eco Community Living" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
             </Card>
 
-            <Card className={`group overflow-hidden border-emerald-200 dark:border-emerald-800 hover:shadow-glow transition-all duration-500 ${
-              differAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'
-            }`}>
+            <Card className={`group overflow-hidden border-emerald-200 dark:border-emerald-800 hover:shadow-glow transition-all duration-500 ${differAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
               <div className="aspect-[4/3] overflow-hidden">
-                <img 
-                  src={sustainableExterior} 
-                  alt="Sustainable Home Exterior" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+                <img src={sustainableExterior} alt="Sustainable Home Exterior" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
             </Card>
           </div>
 
           <div className="space-y-12">
-            <div className={`transition-all duration-700 delay-200 ${
-              differAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-            }`}>
+            <div className={`transition-all duration-700 delay-200 ${differAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-green-700 dark:text-green-400">
                 The Heart of Every Home
               </h3>
@@ -400,9 +320,7 @@ const OrganicHomes = () => {
               </p>
             </div>
 
-            <div className={`transition-all duration-700 delay-300 ${
-              differAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-            }`}>
+            <div className={`transition-all duration-700 delay-300 ${differAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-emerald-700 dark:text-emerald-400">
                 Make a Lasting Impression
               </h3>
@@ -418,9 +336,7 @@ const OrganicHomes = () => {
               </p>
             </div>
 
-            <div className={`transition-all duration-700 delay-400 ${
-              differAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-            }`}>
+            <div className={`transition-all duration-700 delay-400 ${differAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-teal-700 dark:text-teal-400">
                 Modern Living Spaces that Reflect You
               </h3>
@@ -441,9 +357,7 @@ const OrganicHomes = () => {
       {/* Seamless Process from Vision to Wellness Section */}
       <section ref={processAnimation.ref} className="py-20 bg-gradient-to-br from-green-50 via-blue-50 to-teal-50 dark:from-green-950/20 dark:via-blue-950/20 dark:to-teal-950/20">
         <div className="container mx-auto px-4">
-          <div className={`text-center mb-16 transition-all duration-700 ${
-            processAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`text-center mb-16 transition-all duration-700 ${processAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Seamless Process from <span className="text-green-600 dark:text-green-400">Vision</span> to <span className="text-blue-600 dark:text-blue-400">Wellness</span>
             </h2>
@@ -453,35 +367,21 @@ const OrganicHomes = () => {
           </div>
 
           <div className="grid md:grid-cols-2 gap-12 mb-16">
-            <Card className={`group overflow-hidden border-green-200 dark:border-green-800 hover:shadow-glow transition-all duration-500 ${
-              processAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
-            }`}>
+            <Card className={`group overflow-hidden border-green-200 dark:border-green-800 hover:shadow-glow transition-all duration-500 ${processAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
               <div className="aspect-[4/3] overflow-hidden">
-                <img 
-                  src={ecoPlanning} 
-                  alt="Eco Design Planning" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+                <img src={ecoPlanning} alt="Eco Design Planning" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
             </Card>
 
-            <Card className={`group overflow-hidden border-teal-200 dark:border-teal-800 hover:shadow-glow transition-all duration-500 ${
-              processAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'
-            }`}>
+            <Card className={`group overflow-hidden border-teal-200 dark:border-teal-800 hover:shadow-glow transition-all duration-500 ${processAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
               <div className="aspect-[4/3] overflow-hidden">
-                <img 
-                  src={natureWorkspace} 
-                  alt="Nature-Connected Workspace" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+                <img src={natureWorkspace} alt="Nature-Connected Workspace" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
             </Card>
           </div>
 
           <div className="space-y-12">
-            <div className={`transition-all duration-700 delay-200 ${
-              processAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-            }`}>
+            <div className={`transition-all duration-700 delay-200 ${processAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-green-700 dark:text-green-400">
                 A Streamlined Journey from Idea to Reality
               </h3>
@@ -498,9 +398,7 @@ const OrganicHomes = () => {
               </p>
             </div>
 
-            <div className={`transition-all duration-700 delay-300 ${
-              processAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-            }`}>
+            <div className={`transition-all duration-700 delay-300 ${processAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-blue-700 dark:text-blue-400">
                 Collaboration with Our Expert Designers
               </h3>
@@ -516,9 +414,7 @@ const OrganicHomes = () => {
               </p>
             </div>
 
-            <div className={`transition-all duration-700 delay-400 ${
-              processAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-            }`}>
+            <div className={`transition-all duration-700 delay-400 ${processAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-teal-700 dark:text-teal-400">
                 Seamless Execution with On-Time Delivery
               </h3>
@@ -539,9 +435,7 @@ const OrganicHomes = () => {
       {/* Experience the Organic Difference Section */}
       <section ref={experienceAnimation.ref} className="py-20 bg-gradient-to-br from-green-100 via-emerald-100 to-teal-100 dark:from-green-950/30 dark:via-emerald-950/30 dark:to-teal-950/30">
         <div className="container mx-auto px-4">
-          <div className={`text-center mb-16 transition-all duration-700 ${
-            experienceAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`text-center mb-16 transition-all duration-700 ${experienceAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Experience the <span className="text-green-600 dark:text-green-400">Organic Difference</span>
             </h2>
@@ -551,34 +445,20 @@ const OrganicHomes = () => {
           </div>
 
           <div className="grid md:grid-cols-2 gap-12 mb-16">
-            <Card className={`group overflow-hidden border-green-200 dark:border-green-800 hover:shadow-glow transition-all duration-500 ${
-              experienceAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'
-            }`}>
+            <Card className={`group overflow-hidden border-green-200 dark:border-green-800 hover:shadow-glow transition-all duration-500 ${experienceAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
               <div className="aspect-[4/3] overflow-hidden">
-                <img 
-                  src={organicInterior} 
-                  alt="Organic Interior Living Space" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+                <img src={organicInterior} alt="Organic Interior Living Space" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
             </Card>
 
-            <Card className={`group overflow-hidden border-emerald-200 dark:border-emerald-800 hover:shadow-glow transition-all duration-500 ${
-              experienceAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'
-            }`}>
+            <Card className={`group overflow-hidden border-emerald-200 dark:border-emerald-800 hover:shadow-glow transition-all duration-500 ${experienceAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
               <div className="aspect-[4/3] overflow-hidden">
-                <img 
-                  src={organicLifestyle} 
-                  alt="Organic Lifestyle Community" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                />
+                <img src={organicLifestyle} alt="Organic Lifestyle Community" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
             </Card>
           </div>
 
-          <div className={`transition-all duration-700 delay-200 ${
-            experienceAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}>
+          <div className={`transition-all duration-700 delay-200 ${experienceAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <p className="text-foreground/80 leading-relaxed text-lg text-center max-w-4xl mx-auto">
               Organic Homes represent a fundamental shift in how we think about living spaces. These aren't just houses—they're living 
               ecosystems that support your health, reduce your environmental impact, and reconnect you with nature. Every morning begins 
@@ -615,8 +495,6 @@ const OrganicHomes = () => {
       </section>
 
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default OrganicHomes;
