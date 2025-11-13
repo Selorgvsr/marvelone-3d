@@ -121,42 +121,22 @@ const Projects = () => {
       <Header />
 
       {/* Hero Section */}
-      <section
-        ref={heroSection.ref}
-        className="relative min-h-[90vh] flex items-center justify-center overflow-hidden"
-      >
-        <div className="absolute inset-0">
-          <img
-            src={projectsHero}
-            alt="Projects Hero"
-            className="w-full h-full object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-foreground/70 via-foreground/50 to-background" />
+      <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 bg-cover bg-center" style={{
+          backgroundImage: `url(${projectsHero})`
+        }}>
+          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
-        
-        <div
-          className={`container mx-auto px-4 relative z-10 text-center transition-all duration-1000 ${
-            heroSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
-          }`}
-        >
-          <h1 className="text-5xl md:text-7xl font-bold text-primary-foreground mb-6">
+        <div className="relative z-10 container mx-auto px-4 text-center">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
             Our Landmark Projects
           </h1>
-          <p className="text-xl md:text-2xl text-primary-foreground/90 mb-8 max-w-3xl mx-auto">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-red-600">
             Shaping the Future, One Build at a Time
-          </p>
-          <p className="text-lg text-primary-foreground/80 mb-12 max-w-4xl mx-auto">
+          </h2>
+          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
             Explore our latest 3D-printed homes, residential towers, and organic living spaces built with precision, technology, and sustainability.
           </p>
-          
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-glow">
-              View Gallery
-            </Button>
-            <Button size="lg" variant="outline" className="bg-background/10 backdrop-blur-sm border-primary-foreground/30 text-primary-foreground hover:bg-background/20">
-              Enquire About a Project
-            </Button>
-          </div>
         </div>
       </section>
 

@@ -57,28 +57,20 @@ const Contact = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative min-h-[600px] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          <img src={consultationBg} alt="Consultation office" className="w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#0c1e47]/95 via-[#1e3a8a]/90 to-[#0c1e47]/95" />
+      <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 bg-cover bg-center" style={{
+          backgroundImage: `url(${consultationBg})`
+        }}>
+          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
-
-        <div className="relative z-10 container mx-auto px-4 py-20 text-center">
-          <Button 
-            variant="outline" 
-            className="mb-8 bg-background/10 backdrop-blur-sm border-primary/30 text-primary-foreground hover:bg-background/20"
-          >
-            <Calendar className="w-4 h-4 mr-2" />
-            Let's Build Together
-          </Button>
-          
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground mb-6 leading-tight animate-fade-in">
+        <div className="relative z-10 container mx-auto px-4 text-center">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
             Get in Touch
           </h1>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-8 animate-slide-up bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-red-600">
             Ready to Build Your Dream Space?
           </h2>
-          <p className="text-lg md:text-xl text-primary-foreground/90 max-w-3xl mx-auto animate-scale-in">
+          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
             Connect with our expert team for personalized consultation. From concept to completion, we're here to bring your vision to life with precision and innovation.
           </p>
         </div>
