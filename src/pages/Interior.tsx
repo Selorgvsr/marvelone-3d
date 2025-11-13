@@ -77,17 +77,16 @@ const Interior = () => {
       
       {/* Hero Section */}
       <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
-        <div 
-          className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${interiorHero})` }}
-        >
+        <div className="absolute inset-0 bg-cover bg-center" style={{
+        backgroundImage: `url(${interiorHero})`
+      }}>
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
         <div className="relative z-10 container mx-auto px-4 text-center">
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
             Interior Design Services
           </h1>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mb-8 animate-fade-in">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-red-600">
             Aesthetics & Functional Precision
           </h2>
           <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
@@ -102,7 +101,7 @@ const Interior = () => {
         <div className="container mx-auto px-4">
           <div className={`text-center mb-16 transition-all duration-700 ${processAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Our <span className="text-primary">Design Process</span>
+              Our <span className="text-red-600">Design Process</span>
             </h2>
             <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
               A streamlined 5-step journey from concept to completion
@@ -110,7 +109,7 @@ const Interior = () => {
           </div>
 
           <div className="mb-16">
-            <h3 className="text-2xl font-semibold mb-4 text-center text-accent">
+            <h3 className="text-2xl font-semibold mb-4 text-center text-red-600">
               A Streamlined Journey from Idea to Reality
             </h3>
             <p className="text-foreground/80 max-w-4xl mx-auto leading-relaxed mb-8 text-center">
@@ -191,7 +190,7 @@ const Interior = () => {
         <div className="container mx-auto px-4">
           <div className={`text-center mb-16 transition-all duration-700 ${stylesAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Explore <span className="text-primary">Design Styles</span>
+              Explore <span className="text-red-600">Design Styles</span>
             </h2>
             <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
               Choose from a diverse array of design styles and aesthetics
@@ -199,7 +198,7 @@ const Interior = () => {
           </div>
 
           <div className="mb-16">
-            <h3 className="text-2xl font-semibold mb-4 text-center text-accent">
+            <h3 className="text-2xl font-semibold mb-4 text-center text-red-600">
               Discover Your Unique Design Aesthetic
             </h3>
             <p className="text-foreground/80 max-w-4xl mx-auto leading-relaxed mb-12 text-center">
@@ -277,7 +276,7 @@ const Interior = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className={`text-center mb-16 transition-all duration-700 ${spaceSavingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-primary-foreground">
-              Personalised <span className="bg-background/95 px-3 py-1 rounded-lg shadow-lg text-cyan-500">Space Saving Solutions</span>
+              Personalised <span className="bg-background/95 px-3 py-1 rounded-lg shadow-lg text-red-600">Space Saving Solutions</span>
             </h2>
             <p className="text-primary-foreground/80 text-lg max-w-3xl mx-auto">
               Maximize every inch with intelligent, multi-functional design
@@ -338,7 +337,7 @@ const Interior = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className={`text-center mb-16 transition-all duration-700 ${kitchenAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-primary-foreground">
-              Smart <span className="text-primary bg-primary/20 px-3 py-1 rounded-lg">Modular Kitchen Designs</span>
+              Smart <span className="bg-primary/20 px-3 py-1 rounded-lg text-red-600">Modular Kitchen Designs</span>
             </h2>
             <p className="text-primary-foreground/80 text-lg max-w-3xl mx-auto">
               Where culinary artistry meets sophisticated design
@@ -400,7 +399,7 @@ const Interior = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className={`text-center mb-16 transition-all duration-700 ${bedroomAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-primary-foreground">
-              Bedroom Interiors for <span className="text-primary bg-primary/20 px-3 py-1 rounded-lg">Comfort and Style</span>
+              Bedroom Interiors for <span className="bg-primary/20 px-3 py-1 rounded-lg text-red-600">Comfort and Style</span>
             </h2>
             <p className="text-primary-foreground/80 text-lg max-w-3xl mx-auto">
               Creating personal sanctuaries for rest and rejuvenation
@@ -464,7 +463,7 @@ const Interior = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className={`text-center mb-16 transition-all duration-700 ${livingRoomAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-primary-foreground">
-              Living Room Interiors for a <span className="text-primary bg-primary/20 px-3 py-1 rounded-lg">Fabulous First Impression</span>
+              Living Room Interiors for a <span className="bg-primary/20 px-3 py-1 rounded-lg text-red-600">Fabulous First Impression</span>
             </h2>
             <p className="text-primary-foreground/80 text-lg max-w-3xl mx-auto">
               Design spaces that captivate, comfort, and inspire connection
