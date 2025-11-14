@@ -781,7 +781,7 @@ const HighRise = () => {
                   </div>
                 </div>
                 <p className="text-muted-foreground mb-6 leading-relaxed">
-                  Operating under ISO 9001 quality management systems with rigorous inspection protocols at every construction phase. Our multi-tier QA process includes material testing, structural verification, third-party audits, and comprehensive documentation for complete transparency.
+                  Operating under ISO 9001 quality management systems with rigorous inspection protocols at every construction phase.                 
                 </p>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
@@ -815,7 +815,7 @@ const HighRise = () => {
                   </div>
                 </div>
                 <p className="text-muted-foreground mb-6 leading-relaxed">
-                  Maintaining AAA financial ratings with transparent budget management, cost optimization strategies, and value engineering. Our financial excellence ensures projects stay within budget through detailed forecasting, contingency planning, and efficient resource allocation.
+                  Maintaining AAA financial ratings with transparent budget management, cost optimization strategies, and value engineering.                                  
                 </p>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
