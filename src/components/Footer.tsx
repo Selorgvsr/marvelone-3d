@@ -9,7 +9,17 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12 bg-red-600">
           {/* Brand Info */}
           <div>
-            <img src={logo} alt="Marvelone3D Logo" className="h-24 w-auto mb-4" />
+            <div className="flex items-center gap-3 mb-4">
+              <img src={logo} alt="Marvelone3D Logo" className="h-20 w-auto" />
+              <div className="flex flex-col">
+                <span className="text-2xl font-bold text-white tracking-tight">
+                  MARVELONE
+                </span>
+                <span className="text-lg font-semibold tracking-wider text-red-600">
+                  3D
+                </span>
+              </div>
+            </div>
             <p className="text-primary-foreground/70 text-sm leading-relaxed">
               Building exceptional spaces with precision, innovation, and sustainable practices since 1985.
             </p>
