@@ -250,8 +250,8 @@ const ThreeDPrinting = () => {
           </div>
 
           {/* BENEFITS OF 3D-PRINTED HOMES */}
-          <div className="mb-20">
-            <h3 className="text-4xl font-bold text-center mb-12 animate-fade-in">
+          <div className="mb-20 bg-gray-900">
+            <h3 className="text-4xl font-bold text-center mb-12 animate-fade-in text-slate-50">
               <span className="text-red-600">Benefits</span> of 3D-Printed Homes
             </h3>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -315,12 +315,12 @@ const ThreeDPrinting = () => {
               animationDelay: `${idx * 0.1}s`
             }}>
                   <div className={`absolute inset-0 bg-gradient-to-br ${benefit.color} opacity-0 group-hover:opacity-10 transition-opacity duration-500`} />
-                  <div className="relative z-10">
+                  <div className="relative z-10 bg-zinc-950">
                     <div className={`${benefit.iconBg} w-14 h-14 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300`}>
                       <benefit.icon className={`w-7 h-7 ${benefit.textColor}`} />
                     </div>
-                    <h4 className="text-lg font-bold mb-2 text-foreground group-hover:text-primary transition-colors">{benefit.title}</h4>
-                    <p className="text-sm text-foreground/70 leading-relaxed">{benefit.desc}</p>
+                    <h4 className="text-lg font-bold mb-2 transition-colors text-slate-50">{benefit.title}</h4>
+                    <p className="text-sm leading-relaxed text-slate-50">{benefit.desc}</p>
                   </div>
                 </div>)}
             </div>
