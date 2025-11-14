@@ -23,7 +23,7 @@ const Header = () => {
               <img 
                 src={logo} 
                 alt="Marvelone3D Logo" 
-                className="h-20 w-auto hover:opacity-90 transition-opacity"
+                className="h-16 w-auto hover:opacity-90 transition-opacity"
               />
             </Link>
           </div>
