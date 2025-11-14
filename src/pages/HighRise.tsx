@@ -6,7 +6,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { Button } from "@/components/ui/button";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
-import highRiseImage from "@/assets/high-rise.jpg";
+import highRiseImage from "@/assets/highrise-hero.jpg";
 import midRiseImage from "@/assets/mid-rise.jpg";
 import apartmentExterior from "@/assets/apartment-exterior.jpg";
 import foundationConcrete from "@/assets/foundation-concrete.jpg";
