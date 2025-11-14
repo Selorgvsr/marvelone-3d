@@ -4,7 +4,7 @@ import logo from "@/assets/marvelone-logo.svg";
 const Header = () => {
   const navItems = ["3D Printing Home", "Residential", "Mid-rise", "High-rise", "Interior", "Organic Homes", "Projects"];
   return <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto px-4 bg-red-300">
         <div className="flex h-16 items-center justify-between">
           {/* Logo/Brand */}
           <div className="flex items-center">
