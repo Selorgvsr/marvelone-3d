@@ -608,7 +608,7 @@ const Residential = () => {
       <ContactForm />
 
       {/* Footer */}
-      <Footer className="bg-red-500" />
+      <Footer />
     </div>;
 };
 export default Residential;

@@ -5,7 +5,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Phone, Mail, Calendar } from "lucide-react";
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
-import consultationBg from "@/assets/consultation.jpg";
+import contactHero from "@/assets/contact-hero.jpg";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 const Contact = () => {
@@ -55,7 +55,7 @@ const Contact = () => {
       {/* Hero Section */}
       <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 bg-cover bg-center" style={{
-        backgroundImage: `url(${consultationBg})`
+        backgroundImage: `url(${contactHero})`
       }}>
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
