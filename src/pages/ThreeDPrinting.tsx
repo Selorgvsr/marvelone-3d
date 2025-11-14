@@ -292,7 +292,7 @@ const ThreeDPrinting = () => {
         </div>
       </section>
 
-      <Footer className="bg-red-600" />
+      <Footer />
     </div>;
 };
 export default ThreeDPrinting;
