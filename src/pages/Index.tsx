@@ -155,7 +155,7 @@ const Index = () => {
       <ContactForm />
 
       {/* Footer */}
-      <Footer />
+      <Footer className="bg-red-600" />
     </div>;
 };
 export default Index;
