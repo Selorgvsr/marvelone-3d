@@ -53,11 +53,11 @@ const HighRise = () => {
             {/* Card 1: Next-Gen Tech */}
             <Card style={{
             transitionDelay: '0ms'
-          }} className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-primary/20 hover:border-primary/50 bg-orange-400">
+          }} className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-primary/20 hover:border-primary/50 bg-slate-50">
               <div className="aspect-video overflow-hidden">
                 <img src={highRiseImage} alt="High-rise building" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
-              <CardContent className="p-6 bg-orange-400">
+              <CardContent className="p-6 bg-slate-50">
                 <div className="flex items-center gap-2 mb-3">
                   <div className="p-2 bg-gradient-to-br from-primary to-accent rounded-lg">
                     <Zap className="w-5 h-5 text-white" />
@@ -84,7 +84,7 @@ const HighRise = () => {
               <div className="aspect-video overflow-hidden">
                 <img src={midRiseImage} alt="Modular construction" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
-              <CardContent className="p-6 bg-orange-400">
+              <CardContent className="p-6 bg-slate-50">
                 <div className="flex items-center gap-2 mb-3">
                   <div className="p-2 bg-gradient-to-br from-secondary to-primary rounded-lg">
                     <Building2 className="w-5 h-5 text-white" />
@@ -111,7 +111,7 @@ const HighRise = () => {
               <div className="aspect-video overflow-hidden">
                 <img src={apartmentExterior} alt="Modern materials" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
-              <CardContent className="p-6 bg-orange-400">
+              <CardContent className="p-6 bg-slate-50">
                 <div className="flex items-center gap-2 mb-3">
                   <div className="p-2 bg-gradient-to-br from-accent to-primary rounded-lg">
                     <Shield className="w-5 h-5 text-white" />
@@ -138,7 +138,7 @@ const HighRise = () => {
               <div className="aspect-video overflow-hidden">
                 <img src={foundationConcrete} alt="Steel framework" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
-              <CardContent className="p-6 bg-orange-400">
+              <CardContent className="p-6 bg-slate-50">
                 <div className="flex items-center gap-2 mb-3">
                   <div className="p-2 bg-gradient-to-br from-primary to-secondary rounded-lg">
                     <Award className="w-5 h-5 text-white" />
@@ -161,11 +161,11 @@ const HighRise = () => {
             {/* Card 5: Glass Façades */}
             <Card style={{
             transitionDelay: '400ms'
-          }} className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-secondary/20 hover:border-secondary/50 bg-orange-400">
+          }} className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-secondary/20 hover:border-secondary/50 bg-slate-50">
               <div className="aspect-video overflow-hidden">
                 <img src={foundationTesting} alt="Glass technology" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
-              <CardContent className="p-6 bg-orange-400">
+              <CardContent className="p-6 bg-slate-50">
                 <div className="flex items-center gap-2 mb-3">
                   <div className="p-2 bg-gradient-to-br from-secondary to-accent rounded-lg">
                     <TrendingUp className="w-5 h-5 text-white" />
@@ -188,11 +188,11 @@ const HighRise = () => {
             {/* Card 6: Digital Surveying */}
             <Card style={{
             transitionDelay: '500ms'
-          }} className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-accent/20 hover:border-accent/50 bg-orange-400">
+          }} className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-accent/20 hover:border-accent/50 bg-slate-50">
               <div className="aspect-video overflow-hidden">
                 <img src={printingProcess} alt="Digital surveying" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
-              <CardContent className="p-6 bg-orange-400">
+              <CardContent className="p-6 bg-slate-50">
                 <div className="flex items-center gap-2 mb-3">
                   <div className="p-2 bg-gradient-to-br from-accent to-secondary rounded-lg">
                     <Clock className="w-5 h-5 text-white" />
@@ -849,41 +849,41 @@ const HighRise = () => {
 
           <div className="grid md:grid-cols-4 gap-6">
             <Card className="text-center hover:shadow-lg transition-all duration-300">
-              <CardContent className="p-8">
+              <CardContent className="p-8 bg-zinc-700">
                 <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center bg-red-600">
                   <span className="text-2xl font-bold text-white">1</span>
                 </div>
-                <h3 className="font-bold mb-2">Strategic Planning</h3>
+                <h3 className="font-bold mb-2 text-slate-50">Strategic Planning</h3>
                 
               </CardContent>
             </Card>
 
             <Card className="text-center hover:shadow-lg transition-all duration-300">
-              <CardContent className="p-8">
+              <CardContent className="p-8 bg-zinc-700">
                 <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-secondary to-primary rounded-full flex items-center justify-center bg-red-600">
                   <span className="text-2xl font-bold text-white">2</span>
                 </div>
-                <h3 className="font-bold mb-2">Engineering Design</h3>
+                <h3 className="font-bold mb-2 text-zinc-50">Engineering Design</h3>
                 
               </CardContent>
             </Card>
 
             <Card className="text-center hover:shadow-lg transition-all duration-300">
-              <CardContent className="p-8">
+              <CardContent className="p-8 bg-zinc-700">
                 <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-accent to-secondary rounded-full flex items-center justify-center bg-red-600">
                   <span className="text-2xl font-bold text-white">3</span>
                 </div>
-                <h3 className="font-bold mb-2">Smart Construction</h3>
+                <h3 className="font-bold mb-2 text-zinc-50">Smart Construction</h3>
                 
               </CardContent>
             </Card>
 
             <Card className="text-center hover:shadow-lg transition-all duration-300">
-              <CardContent className="p-8">
+              <CardContent className="p-8 bg-zinc-700">
                 <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center bg-red-600">
                   <span className="text-2xl font-bold text-white">4</span>
                 </div>
-                <h3 className="font-bold mb-2">Delivery & Support</h3>
+                <h3 className="font-bold mb-2 text-zinc-50">Delivery & Support</h3>
                 
               </CardContent>
             </Card>
