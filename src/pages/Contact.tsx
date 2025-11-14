@@ -216,10 +216,10 @@ const Contact = () => {
                   </Button>
 
                   <div className="text-center pt-4 border-t border-border/30">
-                    <p className="text-sm text-emerald-600 dark:text-emerald-400 font-medium">
+                    <p className="text-sm font-medium text-red-500">
                       We'll contact you within 2 hours to schedule your consultation.
                     </p>
-                    <p className="text-sm text-emerald-600 dark:text-emerald-400 mt-1">
+                    <p className="text-sm mt-1 text-red-500">
                       100% Free • No Obligation
                     </p>
                   </div>
