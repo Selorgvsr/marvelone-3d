@@ -5,7 +5,7 @@ import logo from "@/assets/marvelone-logo.svg";
 const Footer = () => {
   const currentYear = new Date().getFullYear();
   return <footer className="bg-gradient-to-b from-[#0a1628] to-[#050b16] text-primary-foreground py-16">
-      <div className="container mx-auto px-4 bg-red-600">
+      <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Brand Info */}
           <div>

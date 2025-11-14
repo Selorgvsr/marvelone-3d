@@ -19,12 +19,20 @@ const Header = () => {
         <div className="flex h-16 items-center justify-between">
           {/* Logo/Brand */}
           <div className="flex items-center">
-            <Link to="/" className="flex items-center">
+            <Link to="/" className="flex items-center gap-3 group">
               <img 
                 src={logo} 
                 alt="Marvelone3D Logo" 
-                className="h-16 w-auto hover:opacity-90 transition-opacity"
+                className="h-16 w-auto group-hover:opacity-90 transition-opacity"
               />
+              <div className="flex flex-col">
+                <span className="text-2xl font-bold text-foreground tracking-tight">
+                  MARVELONE
+                </span>
+                <span className="text-lg font-semibold text-primary tracking-wider">
+                  3D
+                </span>
+              </div>
             </Link>
           </div>
 
