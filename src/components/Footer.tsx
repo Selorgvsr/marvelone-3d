@@ -5,15 +5,11 @@ import logo from "@/assets/marvelone-logo.svg";
 const Footer = () => {
   const currentYear = new Date().getFullYear();
   return <footer className="bg-gradient-to-b from-[#0a1628] to-[#050b16] text-primary-foreground py-16">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto px-4 bg-red-600">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Brand Info */}
           <div>
-            <img 
-              src={logo} 
-              alt="Marvelone3D Logo" 
-              className="h-24 w-auto mb-4"
-            />
+            <img src={logo} alt="Marvelone3D Logo" className="h-24 w-auto mb-4" />
             <p className="text-primary-foreground/70 text-sm leading-relaxed">
               Building exceptional spaces with precision, innovation, and sustainable practices since 1985.
             </p>
