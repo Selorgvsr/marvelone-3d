@@ -5,14 +5,14 @@ import logo from "@/assets/marvelone-logo.svg";
 const Footer = () => {
   const currentYear = new Date().getFullYear();
   return <footer className="bg-gradient-to-b from-[#0a1628] to-[#050b16] text-primary-foreground py-16">
-      <div className="container mx-auto px-4 bg-red-600">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12 bg-red-600">
+      <div className="container mx-auto px-4 bg-slate-900">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12 bg-slate-50">
           {/* Brand Info */}
           <div>
-            <div className="flex items-center gap-3 mb-4">
+            <div className="flex items-center gap-3 mb-4 bg-slate-50">
               <img src={logo} alt="Marvelone3D Logo" className="h-20 w-auto" />
               <div className="flex flex-col">
-                <span className="text-2xl font-bold text-white tracking-tight">
+                <span className="text-2xl font-bold tracking-tight text-zinc-950">
                   MARVELONE
                 </span>
                 <span className="text-lg font-semibold tracking-wider text-red-600">
@@ -20,35 +20,35 @@ const Footer = () => {
                 </span>
               </div>
             </div>
-            <p className="text-primary-foreground/70 text-sm leading-relaxed">
+            <p className="text-sm leading-relaxed text-stone-950">
               Building exceptional spaces with precision, innovation, and sustainable practices since 1985.
             </p>
           </div>
 
           {/* Company Links */}
-          <div>
-            <h4 className="font-semibold text-lg mb-4 text-white">Company</h4>
+          <div className="bg-gray-300">
+            <h4 className="font-semibold text-lg mb-4 text-zinc-900">Company</h4>
             <ul className="space-y-3">
-              <li><a href="/about" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">About Us</a></li>
-              <li><a href="/sustainability" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Sustainability</a></li>
-              <li><a href="/safety" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Safety</a></li>
+              <li className="text-zinc-950"><a href="/about" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">About Us</a></li>
+              <li className="text-neutral-950"><a href="/sustainability" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Sustainability</a></li>
+              <li className="text-neutral-950"><a href="/safety" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Safety</a></li>
               
             </ul>
           </div>
 
           {/* Legal Links */}
           <div>
-            <h4 className="font-semibold text-lg mb-4 text-white">Legal</h4>
+            <h4 className="font-semibold text-lg mb-4 text-slate-950">Legal</h4>
             <ul className="space-y-3">
-              <li><a href="/terms" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Terms and condition</a></li>
-              <li><a href="/privacy" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Privacy Policy</a></li>
+              <li className="text-slate-950"><a href="/terms" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Terms and condition</a></li>
+              <li className="text-zinc-950"><a href="/privacy" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Privacy Policy</a></li>
             </ul>
           </div>
 
           {/* Newsletter Signup */}
           <div>
-            <h4 className="font-semibold text-lg mb-4 text-white">Stay Updated</h4>
-            <p className="text-primary-foreground/70 text-sm mb-4">
+            <h4 className="font-semibold text-lg mb-4 text-neutral-950">Stay Updated</h4>
+            <p className="text-sm mb-4 text-neutral-950">
               Get the latest project updates and industry insights.
             </p>
             <div className="flex flex-col gap-2">
