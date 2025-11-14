@@ -90,7 +90,7 @@ const Contact = () => {
                 <div className="space-y-6">
                   {/* Call Us */}
                   <div className="flex items-start gap-4 p-6 rounded-2xl bg-gradient-to-br from-emerald-500/10 to-emerald-600/5 border border-emerald-500/20 hover:border-emerald-500/40 transition-all hover:shadow-lg hover:shadow-emerald-500/10">
-                    <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-emerald-500 to-emerald-600 flex items-center justify-center shadow-lg flex-shrink-0">
+                    <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-emerald-500 to-emerald-600 flex items-center justify-center shadow-lg flex-shrink-0 bg-red-600">
                       <Phone className="w-6 h-6 text-white" />
                     </div>
                     <div>
@@ -210,7 +210,7 @@ const Contact = () => {
                     <Textarea id="projectDetails" name="projectDetails" value={formData.projectDetails} onChange={handleChange} placeholder="Tell us about your project vision, requirements, location, and any specific details..." rows={5} className="bg-background/50 border-border/50 focus:border-emerald-500 transition-colors resize-none" required />
                   </div>
 
-                  <Button type="submit" className="w-full h-14 text-lg font-semibold bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white shadow-lg shadow-emerald-500/30 hover:shadow-emerald-500/50 transition-all">
+                  <Button type="submit" className="w-full h-14 text-lg font-semibold bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white shadow-lg shadow-emerald-500/30 hover:shadow-emerald-500/50 transition-all bg-red-600 hover:bg-red-500">
                     <Calendar className="w-5 h-5 mr-2" />
                     Schedule Free Consultation
                   </Button>
