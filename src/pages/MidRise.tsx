@@ -166,9 +166,9 @@ const MidRise = () => {
             title: "Modular Components",
             desc: "Prefabricated structural elements that reduce construction time by up to 40% while ensuring precision",
             icon: "⚡"
-          }].map((item, idx) => <Card key={idx} className="p-6 hover-scale animate-fade-in bg-gradient-to-br from-card to-muted/30" style={{
+          }].map((item, idx) => <Card key={idx} style={{
             animationDelay: `${idx * 0.1}s`
-          }}>
+          }} className="p-6 hover-scale animate-fade-in bg-gradient-to-br from-card to-muted/30 bg-red-500">
                 <div className="text-4xl mb-4">{item.icon}</div>
                 <h3 className="text-xl font-bold mb-3 text-foreground">{item.title}</h3>
                 <p className="text-muted-foreground">{item.desc}</p>
