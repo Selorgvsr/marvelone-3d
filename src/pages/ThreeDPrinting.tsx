@@ -311,7 +311,7 @@ const ThreeDPrinting = () => {
               color: "from-cyan-500 to-blue-500",
               iconBg: "bg-cyan-500/20",
               textColor: "text-cyan-400"
-            }].map((benefit, idx) => <div key={idx} className="group relative overflow-hidden rounded-2xl p-6 bg-gradient-to-br from-muted/50 to-background border border-border/50 hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 animate-fade-in" style={{
+            }].map((benefit, idx) => <div key={idx} className="group relative overflow-hidden rounded-2xl p-6 bg-gradient-to-br from-muted/90 to-muted/70 border border-border/50 hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 animate-fade-in" style={{
               animationDelay: `${idx * 0.1}s`
             }}>
                   <div className={`absolute inset-0 bg-gradient-to-br ${benefit.color} opacity-0 group-hover:opacity-10 transition-opacity duration-500`} />
