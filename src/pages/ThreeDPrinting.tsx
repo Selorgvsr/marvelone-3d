@@ -336,7 +336,7 @@ const ThreeDPrinting = () => {
               <span className="text-primary font-bold">PHASE 2</span>
             </div>
             <h3 className="text-4xl md:text-5xl font-bold mb-4">
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Design & 3D Model Creation <span className="text-red-600">3D Model Creation</span>
+              Design & <span className="text-red-600">3D Model Creation</span>
             </h3>
           </div>
 
@@ -397,7 +397,7 @@ const ThreeDPrinting = () => {
               <span className="text-primary font-bold">PHASE 3</span>
             </div>
             <h3 className="text-4xl md:text-5xl font-bold mb-4">
-                                                                                                                                                                                      Site Preparation <span className="text-red-600">Preparation</span>
+              <span className="text-red-600">Site</span> Preparation
             </h3>
           </div>
 
@@ -441,7 +441,7 @@ const ThreeDPrinting = () => {
               <span className="text-primary font-bold">PHASE 4</span>
             </div>
             <h3 className="text-4xl md:text-5xl font-bold mb-4">
-                                                                                               3D Printing Process <span className="text-red-600">Process</span>
+              3D <span className="text-red-600">Printing</span> Process
             </h3>
           </div>
 
@@ -500,7 +500,7 @@ const ThreeDPrinting = () => {
               <span className="text-primary font-bold">PHASE 5</span>
             </div>
             <h3 className="text-4xl md:text-5xl font-bold mb-4">
-                                                                                                                                                                                                                                                     Post-Print Finishing <span className="text-red-600">Finishing</span>
+              Post-Print <span className="text-red-600">Finishing</span>
             </h3>
           </div>
 
@@ -547,7 +547,7 @@ const ThreeDPrinting = () => {
               <span className="text-primary font-bold">PHASE 6</span>
             </div>
             <h3 className="text-4xl md:text-5xl font-bold mb-4">
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               Smart & Sustainable Integration <span className="text-red-600">Sustainable Integration</span>
+              Smart & <span className="text-red-600">Sustainable</span> Integration
             </h3>
             <p className="text-xl text-foreground/70 max-w-3xl mx-auto">Future-ready homes with intelligent systems and eco-friendly solutions</p>
           </div>
@@ -614,7 +614,7 @@ const ThreeDPrinting = () => {
               <span className="text-primary font-bold">PHASE 7</span>
             </div>
             <h3 className="text-4xl md:text-5xl font-bold mb-4">
-                                                                                                                                                              Quality Control & Completion <span className="text-red-600">Completion</span>
+              Quality Control & <span className="text-red-600">Completion</span>
             </h3>
             <p className="text-xl text-foreground/70 max-w-3xl mx-auto">Final testing, certification, and digital twin creation</p>
           </div>
