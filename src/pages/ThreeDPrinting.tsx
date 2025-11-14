@@ -2,7 +2,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ContactForm from "@/components/ContactForm";
 import { Button } from "@/components/ui/button";
-import { Clock, DollarSign, Leaf, Zap, Home, Brain, Building } from "lucide-react";
+import { Clock, DollarSign, Leaf, Zap, Home, Brain, Building, Target, Shield, Layers, Ruler, Printer, Droplet, CheckCircle, Wifi, Sun, Wind, Database, Activity, Award, Gauge, ThermometerSun, Camera, FileCheck } from "lucide-react";
 import heroBg from "@/assets/3d-printing-hero.jpg";
 import printerWall from "@/assets/3d-printer-wall.jpg";
 import sitePrep from "@/assets/site-preparation.jpg";
@@ -230,6 +230,367 @@ const ThreeDPrinting = () => {
 
           <div className="rounded-3xl overflow-hidden shadow-2xl animate-fade-in">
             <img src={community} alt="3D Printed Community" className="w-full h-[500px] object-cover" />
+          </div>
+        </div>
+      </section>
+
+      {/* NEW COMPREHENSIVE SECTION: 3D PRINTING CONSTRUCTION */}
+      
+      {/* Title Section */}
+      <section className="py-20 bg-gradient-to-b from-background via-primary/10 to-accent/5 relative overflow-hidden">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,rgba(59,130,246,0.1),transparent_50%),radial-gradient(circle_at_70%_50%,rgba(16,185,129,0.1),transparent_50%)]" />
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="text-center mb-20 animate-fade-in">
+            <h2 className="text-5xl md:text-6xl font-bold mb-6">
+              <span className="bg-gradient-to-r from-blue-500 via-teal-500 to-cyan-500 bg-clip-text text-transparent">
+                🚀 Revolutionizing Construction
+              </span>
+            </h2>
+            <p className="text-2xl text-foreground/80 font-medium">The 3D Printing Advantage</p>
+          </div>
+
+          {/* BENEFITS OF 3D-PRINTED HOMES */}
+          <div className="mb-20">
+            <h3 className="text-4xl font-bold text-center mb-12 animate-fade-in">
+              🏆 <span className="text-red-600">BENEFITS</span> OF 3D-PRINTED HOMES
+            </h3>
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+              {[
+                { icon: Clock, title: "Speed", desc: "3–5x faster than traditional construction", color: "from-blue-500 to-cyan-500", iconBg: "bg-blue-500/20", textColor: "text-blue-400" },
+                { icon: DollarSign, title: "Cost Savings", desc: "30–40% less labor and material waste", color: "from-green-500 to-emerald-500", iconBg: "bg-green-500/20", textColor: "text-green-400" },
+                { icon: Shield, title: "Strength", desc: "Monolithic structure with fewer joints", color: "from-purple-500 to-violet-500", iconBg: "bg-purple-500/20", textColor: "text-purple-400" },
+                { icon: Layers, title: "Design Freedom", desc: "Complex curves and custom shapes easily built", color: "from-orange-500 to-amber-500", iconBg: "bg-orange-500/20", textColor: "text-orange-400" },
+                { icon: Leaf, title: "Eco-Friendly", desc: "Lower carbon footprint, less cement and water", color: "from-teal-500 to-green-500", iconBg: "bg-teal-500/20", textColor: "text-teal-400" },
+                { icon: Target, title: "Precision", desc: "±2 mm print accuracy", color: "from-red-500 to-rose-500", iconBg: "bg-red-500/20", textColor: "text-red-400" },
+                { icon: Award, title: "Durability", desc: "80–100 years lifespan", color: "from-yellow-500 to-orange-500", iconBg: "bg-yellow-500/20", textColor: "text-yellow-400" },
+                { icon: Gauge, title: "Quality", desc: "Consistent, precision-controlled results", color: "from-cyan-500 to-blue-500", iconBg: "bg-cyan-500/20", textColor: "text-cyan-400" }
+              ].map((benefit, idx) => (
+                <div 
+                  key={idx} 
+                  className="group relative overflow-hidden rounded-2xl p-6 bg-gradient-to-br from-muted/50 to-background border border-border/50 hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 animate-fade-in"
+                  style={{ animationDelay: `${idx * 0.1}s` }}
+                >
+                  <div className={`absolute inset-0 bg-gradient-to-br ${benefit.color} opacity-0 group-hover:opacity-10 transition-opacity duration-500`} />
+                  <div className="relative z-10">
+                    <div className={`${benefit.iconBg} w-14 h-14 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300`}>
+                      <benefit.icon className={`w-7 h-7 ${benefit.textColor}`} />
+                    </div>
+                    <h4 className="text-lg font-bold mb-2 text-foreground group-hover:text-primary transition-colors">{benefit.title}</h4>
+                    <p className="text-sm text-foreground/70 leading-relaxed">{benefit.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* PHASE 2: DESIGN & 3D MODEL CREATION */}
+      <section className="py-20 bg-gradient-to-b from-accent/5 via-background to-primary/5">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12 animate-fade-in">
+            <div className="inline-block px-6 py-2 bg-primary/10 rounded-full mb-4">
+              <span className="text-primary font-bold">PHASE 2</span>
+            </div>
+            <h3 className="text-4xl md:text-5xl font-bold mb-4">
+              🧩 Design & <span className="text-red-600">3D Model Creation</span>
+            </h3>
+          </div>
+
+          <div className="grid lg:grid-cols-2 gap-8 mb-8">
+            <div className="bg-gradient-to-br from-blue-500/10 via-background to-cyan-500/10 border border-blue-500/20 rounded-3xl p-8 hover:shadow-2xl transition-all duration-500 animate-fade-in">
+              <div className="flex items-start gap-4 mb-4">
+                <div className="bg-blue-500/20 p-3 rounded-xl">
+                  <Brain className="w-8 h-8 text-blue-400" />
+                </div>
+                <div>
+                  <h4 className="text-2xl font-bold mb-2 text-foreground">Architectural Design</h4>
+                  <p className="text-foreground/80 leading-relaxed">
+                    Use Revit, Rhino, Blender, or AutoCAD 3D for planning floor layout, plumbing, wiring, and ventilation. Every detail is digitally optimized before printing begins.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-gradient-to-br from-purple-500/10 via-background to-violet-500/10 border border-purple-500/20 rounded-3xl p-8 hover:shadow-2xl transition-all duration-500 animate-fade-in" style={{ animationDelay: '0.1s' }}>
+              <div className="flex items-start gap-4 mb-4">
+                <div className="bg-purple-500/20 p-3 rounded-xl">
+                  <Printer className="w-8 h-8 text-purple-400" />
+                </div>
+                <div>
+                  <h4 className="text-2xl font-bold mb-2 text-foreground">3D Model Conversion</h4>
+                  <p className="text-foreground/80 leading-relaxed">
+                    Convert plans into printable formats (.stl / .gcode), define layer height and wall thickness, and test for printability with advanced simulation software.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-gradient-to-r from-amber-500/10 via-orange-500/10 to-yellow-500/10 border-l-4 border-amber-500 rounded-xl p-6 animate-fade-in" style={{ animationDelay: '0.2s' }}>
+            <div className="flex items-start gap-3">
+              <span className="text-3xl">💡</span>
+              <div>
+                <p className="font-bold text-lg mb-1">Pro Tip:</p>
+                <p className="text-foreground/80">Avoid sharp corners—curved walls print stronger and look futuristic!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* PHASE 3: SITE PREPARATION */}
+      <section className="py-20 bg-gradient-to-b from-primary/5 via-background to-accent/5 relative overflow-hidden">
+        <div className="absolute inset-0 opacity-5">
+          <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]" />
+        </div>
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="text-center mb-12 animate-fade-in">
+            <div className="inline-block px-6 py-2 bg-primary/10 rounded-full mb-4">
+              <span className="text-primary font-bold">PHASE 3</span>
+            </div>
+            <h3 className="text-4xl md:text-5xl font-bold mb-4">
+              ⚙️ Site <span className="text-red-600">Preparation</span>
+            </h3>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-6">
+            {[
+              { icon: Ruler, title: "Land Leveling", desc: "GPS and laser technology ensure perfect foundation alignment", color: "from-green-500 to-emerald-500" },
+              { icon: Layers, title: "Foundation Building", desc: "Advanced curing techniques and modular grid systems", color: "from-blue-500 to-cyan-500" },
+              { icon: Building, title: "Printer Setup", desc: "Gantry, Robotic Arm, or Mobile printer types configured on-site", color: "from-purple-500 to-violet-500" }
+            ].map((item, idx) => (
+              <div 
+                key={idx}
+                className="group bg-gradient-to-br from-muted/80 to-background border border-border/50 rounded-2xl p-8 hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 animate-fade-in"
+                style={{ animationDelay: `${idx * 0.1}s` }}
+              >
+                <div className={`bg-gradient-to-br ${item.color} w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
+                  <item.icon className="w-8 h-8 text-white" />
+                </div>
+                <h4 className="text-xl font-bold mb-3 text-foreground group-hover:text-primary transition-colors">{item.title}</h4>
+                <p className="text-foreground/70 leading-relaxed">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* PHASE 4: 3D PRINTING PROCESS */}
+      <section className="py-20 bg-gradient-to-b from-accent/5 via-primary/10 to-background relative overflow-hidden">
+        <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-br from-primary/20 to-transparent rounded-full blur-3xl" />
+        <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-tr from-accent/20 to-transparent rounded-full blur-3xl" />
+        
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="text-center mb-12 animate-fade-in">
+            <div className="inline-block px-6 py-2 bg-primary/10 rounded-full mb-4">
+              <span className="text-primary font-bold">PHASE 4</span>
+            </div>
+            <h3 className="text-4xl md:text-5xl font-bold mb-4">
+              🧱 3D Printing <span className="text-red-600">Process</span>
+            </h3>
+          </div>
+
+          <div className="max-w-4xl mx-auto space-y-6 mb-8">
+            {[
+              { icon: Droplet, title: "Prepare Special Concrete Mix", desc: "Cement, fly ash, and high-performance admixtures for optimal strength", step: "01" },
+              { icon: FileCheck, title: "Load Design & Calibrate", desc: "Digital blueprint loaded into printer with precision calibration", step: "02" },
+              { icon: Layers, title: "Layer-by-Layer Printing", desc: "Print with embedded conduits for electrical and plumbing systems", step: "03" },
+              { icon: Camera, title: "Real-Time Monitoring", desc: "Sensors and drones provide continuous quality oversight", step: "04" }
+            ].map((step, idx) => (
+              <div 
+                key={idx}
+                className="group flex items-start gap-6 bg-gradient-to-r from-muted/50 to-background border border-border/50 rounded-2xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-500 hover:-translate-x-2 animate-fade-in"
+                style={{ animationDelay: `${idx * 0.1}s` }}
+              >
+                <div className="flex-shrink-0">
+                  <div className="text-4xl font-bold text-primary/30 mb-2">{step.step}</div>
+                  <div className="bg-primary/10 w-14 h-14 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                    <step.icon className="w-7 h-7 text-primary" />
+                  </div>
+                </div>
+                <div>
+                  <h4 className="text-xl font-bold mb-2 text-foreground group-hover:text-primary transition-colors">{step.title}</h4>
+                  <p className="text-foreground/70 leading-relaxed">{step.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="text-center bg-gradient-to-r from-primary/20 via-accent/20 to-primary/20 border border-primary/30 rounded-2xl p-6 animate-fade-in" style={{ animationDelay: '0.4s' }}>
+            <p className="text-xl font-bold text-foreground">
+              ⏱ <span className="text-red-600">1,000–1,500 sq. ft</span> printed in <span className="text-red-600">48–72 hours</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* PHASE 5: POST-PRINT FINISHING */}
+      <section className="py-20 bg-gradient-to-b from-background via-accent/5 to-primary/5">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12 animate-fade-in">
+            <div className="inline-block px-6 py-2 bg-primary/10 rounded-full mb-4">
+              <span className="text-primary font-bold">PHASE 5</span>
+            </div>
+            <h3 className="text-4xl md:text-5xl font-bold mb-4">
+              🏠 Post-Print <span className="text-red-600">Finishing</span>
+            </h3>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              { 
+                icon: Home, 
+                title: "Roof Installation", 
+                desc: "Precast or printed roof panels with integrated insulation and waterproofing systems",
+                image: "🏗️",
+                color: "from-blue-500/20 to-cyan-500/20"
+              },
+              { 
+                icon: Droplet, 
+                title: "Electrical & Plumbing", 
+                desc: "Embedded conduits allow for minimal cutting. Quick installation of water and power systems",
+                image: "⚡",
+                color: "from-yellow-500/20 to-orange-500/20"
+              },
+              { 
+                icon: Layers, 
+                title: "Finishing Works", 
+                desc: "Organic textures, polished concrete, vibrant eco-paints, and sustainable interior finishes",
+                image: "🎨",
+                color: "from-purple-500/20 to-violet-500/20"
+              }
+            ].map((item, idx) => (
+              <div 
+                key={idx}
+                className={`group bg-gradient-to-br ${item.color} backdrop-blur-sm border border-border/50 rounded-3xl p-8 hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 animate-fade-in`}
+                style={{ animationDelay: `${idx * 0.1}s` }}
+              >
+                <div className="text-6xl mb-6 text-center group-hover:scale-110 transition-transform duration-300">{item.image}</div>
+                <div className="bg-background/50 w-14 h-14 rounded-xl flex items-center justify-center mx-auto mb-6">
+                  <item.icon className="w-7 h-7 text-primary" />
+                </div>
+                <h4 className="text-xl font-bold mb-3 text-center text-foreground group-hover:text-primary transition-colors">{item.title}</h4>
+                <p className="text-foreground/70 text-center leading-relaxed">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* PHASE 6: SMART & SUSTAINABLE INTEGRATION */}
+      <section className="py-20 bg-gradient-to-b from-primary/5 via-background to-accent/5 relative overflow-hidden">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_30%,rgba(34,197,94,0.15),transparent_40%),radial-gradient(circle_at_80%_70%,rgba(59,130,246,0.15),transparent_40%)]" />
+        
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="text-center mb-12 animate-fade-in">
+            <div className="inline-block px-6 py-2 bg-primary/10 rounded-full mb-4">
+              <span className="text-primary font-bold">PHASE 6</span>
+            </div>
+            <h3 className="text-4xl md:text-5xl font-bold mb-4">
+              🌿 Smart & <span className="text-red-600">Sustainable Integration</span>
+            </h3>
+            <p className="text-xl text-foreground/70 max-w-3xl mx-auto">Future-ready homes with intelligent systems and eco-friendly solutions</p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+            {[
+              { icon: Wifi, title: "IoT Lighting", desc: "Smart automated lighting control", color: "from-blue-500 to-cyan-500" },
+              { icon: Shield, title: "Security", desc: "AI-powered surveillance systems", color: "from-purple-500 to-violet-500" },
+              { icon: Activity, title: "EMS", desc: "Energy management system", color: "from-green-500 to-emerald-500" },
+              { icon: Camera, title: "AI Cameras", desc: "Intelligent monitoring & analytics", color: "from-red-500 to-rose-500" },
+              { icon: Sun, title: "Solar Panels", desc: "Renewable energy generation", color: "from-yellow-500 to-orange-500" },
+              { icon: Droplet, title: "Rainwater", desc: "Harvesting & filtration system", color: "from-cyan-500 to-blue-500" },
+              { icon: Database, title: "Hybrid Inverter", desc: "Smart power management", color: "from-indigo-500 to-purple-500" },
+              { icon: Wind, title: "Vertical Garden", desc: "Living walls & air purification", color: "from-teal-500 to-green-500" }
+            ].map((feature, idx) => (
+              <div 
+                key={idx}
+                className="group bg-gradient-to-br from-muted/50 to-background border border-border/50 rounded-2xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-fade-in"
+                style={{ animationDelay: `${idx * 0.08}s` }}
+              >
+                <div className={`bg-gradient-to-br ${feature.color} w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg`}>
+                  <feature.icon className="w-6 h-6 text-white" />
+                </div>
+                <h4 className="text-lg font-bold mb-2 text-foreground group-hover:text-primary transition-colors">{feature.title}</h4>
+                <p className="text-sm text-foreground/70">{feature.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* PHASE 7: QUALITY CONTROL & COMPLETION */}
+      <section className="py-20 bg-gradient-to-b from-accent/5 via-primary/10 to-background">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12 animate-fade-in">
+            <div className="inline-block px-6 py-2 bg-primary/10 rounded-full mb-4">
+              <span className="text-primary font-bold">PHASE 7</span>
+            </div>
+            <h3 className="text-4xl md:text-5xl font-bold mb-4">
+              ✅ Quality Control & <span className="text-red-600">Completion</span>
+            </h3>
+            <p className="text-xl text-foreground/70 max-w-3xl mx-auto">Final testing, certification, and digital twin creation</p>
+          </div>
+
+          <div className="max-w-5xl mx-auto">
+            <div className="grid md:grid-cols-3 gap-6 mb-12">
+              {[
+                { icon: Shield, title: "Strength Testing", desc: "Wall strength tests, load-bearing verification, and structural integrity analysis" },
+                { icon: Droplet, title: "Waterproofing", desc: "Complete sealing and moisture protection for long-term durability" },
+                { icon: ThermometerSun, title: "Energy Certification", desc: "Green building certification and energy efficiency ratings" }
+              ].map((test, idx) => (
+                <div 
+                  key={idx}
+                  className="bg-gradient-to-br from-green-500/10 via-background to-emerald-500/10 border border-green-500/20 rounded-2xl p-8 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 animate-fade-in"
+                  style={{ animationDelay: `${idx * 0.1}s` }}
+                >
+                  <div className="bg-green-500/20 w-14 h-14 rounded-xl flex items-center justify-center mb-6 mx-auto">
+                    <test.icon className="w-7 h-7 text-green-400" />
+                  </div>
+                  <h4 className="text-lg font-bold mb-3 text-center text-foreground">{test.title}</h4>
+                  <p className="text-sm text-foreground/70 text-center leading-relaxed">{test.desc}</p>
+                </div>
+              ))}
+            </div>
+
+            <div className="bg-gradient-to-r from-primary/20 via-accent/20 to-primary/20 border-2 border-primary/30 rounded-3xl p-8 animate-fade-in" style={{ animationDelay: '0.3s' }}>
+              <div className="flex items-start gap-6">
+                <div className="flex-shrink-0">
+                  <div className="bg-primary/20 w-16 h-16 rounded-2xl flex items-center justify-center">
+                    <CheckCircle className="w-8 h-8 text-primary" />
+                  </div>
+                </div>
+                <div className="flex-1">
+                  <h4 className="text-2xl font-bold mb-4 text-foreground">Final Digital Twin & Cloud Monitoring</h4>
+                  <ul className="space-y-3">
+                    {[
+                      "Complete 3D scan creates a digital twin of the home",
+                      "Municipal and structural approvals finalized",
+                      "Cloud-based monitoring system activated",
+                      "Comprehensive maintenance schedule provided",
+                      "Remote diagnostics and health tracking enabled"
+                    ].map((item, idx) => (
+                      <li key={idx} className="flex items-start gap-3">
+                        <CheckCircle className="w-5 h-5 text-green-400 flex-shrink-0 mt-0.5" />
+                        <span className="text-foreground/80">{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* CTA Button */}
+          <div className="text-center mt-12 animate-fade-in" style={{ animationDelay: '0.4s' }}>
+            <Button 
+              size="lg" 
+              className="bg-gradient-to-r from-primary to-accent hover:from-accent hover:to-primary text-white px-12 py-6 text-lg rounded-full shadow-2xl hover:shadow-primary/50 transition-all duration-300 hover:scale-105"
+              onClick={() => window.location.href = '/projects'}
+            >
+              🚀 Explore Our 3D Projects
+            </Button>
           </div>
         </div>
       </section>
