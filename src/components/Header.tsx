@@ -67,7 +67,7 @@ const Header = () => {
 
           {/* Contact Button */}
           <Link to="/contact">
-            <Button className="bg-[#10b981] hover:bg-[#059669] text-white font-medium rounded-md px-6">
+            <Button className="text-white font-medium rounded-md px-6 bg-red-700 hover:bg-red-600">
               Contact Us
             </Button>
           </Link>
