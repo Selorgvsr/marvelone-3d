@@ -26,7 +26,7 @@ const Footer = () => {
           </div>
 
           {/* Company Links */}
-          <div className="bg-gray-300">
+          <div className="bg-red-500">
             <h4 className="font-semibold text-lg mb-4 text-zinc-900">Company</h4>
             <ul className="space-y-3">
               <li className="text-zinc-950"><a href="/about" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">About Us</a></li>
@@ -37,7 +37,7 @@ const Footer = () => {
           </div>
 
           {/* Legal Links */}
-          <div>
+          <div className="bg-red-500">
             <h4 className="font-semibold text-lg mb-4 text-slate-950">Legal</h4>
             <ul className="space-y-3">
               <li className="text-slate-950"><a href="/terms" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Terms and condition</a></li>
