@@ -466,9 +466,9 @@ const ThreeDPrinting = () => {
             title: "Real-Time Monitoring",
             desc: "Sensors and drones provide continuous quality oversight",
             step: "04"
-          }].map((step, idx) => <div key={idx} className="group flex items-start gap-6 bg-gradient-to-r from-muted/50 to-background border border-border/50 rounded-2xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-500 hover:-translate-x-2 animate-fade-in" style={{
+          }].map((step, idx) => <div key={idx} style={{
             animationDelay: `${idx * 0.1}s`
-          }}>
+          }} className="group flex items-start gap-6 bg-gradient-to-r from-muted/50 to-background border border-border/50 rounded-2xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-500 hover:-translate-x-2 animate-fade-in bg-red-500">
                 <div className="flex-shrink-0">
                   <div className="text-4xl font-bold text-primary/30 mb-2">{step.step}</div>
                   <div className="bg-primary/10 w-14 h-14 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
@@ -482,9 +482,9 @@ const ThreeDPrinting = () => {
               </div>)}
           </div>
 
-          <div className="text-center bg-gradient-to-r from-primary/20 via-accent/20 to-primary/20 border border-primary/30 rounded-2xl p-6 animate-fade-in" style={{
+          <div style={{
           animationDelay: '0.4s'
-        }}>
+        }} className="text-center bg-gradient-to-r from-primary/20 via-accent/20 to-primary/20 border border-primary/30 rounded-2xl p-6 animate-fade-in bg-red-400">
             <p className="text-xl font-bold text-foreground">
               ⏱ <span className="text-red-600">1,000–1,500 sq. ft</span> printed in <span className="text-red-600">48–72 hours</span>
             </p>
@@ -593,9 +593,9 @@ const ThreeDPrinting = () => {
             title: "Vertical Garden",
             desc: "Living walls & air purification",
             color: "from-teal-500 to-green-500"
-          }].map((feature, idx) => <div key={idx} className="group bg-gradient-to-br from-muted/50 to-background border border-border/50 rounded-2xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-fade-in" style={{
+          }].map((feature, idx) => <div key={idx} style={{
             animationDelay: `${idx * 0.08}s`
-          }}>
+          }} className="group bg-gradient-to-br from-muted/50 to-background border border-border/50 rounded-2xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-500 hover:-translate-y-2 animate-fade-in bg-stone-950">
                 <div className={`bg-gradient-to-br ${feature.color} w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg`}>
                   <feature.icon className="w-6 h-6 text-white" />
                 </div>
