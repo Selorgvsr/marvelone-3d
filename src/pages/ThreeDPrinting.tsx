@@ -794,7 +794,7 @@ const ThreeDPrinting = () => {
               title: "Lime-plaster Effect",
               desc: "Natural aesthetic",
               icon: Leaf
-            }].map((item, idx) => <div key={idx} className="group bg-gradient-to-br from-background/90 to-muted/40 backdrop-blur-sm border border-border/40 rounded-xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center bg-zinc-950">
+            }].map((item, idx) => <div key={idx} className="group bg-gradient-to-br from-background/90 to-muted/40 backdrop-blur-sm border border-border/40 rounded-xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center bg-emerald-300">
                   <div className="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center mb-4 mx-auto group-hover:scale-110 transition-transform">
                     <item.icon className="w-6 h-6 text-primary" />
                   </div>
@@ -832,7 +832,7 @@ const ThreeDPrinting = () => {
               features: ["Polished premium finishes", "Sophisticated color palette", "Designer accents", "High-end materials"],
               gradient: "from-purple-500 to-pink-500",
               icon: Award
-            }].map((theme, idx) => <div key={idx} className="group bg-gradient-to-br from-muted/40 to-background/90 backdrop-blur-md border border-border/30 rounded-3xl overflow-hidden hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-3">
+            }].map((theme, idx) => <div key={idx} className="group bg-gradient-to-br from-muted/40 to-background/90 backdrop-blur-md border border-border/30 rounded-3xl overflow-hidden hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 bg-emerald-500">
                   <div className="relative h-64 overflow-hidden">
                     <img src={theme.image} alt={theme.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                     <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
@@ -841,7 +841,7 @@ const ThreeDPrinting = () => {
                     </div>
                   </div>
                   
-                  <div className="p-8">
+                  <div className="p-8 bg-emerald-200">
                     <h5 className="text-2xl font-bold mb-6 text-foreground">{theme.title}</h5>
                     <ul className="space-y-3">
                       {theme.features.map((feature, fIdx) => <li key={fIdx} className="flex items-start gap-3">
@@ -886,9 +886,9 @@ const ThreeDPrinting = () => {
               icon: ThermometerSun,
               title: "Energy Certification",
               desc: "Green building certification and energy efficiency ratings"
-            }].map((test, idx) => <div key={idx} className="bg-gradient-to-br from-green-500/10 via-background to-emerald-500/10 border border-green-500/20 rounded-2xl p-8 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 animate-fade-in" style={{
+            }].map((test, idx) => <div key={idx} style={{
               animationDelay: `${idx * 0.1}s`
-            }}>
+            }} className="bg-gradient-to-br from-green-500/10 via-background to-emerald-500/10 border border-green-500/20 rounded-2xl p-8 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 animate-fade-in bg-emerald-500">
                   <div className="bg-green-500/20 w-14 h-14 rounded-xl flex items-center justify-center mb-6 mx-auto">
                     <test.icon className="w-7 h-7 text-green-400" />
                   </div>
