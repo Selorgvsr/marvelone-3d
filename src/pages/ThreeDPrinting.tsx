@@ -36,7 +36,7 @@ const ThreeDPrinting = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16 animate-fade-in">
             <h2 className="text-4xl md:text-5xl font-bold mb-4 text-emerald-500">
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-red-600">
+              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-emerald-500">
                 Printed by Robots. Perfected by Design.
               </span>
             </h2>
@@ -500,7 +500,7 @@ const ThreeDPrinting = () => {
               <span className="text-primary font-bold">PHASE 5</span>
             </div>
             <h3 className="text-4xl md:text-5xl font-bold mb-4">
-              Post-Print <span className="text-red-600">Finishing</span>
+              Post-Print <span className="text-emerald-500">Finishing</span>
             </h3>
           </div>
 
@@ -547,7 +547,7 @@ const ThreeDPrinting = () => {
               <span className="text-primary font-bold">PHASE 6</span>
             </div>
             <h3 className="text-4xl md:text-5xl font-bold mb-4">
-              Smart & <span className="text-red-600">Sustainable</span> Integration
+              Smart & <span className="text-emerald-500">Sustainable</span> Integration
             </h3>
             <p className="text-xl text-foreground/70 max-w-3xl mx-auto">Future-ready homes with intelligent systems and eco-friendly solutions</p>
           </div>
