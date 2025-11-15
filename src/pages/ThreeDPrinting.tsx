@@ -275,7 +275,7 @@ const ThreeDPrinting = () => {
                 Revolutionizing Construction
               </span>
             </h2>
-            <p className="text-2xl text-foreground/80 font-medium">The 3D Printing Advantage</p>
+            <p className="text-2xl font-medium text-slate-200">The 3D Printing Advantage</p>
           </div>
 
           {/* BENEFITS OF 3D-PRINTED HOMES */}
