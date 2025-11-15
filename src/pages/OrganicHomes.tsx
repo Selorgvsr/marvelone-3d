@@ -431,7 +431,7 @@ const OrganicHomes = () => {
       </section>
 
       {/* Experience the Organic Difference Section */}
-      <section ref={experienceAnimation.ref} className="py-20 bg-gradient-to-br from-green-100 via-emerald-100 to-teal-100 dark:from-green-950/30 dark:via-emerald-950/30 dark:to-teal-950/30">
+      <section ref={experienceAnimation.ref} className="py-20 bg-gradient-to-br from-green-100 via-emerald-100 to-teal-100 dark:from-green-950/30 dark:via-emerald-950/30 dark:to-teal-950/30 bg-gray-700">
         <div className="container mx-auto px-4">
           <div className={`text-center mb-16 transition-all duration-700 ${experienceAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
