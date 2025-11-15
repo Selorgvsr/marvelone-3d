@@ -39,7 +39,7 @@ const HighRise = () => {
       </section>
 
       {/* Cutting-Edge Construction Solutions */}
-      <section className="py-20 px-4 bg-gradient-to-b from-muted/30 to-background">
+      <section className="py-24 px-4 bg-gradient-to-b from-muted/30 to-background">
         <div className="container mx-auto max-w-7xl">
           <div className="text-center mb-12 animate-fade-in">
             <span className="font-semibold uppercase tracking-wider text-red-600">Our Expertise</span>
@@ -216,7 +216,7 @@ const HighRise = () => {
       </section>
 
       {/* Technical Profile Stats */}
-      <section className="py-16 bg-gradient-to-br from-[hsl(217,91%,15%)] to-[hsl(210,100%,12%)] text-white">
+      <section className="py-20 bg-gradient-to-br from-[hsl(217,91%,15%)] to-[hsl(210,100%,12%)] text-white">
         <div className="container mx-auto max-w-6xl px-4">
           <div className="grid md:grid-cols-4 gap-8 text-center">
             <div className="animate-fade-in">
@@ -246,7 +246,7 @@ const HighRise = () => {
       </section>
 
       {/* Building Tomorrow's Sustainable Skylines */}
-      <section className="py-20 px-4 bg-gradient-to-b from-[hsl(180,50%,97%)] to-background">
+      <section className="py-24 px-4 bg-gradient-to-b from-[hsl(180,50%,97%)] to-background">
         <div className="container mx-auto max-w-7xl">
           <div className="text-center mb-12 animate-fade-in">
             <span className="font-semibold uppercase tracking-wider text-red-600">Sustainability First</span>
@@ -488,7 +488,7 @@ const HighRise = () => {
       </section>
 
       {/* LCA Performance Excellence */}
-      <section className="py-20 px-4 bg-muted/30">
+      <section className="py-24 px-4 bg-muted/30">
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4">LCA Performance Excellence</h2>
@@ -595,7 +595,7 @@ const HighRise = () => {
       </section>
 
       {/* Sustainability Impact */}
-      <section className="py-16 bg-gradient-to-r from-primary via-secondary to-accent text-white">
+      <section className="py-20 bg-gradient-to-r from-primary via-secondary to-accent text-white">
         <div className="container mx-auto max-w-6xl px-4">
           <div className="grid md:grid-cols-4 gap-8 text-center">
             <div>
@@ -619,7 +619,7 @@ const HighRise = () => {
       </section>
 
       {/* Institutional-Grade Excellence */}
-      <section className="py-20 px-4 bg-background">
+      <section className="py-24 px-4 bg-background">
         <div className="container mx-auto max-w-7xl">
           <div className="text-center mb-12 animate-fade-in">
             <span className="font-semibold uppercase tracking-wider text-red-600">Premium Standards</span>
@@ -838,7 +838,7 @@ const HighRise = () => {
       </section>
 
       {/* Our Process */}
-      <section className="py-20 px-4 bg-gradient-to-b from-muted/30 to-background">
+      <section className="py-24 px-4 bg-gradient-to-b from-muted/30 to-background">
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4">Our Process</h2>
@@ -892,7 +892,7 @@ const HighRise = () => {
       </section>
 
       {/* Contact Section */}
-      <section className="py-20 px-4 bg-muted/20">
+      <section className="py-24 px-4 bg-muted/20">
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4">
