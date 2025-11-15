@@ -469,8 +469,8 @@ const ThreeDPrinting = () => {
             animationDelay: `${idx * 0.1}s`
           }} className="group flex items-start gap-6 bg-gradient-to-r from-muted/50 to-background border border-border/50 rounded-2xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-500 hover:-translate-x-2 animate-fade-in bg-red-500">
                 <div className="flex-shrink-0">
-                  <div className="text-4xl font-bold text-primary/30 mb-2">{step.step}</div>
-                  <div className="bg-primary/10 w-14 h-14 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                  <div className="text-4xl font-bold text-primary/30 mb-2 bg-red-300">{step.step}</div>
+                  <div className="w-14 h-14 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 bg-neutral-950">
                     <step.icon className="w-7 h-7 text-primary" />
                   </div>
                 </div>
