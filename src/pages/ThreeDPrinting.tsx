@@ -9,6 +9,11 @@ import sitePrep from "@/assets/site-preparation.jpg";
 import printingProcess from "@/assets/printing-process.jpg";
 import smartFinishing from "@/assets/smart-finishing.jpg";
 import community from "@/assets/3d-community.jpg";
+import smartInterior from "@/assets/smart-interior.jpg";
+import modularKitchen from "@/assets/modular-kitchen.jpg";
+import bedroomComfort from "@/assets/bedroom-comfort.jpg";
+import organicInterior from "@/assets/organic-interior.jpg";
+import livingRoomLuxury from "@/assets/living-room-luxury.jpg";
 const ThreeDPrinting = () => {
   return <div className="min-h-screen bg-background">
       <Header />
@@ -602,6 +607,209 @@ const ThreeDPrinting = () => {
                 <h4 className="text-lg font-bold mb-2 text-foreground group-hover:text-primary transition-colors">{feature.title}</h4>
                 <p className="text-sm text-foreground/70">{feature.desc}</p>
               </div>)}
+          </div>
+        </div>
+      </section>
+
+      {/* PHASE 6.5: 3D PRINTED INTERIOR WORKS */}
+      <section className="py-20 bg-gradient-to-b from-background via-primary/5 to-accent/5 relative overflow-hidden">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(6,182,212,0.1),transparent_50%),radial-gradient(circle_at_70%_80%,rgba(34,197,94,0.1),transparent_50%)]" />
+        
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="text-center mb-16 animate-fade-in">
+            <div className="inline-block px-6 py-2 bg-gradient-to-r from-primary/20 to-accent/20 rounded-full mb-4 backdrop-blur-sm">
+              <span className="text-primary font-bold">INTERIOR INNOVATION</span>
+            </div>
+            <h3 className="text-4xl md:text-5xl font-bold mb-6">
+              3D Printed <span className="text-emerald-500">Interior</span> Works
+            </h3>
+            <p className="text-xl text-foreground/70 max-w-3xl mx-auto leading-relaxed">
+              Revolutionary interior design with seamless 3D-printed walls, furniture, and integrated smart features
+            </p>
+          </div>
+
+          {/* A. 3D Printed Interior Walls */}
+          <div className="mb-20 animate-fade-in">
+            <div className="flex items-center gap-4 mb-8">
+              <div className="bg-gradient-to-br from-cyan-500 to-blue-500 w-12 h-12 rounded-xl flex items-center justify-center shadow-lg">
+                <Layers className="w-6 h-6 text-white" />
+              </div>
+              <h4 className="text-3xl font-bold">3D Printed Interior Walls</h4>
+            </div>
+            
+            <div className="grid md:grid-cols-2 gap-8 mb-8">
+              <div className="rounded-3xl overflow-hidden shadow-2xl border border-border/50">
+                <img src={smartInterior} alt="3D Printed Interior" className="w-full h-[400px] object-cover" />
+              </div>
+              
+              <div className="grid grid-cols-2 gap-4">
+                {[
+                  { icon: Brain, title: "Curved Organic Designs", desc: "Flowing architectural forms impossible with traditional methods" },
+                  { icon: CheckCircle, title: "Monolithic Finish", desc: "Seamless surfaces with no visible joints" },
+                  { icon: Zap, title: "Built-in Features", desc: "Integrated grooves for lights and shelving" },
+                  { icon: Activity, title: "Textured Patterns", desc: "Custom surface finishes printed directly" }
+                ].map((item, idx) => (
+                  <div key={idx} className="group bg-gradient-to-br from-background/80 to-muted/50 backdrop-blur-sm border border-border/50 rounded-2xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                    <div className="bg-gradient-to-br from-primary/10 to-accent/10 w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                      <item.icon className="w-6 h-6 text-primary" />
+                    </div>
+                    <h5 className="font-bold mb-2 text-foreground">{item.title}</h5>
+                    <p className="text-sm text-foreground/70">{item.desc}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          {/* B. 3D Printed Furniture Elements */}
+          <div className="mb-20 animate-fade-in">
+            <div className="flex items-center gap-4 mb-8">
+              <div className="bg-gradient-to-br from-purple-500 to-violet-500 w-12 h-12 rounded-xl flex items-center justify-center shadow-lg">
+                <Home className="w-6 h-6 text-white" />
+              </div>
+              <h4 className="text-3xl font-bold">3D Printed Furniture Elements</h4>
+            </div>
+            
+            <div className="grid md:grid-cols-3 gap-6">
+              {[
+                { image: modularKitchen, title: "Modular Kitchen Frames", desc: "Custom printed cabinetry structures", icon: Target },
+                { image: bedroomComfort, title: "Feature Walls", desc: "Integrated bedroom design elements", icon: Shield },
+                { image: organicInterior, title: "Built-in Seating", desc: "Organic sitting areas and niches", icon: Database }
+              ].map((item, idx) => (
+                <div key={idx} className="group bg-gradient-to-br from-muted/60 to-background/80 backdrop-blur-sm border border-border/50 rounded-2xl overflow-hidden hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+                  <div className="h-48 overflow-hidden">
+                    <img src={item.image} alt={item.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+                  </div>
+                  <div className="p-6">
+                    <div className="bg-gradient-to-br from-primary/10 to-accent/10 w-12 h-12 rounded-xl flex items-center justify-center mb-4">
+                      <item.icon className="w-6 h-6 text-primary" />
+                    </div>
+                    <h5 className="text-xl font-bold mb-2 text-foreground">{item.title}</h5>
+                    <p className="text-foreground/70">{item.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* C. Integrated Lighting and Smart Interiors */}
+          <div className="mb-20 animate-fade-in">
+            <div className="flex items-center gap-4 mb-8">
+              <div className="bg-gradient-to-br from-yellow-500 to-orange-500 w-12 h-12 rounded-xl flex items-center justify-center shadow-lg">
+                <Sun className="w-6 h-6 text-white" />
+              </div>
+              <h4 className="text-3xl font-bold">Integrated Lighting & Smart Interiors</h4>
+            </div>
+            
+            <div className="grid md:grid-cols-4 gap-6">
+              {[
+                { icon: Zap, title: "LED in Grooves", desc: "Lighting embedded in printed channels", gradient: "from-yellow-500 to-amber-500" },
+                { icon: Sun, title: "Ambient Lighting", desc: "In-wall soft illumination systems", gradient: "from-orange-500 to-red-500" },
+                { icon: Wifi, title: "Motion Control", desc: "Smart sensors for automated lighting", gradient: "from-blue-500 to-cyan-500" },
+                { icon: Activity, title: "Strip Lighting", desc: "Concealed LED strip integration", gradient: "from-purple-500 to-pink-500" }
+              ].map((item, idx) => (
+                <div key={idx} className="group bg-gradient-to-br from-muted/50 to-background backdrop-blur-sm border border-border/30 rounded-2xl p-8 hover:border-primary/50 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 text-center">
+                  <div className={`bg-gradient-to-br ${item.gradient} w-16 h-16 rounded-2xl flex items-center justify-center mb-6 mx-auto group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg`}>
+                    <item.icon className="w-8 h-8 text-white" />
+                  </div>
+                  <h5 className="text-lg font-bold mb-3 text-foreground">{item.title}</h5>
+                  <p className="text-sm text-foreground/70 leading-relaxed">{item.desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* D. Interior Surface Finishes */}
+          <div className="mb-20 animate-fade-in">
+            <div className="flex items-center gap-4 mb-8">
+              <div className="bg-gradient-to-br from-green-500 to-emerald-500 w-12 h-12 rounded-xl flex items-center justify-center shadow-lg">
+                <Gauge className="w-6 h-6 text-white" />
+              </div>
+              <h4 className="text-3xl font-bold">Interior Surface Finishes</h4>
+            </div>
+            
+            <div className="grid md:grid-cols-5 gap-4">
+              {[
+                { title: "Polished Concrete", desc: "Smooth modern finish", icon: Award },
+                { title: "Texture Prints", desc: "Custom surface patterns", icon: Layers },
+                { title: "Matte Mineral", desc: "Premium coating", icon: Shield },
+                { title: "Micro-topping", desc: "Ultra-smooth finish", icon: CheckCircle },
+                { title: "Lime-plaster Effect", desc: "Natural aesthetic", icon: Leaf }
+              ].map((item, idx) => (
+                <div key={idx} className="group bg-gradient-to-br from-background/90 to-muted/40 backdrop-blur-sm border border-border/40 rounded-xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
+                  <div className="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center mb-4 mx-auto group-hover:scale-110 transition-transform">
+                    <item.icon className="w-6 h-6 text-primary" />
+                  </div>
+                  <h5 className="font-bold mb-2 text-sm text-foreground">{item.title}</h5>
+                  <p className="text-xs text-foreground/60">{item.desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* E. Customizable Interior Themes */}
+          <div className="mb-12 animate-fade-in">
+            <div className="flex items-center gap-4 mb-8">
+              <div className="bg-gradient-to-br from-pink-500 to-rose-500 w-12 h-12 rounded-xl flex items-center justify-center shadow-lg">
+                <Brain className="w-6 h-6 text-white" />
+              </div>
+              <h4 className="text-3xl font-bold">Customizable Interior Themes</h4>
+            </div>
+            
+            <div className="grid md:grid-cols-3 gap-8">
+              {[
+                {
+                  title: "Futuristic Minimal",
+                  image: smartInterior,
+                  features: ["Smooth white curved surfaces", "Concealed lighting systems", "Minimalist aesthetics", "High-tech integration"],
+                  gradient: "from-blue-500 to-cyan-500",
+                  icon: Zap
+                },
+                {
+                  title: "Earthy Natural",
+                  image: organicInterior,
+                  features: ["Warm organic textures", "Natural material tones", "Biophilic design", "Sustainable finishes"],
+                  gradient: "from-green-500 to-emerald-500",
+                  icon: Leaf
+                },
+                {
+                  title: "Luxury Modern",
+                  image: livingRoomLuxury,
+                  features: ["Polished premium finishes", "Sophisticated color palette", "Designer accents", "High-end materials"],
+                  gradient: "from-purple-500 to-pink-500",
+                  icon: Award
+                }
+              ].map((theme, idx) => (
+                <div key={idx} className="group bg-gradient-to-br from-muted/40 to-background/90 backdrop-blur-md border border-border/30 rounded-3xl overflow-hidden hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-3">
+                  <div className="relative h-64 overflow-hidden">
+                    <img src={theme.image} alt={theme.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
+                    <div className={`absolute top-4 right-4 bg-gradient-to-br ${theme.gradient} w-14 h-14 rounded-2xl flex items-center justify-center shadow-xl group-hover:rotate-12 transition-transform duration-300`}>
+                      <theme.icon className="w-7 h-7 text-white" />
+                    </div>
+                  </div>
+                  
+                  <div className="p-8">
+                    <h5 className="text-2xl font-bold mb-6 text-foreground">{theme.title}</h5>
+                    <ul className="space-y-3">
+                      {theme.features.map((feature, fIdx) => (
+                        <li key={fIdx} className="flex items-start gap-3">
+                          <CheckCircle className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
+                          <span className="text-foreground/80">{feature}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Call to Action */}
+          <div className="text-center animate-fade-in">
+            <Button size="lg" className="bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 text-white px-8 py-6 text-lg rounded-full shadow-2xl hover:shadow-primary/50 transition-all duration-300 hover:scale-105">
+              Explore Our 3D Interior Designs →
+            </Button>
           </div>
         </div>
       </section>
