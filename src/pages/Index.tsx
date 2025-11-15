@@ -82,7 +82,7 @@ const Index = () => {
             
             {/* Main Heading with Gradient */}
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 animate-slide-up">
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-red-600">
+              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-emerald-500">
                 Our Core Services
               </span>
             </h2>
@@ -90,7 +90,7 @@ const Index = () => {
             {/* Subtitle with Enhanced Styling */}
             <p className="text-muted-foreground text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
               Comprehensive solutions for all your architectural and construction needs, 
-              <span className="font-semibold text-red-600"> crafted with precision and innovation</span>
+              <span className="font-semibold text-emerald-500"> crafted with precision and innovation</span>
             </p>
             
             {/* Bottom Accent */}
