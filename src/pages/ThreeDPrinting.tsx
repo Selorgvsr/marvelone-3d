@@ -86,14 +86,10 @@ const ThreeDPrinting = () => {
       </section>
 
       {/* Section 2: Site Preparation */}
-      <section className="py-20 bg-gradient-to-b from-primary/5 to-background">
-        
-      </section>
+      
 
       {/* Section 3: 3D Printing */}
-      <section className="py-20 bg-gradient-to-b from-background to-primary/5">
-        
-      </section>
+      
 
       {/* Section 4: Finishing Touches */}
       <section className="py-20 bg-gradient-to-b from-primary/5 to-background">
