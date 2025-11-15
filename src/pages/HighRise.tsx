@@ -854,7 +854,7 @@ const HighRise = () => {
                   <span className="text-2xl font-bold text-white">1</span>
                 </div>
                 <h3 className="font-bold mb-2 text-slate-50">Strategic Planning</h3>
-                
+                <p className="text-slate-300 text-sm">Comprehensive site analysis, feasibility studies, and stakeholder alignment to establish project vision and objectives.</p>
               </CardContent>
             </Card>
 
@@ -864,7 +864,7 @@ const HighRise = () => {
                   <span className="text-2xl font-bold text-white">2</span>
                 </div>
                 <h3 className="font-bold mb-2 text-zinc-50">Engineering Design</h3>
-                
+                <p className="text-slate-300 text-sm">Advanced BIM modeling, structural optimization, and integrated MEP design ensuring maximum efficiency and safety compliance.</p>
               </CardContent>
             </Card>
 
@@ -874,7 +874,7 @@ const HighRise = () => {
                   <span className="text-2xl font-bold text-white">3</span>
                 </div>
                 <h3 className="font-bold mb-2 text-zinc-50">Smart Construction</h3>
-                
+                <p className="text-slate-300 text-sm">IoT-enabled execution with real-time monitoring, automated quality control, and sustainable construction practices throughout the build phase.</p>
               </CardContent>
             </Card>
 
@@ -884,7 +884,7 @@ const HighRise = () => {
                   <span className="text-2xl font-bold text-white">4</span>
                 </div>
                 <h3 className="font-bold mb-2 text-zinc-50">Delivery & Support</h3>
-                
+                <p className="text-slate-300 text-sm">Seamless handover with comprehensive documentation, training programs, and ongoing maintenance support for long-term operational excellence.</p>
               </CardContent>
             </Card>
           </div>
