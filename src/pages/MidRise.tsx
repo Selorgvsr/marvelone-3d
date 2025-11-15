@@ -168,7 +168,7 @@ const MidRise = () => {
             icon: "⚡"
           }].map((item, idx) => <Card key={idx} style={{
             animationDelay: `${idx * 0.1}s`
-          }} className="p-6 hover-scale animate-fade-in bg-gradient-to-br from-card to-muted/30 bg-red-500">
+          }} className="p-6 hover-scale animate-fade-in bg-gradient-to-br from-card to-muted/30 bg-emerald-300">
                 <div className="text-4xl mb-4">{item.icon}</div>
                 <h3 className="text-xl font-bold mb-3 text-foreground">{item.title}</h3>
                 <p className="text-muted-foreground">{item.desc}</p>
