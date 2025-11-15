@@ -959,10 +959,10 @@ const ThreeDPrinting = () => {
             }].map((stage, idx) => <div key={idx} className="relative animate-fade-in" style={{
               animationDelay: `${idx * 0.1}s`
             }}>
-                  <div className="bg-gradient-to-br from-primary/20 to-primary/5 border border-primary/30 rounded-2xl p-8 h-full hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                  <div className="bg-gradient-to-br from-primary/20 to-primary/5 border border-primary/30 rounded-2xl p-8 h-full hover:shadow-xl transition-all duration-300 hover:-translate-y-2 bg-gray-950">
                     <div className="text-6xl font-bold text-primary/30 mb-4">{stage.num}</div>
                     <h3 className="text-2xl font-bold mb-3 text-zinc-50">{stage.title}</h3>
-                    <p className="text-neutral-950">{stage.desc}</p>
+                    <p className="text-emerald-400">{stage.desc}</p>
                   </div>
                   {idx < 3 && <div className="hidden lg:block absolute top-1/2 -right-4 w-8 h-0.5 bg-primary/30" />}
                 </div>)}
