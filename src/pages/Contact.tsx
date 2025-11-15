@@ -230,7 +230,7 @@ const Contact = () => {
         </div>
       </section>
 
-      <Footer />
+      <Footer className="bg-emerald-500" />
     </div>;
 };
 export default Contact;
