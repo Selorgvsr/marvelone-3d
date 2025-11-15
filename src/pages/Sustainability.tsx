@@ -85,7 +85,7 @@ const Sustainability = () => {
       </section>
 
       {/* Energy Efficiency */}
-      <section ref={section2.ref} className="py-20 bg-muted/30">
+      <section ref={section2.ref} className="py-20 bg-lime-200">
         <div className="container mx-auto px-4">
           <div className={`grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${section2.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <div className="order-2 md:order-1 relative">
@@ -169,7 +169,7 @@ const Sustainability = () => {
       </section>
 
       {/* Sustainable Materials */}
-      <section ref={section4.ref} className="py-20 bg-muted/30">
+      <section ref={section4.ref} className="py-20 bg-lime-200">
         <div className="container mx-auto px-4">
           <div className={`grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${section4.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <div className="order-2 md:order-1 relative">
@@ -255,7 +255,7 @@ const Sustainability = () => {
       </section>
 
       {/* Social & Health Impact */}
-      <section ref={section6.ref} className="py-20 bg-muted/30">
+      <section ref={section6.ref} className="py-20 bg-lime-200">
         <div className="container mx-auto px-4">
           <div className={`grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${section6.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <div className="order-2 md:order-1 relative">
