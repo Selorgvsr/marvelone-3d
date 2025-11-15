@@ -619,7 +619,7 @@ const HighRise = () => {
       </section>
 
       {/* Institutional-Grade Excellence */}
-      <section className="py-24 px-4 bg-background">
+      <section className="py-16 px-4 bg-background">
         <div className="container mx-auto max-w-7xl">
           <div className="text-center mb-12 animate-fade-in">
             <span className="font-semibold uppercase tracking-wider text-red-600">Premium Standards</span>
@@ -713,7 +713,7 @@ const HighRise = () => {
                   </div>
                 </div>
                 <p className="text-muted-foreground mb-6 leading-relaxed">
-                  Deploying PMI-certified project managers with decades of high-rise experience. Our integrated project delivery method combines real-time tracking, stakeholder communication, budget optimization, and milestone                                          
+                  Deploying PMI-certified project managers with decades of high-rise experience. Our integrated project delivery method combines real-time tracking, stakeholder communication, budget optimization, and milestone management.
                 </p>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
@@ -747,7 +747,7 @@ const HighRise = () => {
                   </div>
                 </div>
                 <p className="text-muted-foreground mb-6 leading-relaxed">
-                  Embedding IoT sensors, smart building systems, and automation throughout construction and operation.                                  
+                  Embedding IoT sensors, smart building systems, and automation throughout construction and operation to create intelligent, responsive high-rise buildings.
                 </p>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
@@ -815,7 +815,7 @@ const HighRise = () => {
                   </div>
                 </div>
                 <p className="text-muted-foreground mb-6 leading-relaxed">
-                  Maintaining AAA financial ratings with transparent budget management, cost optimization strategies, and value engineering.                                  
+                  Maintaining AAA financial ratings with transparent budget management, cost optimization strategies, and value engineering that ensures maximum return on investment.
                 </p>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-2">
@@ -838,7 +838,7 @@ const HighRise = () => {
       </section>
 
       {/* Our Process */}
-      <section className="py-24 px-4 bg-gradient-to-b from-muted/30 to-background">
+      <section className="py-16 px-4 bg-gradient-to-b from-muted/30 to-background">
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4">Our Process</h2>
