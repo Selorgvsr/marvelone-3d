@@ -71,7 +71,7 @@ const Index = () => {
         <div className="absolute top-20 right-20 w-72 h-72 bg-primary/10 rounded-full blur-3xl" />
         <div className="absolute bottom-20 left-20 w-96 h-96 bg-accent/10 rounded-full blur-3xl" />
         
-        <div className="container mx-auto px-4 relative z-10">
+        <div className="container mx-auto px-4 relative z-10 bg-slate-600">
           <div className="text-center mb-20 animate-fade-in">
             {/* Top Decorative Line */}
             <div className="flex items-center justify-center gap-3 mb-6">
