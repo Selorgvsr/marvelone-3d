@@ -90,7 +90,7 @@ const Residential = () => {
       </section>
 
       {/* Sustainable & Eco-Friendly Homes */}
-      <section className="py-24 bg-gradient-to-br from-accent/5 via-background to-accent/5">
+      <section className="py-24 bg-gradient-to-br from-accent/5 via-background to-accent/5 bg-slate-900">
         <div className="container mx-auto px-4 text-red-600">
           <div className="text-center mb-16 animate-fade-in">
             <div className="flex items-center justify-center gap-3 mb-6">
