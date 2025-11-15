@@ -11,11 +11,11 @@ const Footer = () => {
           <div>
             <div className="flex items-center gap-3 mb-4 bg-emerald-500">
               <img src={logo} alt="Marvelone3D Logo" className="h-20 w-auto" />
-              <div className="flex flex-col">
+              <div className="flex items-baseline gap-1">
                 <span className="text-2xl font-bold tracking-tight text-zinc-950">
                   MARVELONE
                 </span>
-                <span className="text-lg font-semibold tracking-wider text-red-600">
+                <span className="text-2xl font-bold tracking-wider text-red-600">
                   3D
                 </span>
               </div>
