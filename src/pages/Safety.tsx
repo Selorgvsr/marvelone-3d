@@ -30,7 +30,7 @@ const Safety = () => {
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
             Safety in Construction
           </h1>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-red-600">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-emerald-500">
             Built to Protect, Engineered to Endure
           </h2>
           
@@ -45,7 +45,7 @@ const Safety = () => {
               <p className="text-primary text-sm font-semibold">FIRE SAFETY</p>
             </div>
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
-              <span className="text-red-600">Advanced Fire Protection</span>
+              <span className="text-emerald-500">Advanced Fire Protection</span>
             </h2>
             <p className="text-muted-foreground text-lg max-w-3xl mx-auto leading-relaxed">
               Our state-of-the-art fire protection systems combine AI-driven monitoring with intelligent suppression technologies to prevent and control hazards effectively. With smart sensors, flame-resistant materials, and automated response mechanisms, we ensure maximum safety across all building zones. These advanced systems are designed to protect people, assets, and infrastructure 24/7.
@@ -217,7 +217,7 @@ const Safety = () => {
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
             <span className="text-white">Let's Secure Your</span><br />
-            <span className="text-red-600">Construction Future</span>
+            <span className="text-emerald-500">Construction Future</span>
           </h2>
           <p className="text-primary-foreground/80 text-lg max-w-3xl mx-auto mb-10 leading-relaxed">
             Safety is not just our priority — it's our promise. Partner with our team of safety engineers and technology experts to ensure your next project sets new industry standards for resilience and reliability. Let's build the future of construction where innovation meets protection, and every structure stands as a symbol of security.
