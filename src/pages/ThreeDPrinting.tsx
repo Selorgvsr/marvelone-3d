@@ -344,12 +344,12 @@ const ThreeDPrinting = () => {
               animationDelay: `${idx * 0.1}s`
             }}>
                   <div className={`absolute inset-0 bg-gradient-to-br ${benefit.color} opacity-0 group-hover:opacity-10 transition-opacity duration-500`} />
-                  <div className="relative z-10 bg-zinc-950">
+                  <div className="relative z-10 bg-gray-950">
                     <div className={`${benefit.iconBg} w-14 h-14 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300`}>
                       <benefit.icon className={`w-7 h-7 ${benefit.textColor}`} />
                     </div>
                     <h4 className="text-lg font-bold mb-2 transition-colors text-slate-50">{benefit.title}</h4>
-                    <p className="text-sm leading-relaxed text-slate-50">{benefit.desc}</p>
+                    <p className="text-sm leading-relaxed text-slate-500">{benefit.desc}</p>
                   </div>
                 </div>)}
             </div>
@@ -358,7 +358,7 @@ const ThreeDPrinting = () => {
       </section>
 
       {/* PHASE 2: DESIGN & 3D MODEL CREATION */}
-      <section className="py-20 bg-gradient-to-b from-accent/5 via-background to-primary/5">
+      <section className="py-20 bg-gradient-to-b from-accent/5 via-background to-primary/5 bg-slate-400">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12 animate-fade-in">
             
