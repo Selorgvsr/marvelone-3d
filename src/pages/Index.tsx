@@ -118,7 +118,7 @@ const Index = () => {
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
               Featured Projects
             </h2>
-            <p className="text-muted-foreground max-w-2xl mx-auto">
+            <p className="max-w-2xl mx-auto text-slate-300">
               Showcasing our excellence in delivering transformative spaces
             </p>
           </div>
