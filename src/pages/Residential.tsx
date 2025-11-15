@@ -28,7 +28,7 @@ const Residential = () => {
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
             Engineering Dream Homes
           </h1>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-red-600">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-emerald-500">
             For Modern Living
           </h2>
           
@@ -45,7 +45,7 @@ const Residential = () => {
               <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-primary to-primary rounded-full" />
             </div>
             <h2 className="text-4xl md:text-5xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-red-600">
+              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-emerald-500">
                 Elegant Residential Living Spaces
               </span>
             </h2>
@@ -99,7 +99,7 @@ const Residential = () => {
               <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-accent to-accent rounded-full" />
             </div>
             <h2 className="text-4xl md:text-5xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-accent via-primary to-accent bg-clip-text text-red-600">
+              <span className="bg-gradient-to-r from-accent via-primary to-accent bg-clip-text text-emerald-500">
                 Sustainable & Eco-Friendly Homes
               </span>
             </h2>
@@ -156,7 +156,7 @@ const Residential = () => {
               <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-primary to-primary rounded-full" />
             </div>
             <h2 className="text-4xl md:text-5xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-red-600">
+              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-emerald-500">
                 Modern Architecture & Interior Design
               </span>
             </h2>
@@ -213,7 +213,7 @@ const Residential = () => {
               <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-primary to-primary rounded-full" />
             </div>
             <h2 className="text-4xl md:text-5xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-red-600">
+              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-emerald-500">
                 Smart Living Solutions
               </span>
             </h2>
@@ -273,7 +273,7 @@ const Residential = () => {
               <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-accent to-accent rounded-full" />
             </div>
             <h2 className="text-4xl md:text-5xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-accent via-primary to-accent bg-clip-text text-red-600">
+              <span className="bg-gradient-to-r from-accent via-primary to-accent bg-clip-text text-emerald-500">
                 Traditional Construction Excellence
               </span>
             </h2>
@@ -539,7 +539,7 @@ const Residential = () => {
               <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-accent to-accent rounded-full" />
             </div>
             <h2 className="text-4xl md:text-5xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-accent via-primary to-accent bg-clip-text text-red-600">
+              <span className="bg-gradient-to-r from-accent via-primary to-accent bg-clip-text text-emerald-500">
                 Happy Families, Beautiful Homes
               </span>
             </h2>
