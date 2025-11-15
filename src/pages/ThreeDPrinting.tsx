@@ -36,6 +36,74 @@ const ThreeDPrinting = () => {
         </div>
       </section>
 
+      {/* What We Do Section */}
+      <section className="relative py-24 overflow-hidden bg-gradient-to-br from-slate-900 via-teal-900 to-purple-900">
+        {/* Glowing background effects */}
+        <div className="absolute inset-0 opacity-30">
+          <div className="absolute top-20 left-10 w-96 h-96 bg-primary/30 rounded-full blur-3xl animate-pulse"></div>
+          <div className="absolute bottom-20 right-10 w-96 h-96 bg-accent/30 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }}></div>
+        </div>
+
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="text-center mb-16">
+            <h2 className="text-5xl md:text-6xl font-bold text-white mb-4 animate-fade-in">
+              What We Do in <span className="bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 bg-clip-text text-transparent">3D Printed Home Construction</span>
+            </h2>
+            <div className="w-32 h-1 bg-gradient-to-r from-emerald-400 to-cyan-400 mx-auto rounded-full mt-6"></div>
+          </div>
+
+          <div className="max-w-6xl mx-auto space-y-8">
+            {[
+              { text: "We build next-generation homes using advanced robotic 3D printing technology", highlight: "next-generation", icon: Printer },
+              { text: "We reduce construction time by up to 70% through automated layer-by-layer printing", highlight: "70%", icon: Clock },
+              { text: "We design and print curved, seamless, and highly durable wall structures", highlight: "durable", icon: Building },
+              { text: "We use eco-efficient materials that reduce waste and carbon footprint", highlight: "eco-efficient", icon: Leaf },
+              { text: "We integrate smart electrical and plumbing pathways inside printed walls", highlight: "smart", icon: Zap },
+              { text: "We create ultra-precise structures with ±2 mm accuracy", highlight: "±2 mm accuracy", icon: Ruler },
+              { text: "We deliver stronger, safer, and long-lasting monolithic buildings", highlight: "stronger, safer", icon: Shield },
+              { text: "We provide futuristic interior designs with printed textures and built-in elements", highlight: "futuristic", icon: Home },
+              { text: "We combine smart-home automation to create fully future-ready living spaces", highlight: "future-ready", icon: Brain },
+              { text: "We turn digital architectural models into real homes faster, cleaner, and more efficiently", highlight: "faster, cleaner", icon: Target }
+            ].map((item, idx) => (
+              <div 
+                key={idx} 
+                className="flex items-start gap-6 p-6 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 hover:border-emerald-400/50 transition-all duration-500 hover:scale-[1.02] animate-fade-in group"
+                style={{ animationDelay: `${idx * 0.1}s` }}
+              >
+                <div className="flex-shrink-0 w-14 h-14 rounded-full bg-gradient-to-br from-emerald-400 to-cyan-400 flex items-center justify-center shadow-lg shadow-emerald-500/50 group-hover:shadow-emerald-400/70 transition-shadow">
+                  <item.icon className="w-7 h-7 text-white" />
+                </div>
+                <p className="text-xl md:text-2xl font-semibold text-white leading-relaxed">
+                  {item.text.split(item.highlight).map((part, i) => (
+                    i === 0 ? (
+                      <span key={i}>
+                        {part}
+                        <span className="relative inline-block">
+                          <span className="relative z-10 bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 bg-clip-text text-transparent font-bold">
+                            {item.highlight}
+                          </span>
+                          <span className="absolute inset-0 bg-gradient-to-r from-emerald-400/20 via-teal-300/20 to-cyan-400/20 blur-xl"></span>
+                        </span>
+                      </span>
+                    ) : part
+                  ))}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          {/* Call to Action */}
+          <div className="text-center mt-16 animate-fade-in" style={{ animationDelay: '1s' }}>
+            <Button 
+              size="lg" 
+              className="bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-600 hover:to-cyan-600 text-white text-lg px-8 py-6 rounded-full shadow-2xl shadow-emerald-500/50 hover:shadow-emerald-400/70 transition-all duration-300 hover:scale-105"
+            >
+              Learn More About Our 3D Printing Process →
+            </Button>
+          </div>
+        </div>
+      </section>
+
       {/* Section 1: Revolutionizing Construction */}
       <section className="py-20 bg-gradient-to-b from-background to-primary/5">
         <div className="container mx-auto px-4">
