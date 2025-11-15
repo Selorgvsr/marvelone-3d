@@ -86,7 +86,7 @@ const Interior = () => {
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
             Interior Design Services
           </h1>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-red-600">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-emerald-500">
             Aesthetics & Functional Precision
           </h2>
           
@@ -99,7 +99,7 @@ const Interior = () => {
         <div className="container mx-auto px-4">
           <div className={`text-center mb-16 transition-all duration-700 ${processAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Our <span className="text-red-600">Design Process</span>
+              Our <span className="text-emerald-500">Design Process</span>
             </h2>
             <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
               A streamlined 5-step journey from concept to completion
@@ -107,7 +107,7 @@ const Interior = () => {
           </div>
 
           <div className="mb-16">
-            <h3 className="text-2xl font-semibold mb-4 text-center text-red-600">
+            <h3 className="text-2xl font-semibold mb-4 text-center text-emerald-500">
               A Streamlined Journey from Idea to Reality
             </h3>
             <p className="text-foreground/80 max-w-4xl mx-auto leading-relaxed mb-8 text-center">
@@ -188,7 +188,7 @@ const Interior = () => {
         <div className="container mx-auto px-4">
           <div className={`text-center mb-16 transition-all duration-700 ${stylesAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Explore <span className="text-red-600">Design Styles</span>
+              Explore <span className="text-emerald-500">Design Styles</span>
             </h2>
             <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
               Choose from a diverse array of design styles and aesthetics
@@ -196,7 +196,7 @@ const Interior = () => {
           </div>
 
           <div className="mb-16">
-            <h3 className="text-2xl font-semibold mb-4 text-center text-red-600">
+            <h3 className="text-2xl font-semibold mb-4 text-center text-emerald-500">
               Discover Your Unique Design Aesthetic
             </h3>
             <p className="text-foreground/80 max-w-4xl mx-auto leading-relaxed mb-12 text-center">
