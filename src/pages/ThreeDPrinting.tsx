@@ -96,6 +96,7 @@ const ThreeDPrinting = () => {
           <div className="text-center mt-16 animate-fade-in" style={{ animationDelay: '1s' }}>
             <Button 
               size="lg" 
+              onClick={() => document.getElementById('benefits')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
               className="bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-600 hover:to-cyan-600 text-white text-lg px-8 py-6 rounded-full shadow-2xl shadow-emerald-500/50 hover:shadow-emerald-400/70 transition-all duration-300 hover:scale-105"
             >
               Learn More About Our 3D Printing Process →
@@ -256,7 +257,7 @@ const ThreeDPrinting = () => {
           </div>
 
           {/* BENEFITS OF 3D-PRINTED HOMES */}
-          <div className="mb-20 bg-gray-900">
+          <div id="benefits" className="mb-20 bg-gray-900">
             <h3 className="text-4xl font-bold text-center mb-12 animate-fade-in text-slate-50">
               <span className="text-emerald-500">Benefits</span> of 3D-Printed Homes
             </h3>
