@@ -121,7 +121,7 @@ const AboutUs = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <Card className="group relative p-8 text-center bg-gradient-to-br from-card via-card to-primary/5 border-2 border-border/50 hover:border-primary/30 hover:shadow-glow hover:scale-[1.02] transition-all duration-500 overflow-hidden">
-              <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-accent/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-accent/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-slate-600" />
               <div className="relative z-10">
                 <div className="w-16 h-16 bg-gradient-to-br from-[#3b82f6] to-[#2563eb] rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-500">
                   <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -136,7 +136,7 @@ const AboutUs = () => {
             </Card>
 
             <Card className="group relative p-8 text-center bg-gradient-to-br from-card via-card to-accent/5 border-2 border-border/50 hover:border-accent/30 hover:shadow-glow hover:scale-[1.02] transition-all duration-500 overflow-hidden">
-              <div className="absolute inset-0 bg-gradient-to-br from-accent/5 via-transparent to-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="absolute inset-0 bg-gradient-to-br from-accent/5 via-transparent to-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-slate-600" />
               <div className="relative z-10">
                 <div className="w-16 h-16 bg-gradient-to-br from-[#10b981] to-[#059669] rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-500">
                   <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -151,7 +151,7 @@ const AboutUs = () => {
             </Card>
 
             <Card className="group relative p-8 text-center bg-gradient-to-br from-card via-card to-primary/5 border-2 border-border/50 hover:border-primary/30 hover:shadow-glow hover:scale-[1.02] transition-all duration-500 overflow-hidden">
-              <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-accent/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-accent/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-slate-600" />
               <div className="relative z-10">
                 <div className="w-16 h-16 bg-gradient-to-br from-[#10b981] to-[#059669] rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-500">
                   <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -166,7 +166,7 @@ const AboutUs = () => {
             </Card>
 
             <Card className="group relative p-8 text-center bg-gradient-to-br from-card via-card to-accent/5 border-2 border-border/50 hover:border-accent/30 hover:shadow-glow hover:scale-[1.02] transition-all duration-500 overflow-hidden">
-              <div className="absolute inset-0 bg-gradient-to-br from-accent/5 via-transparent to-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="absolute inset-0 bg-gradient-to-br from-accent/5 via-transparent to-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-slate-600" />
               <div className="relative z-10">
                 <div className="w-16 h-16 bg-gradient-to-br from-[#f59e0b] to-[#d97706] rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:shadow-xl group-hover:scale-110 transition-all duration-500">
                   <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -186,7 +186,7 @@ const AboutUs = () => {
       {/* Industry-Leading Innovation */}
       <section ref={industryAnimation.ref} className={`py-20 transition-all duration-1000 ${industryAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
         <div className="container mx-auto px-4">
-          <div className="flex flex-col lg:flex-row items-center gap-12">
+          <div className="flex flex-col lg:flex-row items-center gap-12 bg-zinc-300">
             <div className="lg:w-1/2">
               <img src={innovationExpertise} alt="3D printing construction technology" className="w-full h-[500px] object-cover rounded-lg shadow-xl" />
             </div>
@@ -283,13 +283,13 @@ const AboutUs = () => {
 
           <div className="max-w-4xl mx-auto space-y-8">
             {/* Phase 1 */}
-            <Card className="p-6 hover:shadow-lg transition-shadow">
+            <Card className="p-6 hover:shadow-lg transition-shadow bg-gray-950">
               <div className="flex items-start gap-4">
                 <div className="w-12 h-12 bg-[#3b82f6] text-white rounded-lg flex items-center justify-center flex-shrink-0 font-bold">
                   01
                 </div>
                 <div className="flex-1">
-                  <h3 className="text-xl font-semibold mb-2">Consultation & Requirement Mapping</h3>
+                  <h3 className="text-xl font-semibold mb-2 text-slate-50">Consultation & Requirement Mapping</h3>
                   <p className="text-muted-foreground">
                     We begin by understanding your vision, budget, and site specifications. Our team conducts comprehensive consultations to map out every detail and requirement, ensuring alignment with your goals and expectations from day one.
                   </p>
@@ -298,13 +298,13 @@ const AboutUs = () => {
             </Card>
 
             {/* Phase 2 */}
-            <Card className="p-6 hover:shadow-lg transition-shadow">
+            <Card className="p-6 hover:shadow-lg transition-shadow bg-gray-950">
               <div className="flex items-start gap-4">
                 <div className="w-12 h-12 bg-[#10b981] text-white rounded-lg flex items-center justify-center flex-shrink-0 font-bold">
                   02
                 </div>
                 <div className="flex-1">
-                  <h3 className="text-xl font-semibold mb-2">Design Visualization</h3>
+                  <h3 className="text-xl font-semibold mb-2 text-slate-50">Design Visualization</h3>
                   <p className="text-muted-foreground">
                     Leveraging BIM and AI-powered design tools, we create detailed 3D models and immersive visualizations. You'll see exactly how your project will look and function before construction even begins, allowing for informed decisions and adjustments.
                   </p>
@@ -313,13 +313,13 @@ const AboutUs = () => {
             </Card>
 
             {/* Phase 3 */}
-            <Card className="p-6 hover:shadow-lg transition-shadow">
+            <Card className="p-6 hover:shadow-lg transition-shadow bg-gray-950">
               <div className="flex items-start gap-4">
                 <div className="w-12 h-12 bg-[#10b981] text-white rounded-lg flex items-center justify-center flex-shrink-0 font-bold">
                   03
                 </div>
                 <div className="flex-1">
-                  <h3 className="text-xl font-semibold mb-2">Smart & Sustainable Planning</h3>
+                  <h3 className="text-xl font-semibold mb-2 text-slate-50">Smart & Sustainable Planning</h3>
                   <p className="text-muted-foreground">
                     Our team integrates sustainable materials, energy-efficient systems, and smart home technologies into the blueprint. Every element is optimized for environmental impact, cost efficiency, and long-term durability.
                   </p>
@@ -328,13 +328,13 @@ const AboutUs = () => {
             </Card>
 
             {/* Phase 4 */}
-            <Card className="p-6 hover:shadow-lg transition-shadow">
+            <Card className="p-6 hover:shadow-lg transition-shadow bg-gray-950">
               <div className="flex items-start gap-4">
                 <div className="w-12 h-12 bg-[#f59e0b] text-white rounded-lg flex items-center justify-center flex-shrink-0 font-bold">
                   04
                 </div>
                 <div className="flex-1">
-                  <h3 className="text-xl font-semibold mb-2">Modular Fabrication</h3>
+                  <h3 className="text-xl font-semibold mb-2 text-slate-50">Modular Fabrication</h3>
                   <p className="text-muted-foreground">
                     Using state-of-the-art 3D printing and prefabrication techniques, we construct modular components with precision and speed. This approach reduces on-site construction time dramatically while ensuring consistent quality and minimal waste.
                   </p>
@@ -343,13 +343,13 @@ const AboutUs = () => {
             </Card>
 
             {/* Phase 5 */}
-            <Card className="p-6 hover:shadow-lg transition-shadow">
+            <Card className="p-6 hover:shadow-lg transition-shadow bg-gray-950">
               <div className="flex items-start gap-4">
                 <div className="w-12 h-12 bg-[#8b5cf6] text-white rounded-lg flex items-center justify-center flex-shrink-0 font-bold">
                   05
                 </div>
                 <div className="flex-1">
-                  <h3 className="text-xl font-semibold mb-2">Final Setup & Handover</h3>
+                  <h3 className="text-xl font-semibold mb-2 text-slate-50">Final Setup & Handover</h3>
                   <p className="text-muted-foreground">
                     After installation and quality checks, we conduct final walkthroughs, provide comprehensive documentation, and ensure all systems are operational. We remain available for ongoing support to guarantee your complete satisfaction.
                   </p>
@@ -376,8 +376,8 @@ const AboutUs = () => {
               </p>
             </div>
 
-            <Card className="p-8">
-              <form onSubmit={handleSubmit} className="space-y-6">
+            <Card className="p-8 bg-emerald-50">
+              <form onSubmit={handleSubmit} className="space-y-6 bg-zinc-50">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div>
                     <label className="block text-sm font-medium mb-2">Full Name</label>
