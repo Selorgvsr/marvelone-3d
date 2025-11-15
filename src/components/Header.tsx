@@ -10,11 +10,11 @@ const Header = () => {
           <div className="flex items-center">
             <Link to="/" className="flex items-center gap-3 group">
               <img src={logo} alt="Marvelone3D Logo" className="h-16 w-auto group-hover:opacity-90 transition-opacity" />
-              <div className="flex flex-col">
+              <div className="flex items-baseline gap-1">
                 <span className="text-2xl font-bold text-foreground tracking-tight">
                   MARVELONE
                 </span>
-                <span className="text-lg font-semibold tracking-wider text-red-600">
+                <span className="text-2xl font-bold tracking-wider text-red-600">
                   3D
                 </span>
               </div>
