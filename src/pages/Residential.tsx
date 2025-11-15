@@ -90,7 +90,7 @@ const Residential = () => {
       </section>
 
       {/* Sustainable & Eco-Friendly Homes */}
-      <section className="py-24 bg-gradient-to-br from-accent/5 via-background to-accent/5 bg-slate-900">
+      <section className="py-24 bg-gradient-to-br from-accent/5 via-background to-accent/5 bg-lime-400">
         <div className="container mx-auto px-4 text-red-600">
           <div className="text-center mb-16 animate-fade-in">
             <div className="flex items-center justify-center gap-3 mb-6">
@@ -204,7 +204,7 @@ const Residential = () => {
       </section>
 
       {/* Smart Living Solutions */}
-      <section className="py-24 bg-gradient-to-br from-accent/5 via-background to-primary/5">
+      <section className="py-24 bg-gradient-to-br from-accent/5 via-background to-primary/5 bg-yellow-400">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16 animate-fade-in">
             <div className="flex items-center justify-center gap-3 mb-6">
@@ -530,7 +530,7 @@ const Residential = () => {
       </section>
 
       {/* Customer Stories & Lifestyle Gallery */}
-      <section className="py-24 bg-gradient-to-br from-background via-accent/5 to-background">
+      <section className="py-24 bg-gradient-to-br from-background via-accent/5 to-background bg-emerald-200">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16 animate-fade-in">
             <div className="flex items-center justify-center gap-3 mb-6">
