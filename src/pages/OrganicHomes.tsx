@@ -199,7 +199,7 @@ const OrganicHomes = () => {
       </section>
 
       {/* Smart Wellness Systems Section */}
-      <section ref={wellnessAnimation.ref} className="py-20 bg-gradient-to-br from-green-50 via-blue-50 to-purple-50 dark:from-green-950/20 dark:via-blue-950/20 dark:to-purple-950/20">
+      <section ref={wellnessAnimation.ref} className="py-20 bg-gradient-to-br from-green-50 via-blue-50 to-purple-50 dark:from-green-950/20 dark:via-blue-950/20 dark:to-purple-950/20 bg-slate-600">
         <div className="container mx-auto px-4">
           <div className={`text-center mb-16 transition-all duration-700 ${wellnessAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
