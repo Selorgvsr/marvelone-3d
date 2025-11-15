@@ -639,7 +639,7 @@ const ThreeDPrinting = () => {
             <h3 className="text-4xl md:text-5xl font-bold mb-6 text-slate-50">
               3D Printed <span className="text-emerald-500">Interior</span> Works
             </h3>
-            <p className="text-xl text-foreground/70 max-w-3xl mx-auto leading-relaxed">
+            <p className="text-xl max-w-3xl mx-auto leading-relaxed text-slate-300">
               Revolutionary interior design with seamless 3D-printed walls, furniture, and integrated smart features
             </p>
           </div>
