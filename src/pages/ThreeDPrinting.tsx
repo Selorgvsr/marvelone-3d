@@ -87,80 +87,17 @@ const ThreeDPrinting = () => {
 
       {/* Section 2: Site Preparation */}
       <section className="py-20 bg-gradient-to-b from-primary/5 to-background">
-        <div className="container mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="animate-fade-in">
-              <h2 className="text-4xl md:text-5xl font-bold mb-6">
-                Precision Groundwork for a <span className="text-emerald-500">Perfect Foundation</span>
-              </h2>
-              <p className="text-xl text-foreground/80 mb-8 leading-relaxed">
-                Before printing begins, the site undergoes detailed preparation using smart surveying and IoT systems. 
-                This ensures accuracy, safety, and seamless 3D printing execution.
-              </p>
-              <ul className="space-y-4">
-                {["Land is leveled and foundation grids are digitally marked", "IoT sensors monitor soil and environmental conditions", "Utility lines are pre-installed with modular access points", "Drone mapping ensures accuracy and safety"].map((item, idx) => <li key={idx} className="flex items-start gap-3">
-                    <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0" />
-                    <span className="text-lg text-foreground/80">{item}</span>
-                  </li>)}
-              </ul>
-            </div>
-            <div className="rounded-3xl overflow-hidden shadow-2xl animate-fade-in">
-              <img src={sitePrep} alt="Site Preparation" className="w-full h-[500px] object-cover" />
-            </div>
-          </div>
-        </div>
+        
       </section>
 
       {/* Section 3: 3D Printing */}
       <section className="py-20 bg-gradient-to-b from-background to-primary/5">
-        <div className="container mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="order-2 lg:order-1 rounded-3xl overflow-hidden shadow-2xl animate-fade-in">
-              <img src={printingProcess} alt="Printing Process" className="w-full h-[500px] object-cover" />
-            </div>
-            <div className="order-1 lg:order-2 animate-fade-in">
-              <h2 className="text-4xl md:text-5xl font-bold mb-6">
-                Building with <span className="text-red-600">Robotic Precision</span>
-              </h2>
-              <p className="text-xl text-foreground/80 mb-8 leading-relaxed">
-                Using robotic arms and composite materials, structures are printed layer-by-layer under AI supervision. 
-                Every second of printing is optimized for accuracy and strength, ensuring long-lasting results.
-              </p>
-              <ul className="space-y-4">
-                {["Robotic arms extrude concrete and composite layers in real-time", "AI dynamically adjusts print speed and material density", "Embedded conduits and insulation are printed inline", "Minimal human intervention ensures safe and efficient work"].map((item, idx) => <li key={idx} className="flex items-start gap-3">
-                    <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0" />
-                    <span className="text-lg text-foreground/80">{item}</span>
-                  </li>)}
-              </ul>
-            </div>
-          </div>
-        </div>
+        
       </section>
 
       {/* Section 4: Finishing Touches */}
       <section className="py-20 bg-gradient-to-b from-primary/5 to-background">
-        <div className="container mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="animate-fade-in">
-              <h2 className="text-4xl md:text-5xl font-bold mb-6">
-                Where Innovation Meets <span className="text-red-600">Comfort</span>
-              </h2>
-              <p className="text-xl text-foreground/80 mb-8 leading-relaxed">
-                Every home is completed with precision finishes that promote sustainability, health, and convenience. 
-                Biophilic interiors, smart appliances, and wellness systems transform living into an eco-conscious experience.
-              </p>
-              <ul className="space-y-4">
-                {["Smart home systems for climate, lighting, and security", "Interiors with organic textures and green design elements", "Air and water quality monitors calibrated", "AR-assisted client walkthroughs for personalized validation"].map((item, idx) => <li key={idx} className="flex items-start gap-3">
-                    <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0" />
-                    <span className="text-lg text-foreground/80">{item}</span>
-                  </li>)}
-              </ul>
-            </div>
-            <div className="rounded-3xl overflow-hidden shadow-2xl animate-fade-in">
-              <img src={smartFinishing} alt="Smart Home Interior" className="w-full h-[500px] object-cover" />
-            </div>
-          </div>
-        </div>
+        
       </section>
 
       {/* Section 5: Why 3D Printing is the Future */}
