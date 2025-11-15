@@ -463,7 +463,7 @@ const ThreeDPrinting = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-12 animate-fade-in">
             
-            <h3 className="text-4xl md:text-5xl font-bold mb-4 text-red-500">
+            <h3 className="text-4xl md:text-5xl font-bold mb-4 text-slate-50">
               3D <span className="text-emerald-500">Printing</span> Process
             </h3>
           </div>
