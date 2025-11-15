@@ -161,14 +161,14 @@ const ThreeDPrinting = () => {
             icon: Zap,
             title: "Superior Quality",
             desc: "Consistent, precision-controlled results"
-          }].map((feature, idx) => <div key={idx} className="bg-muted/50 border border-border rounded-2xl p-8 hover:shadow-xl transition-all duration-300 hover:-translate-y-2 animate-fade-in" style={{
+          }].map((feature, idx) => <div key={idx} style={{
             animationDelay: `${idx * 0.1}s`
-          }}>
+          }} className="border border-border rounded-2xl p-8 hover:shadow-xl transition-all duration-300 hover:-translate-y-2 animate-fade-in bg-gray-900">
                 <div className="bg-primary/10 w-16 h-16 rounded-full flex items-center justify-center mb-6">
                   <feature.icon className="w-8 h-8 text-primary" />
                 </div>
-                <h3 className="text-xl font-bold mb-3">{feature.title}</h3>
-                <p className="text-foreground/80">{feature.desc}</p>
+                <h3 className="text-xl font-bold mb-3 text-slate-50">{feature.title}</h3>
+                <p className="text-emerald-300">{feature.desc}</p>
               </div>)}
           </div>
 
