@@ -337,9 +337,7 @@ const ThreeDPrinting = () => {
       <section className="py-20 bg-gradient-to-b from-accent/5 via-background to-primary/5">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12 animate-fade-in">
-            <div className="inline-block px-6 py-2 bg-primary/10 rounded-full mb-4">
-              <span className="text-primary font-bold">PHASE 2</span>
-            </div>
+            
             <h3 className="text-4xl md:text-5xl font-bold mb-4">
               Design & <span className="text-emerald-500">3D Model Creation</span>
             </h3>
@@ -398,9 +396,7 @@ const ThreeDPrinting = () => {
         </div>
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-12 animate-fade-in">
-            <div className="inline-block px-6 py-2 bg-primary/10 rounded-full mb-4">
-              <span className="text-primary font-bold">PHASE 3</span>
-            </div>
+            
             <h3 className="text-4xl md:text-5xl font-bold mb-4">
               <span className="text-emerald-500">Site</span> Preparation
             </h3>
@@ -442,9 +438,7 @@ const ThreeDPrinting = () => {
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-12 animate-fade-in">
-            <div className="inline-block px-6 py-2 bg-primary/10 rounded-full mb-4">
-              <span className="text-primary font-bold">PHASE 4</span>
-            </div>
+            
             <h3 className="text-4xl md:text-5xl font-bold mb-4">
               3D <span className="text-emerald-500">Printing</span> Process
             </h3>
@@ -501,9 +495,7 @@ const ThreeDPrinting = () => {
       <section className="py-20 bg-gradient-to-b from-background via-accent/5 to-primary/5">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12 animate-fade-in">
-            <div className="inline-block px-6 py-2 bg-primary/10 rounded-full mb-4">
-              <span className="text-primary font-bold">PHASE 5</span>
-            </div>
+            
             <h3 className="text-4xl md:text-5xl font-bold mb-4">
               Post-Print <span className="text-emerald-500">Finishing</span>
             </h3>
@@ -548,9 +540,7 @@ const ThreeDPrinting = () => {
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-12 animate-fade-in">
-            <div className="inline-block px-6 py-2 bg-primary/10 rounded-full mb-4">
-              <span className="text-primary font-bold">PHASE 6</span>
-            </div>
+            
             <h3 className="text-4xl md:text-5xl font-bold mb-4">
               Smart & <span className="text-emerald-500">Sustainable</span> Integration
             </h3>
@@ -643,20 +633,29 @@ const ThreeDPrinting = () => {
               </div>
               
               <div className="grid grid-cols-2 gap-4">
-                {[
-                  { icon: Brain, title: "Curved Organic Designs", desc: "Flowing architectural forms impossible with traditional methods" },
-                  { icon: CheckCircle, title: "Monolithic Finish", desc: "Seamless surfaces with no visible joints" },
-                  { icon: Zap, title: "Built-in Features", desc: "Integrated grooves for lights and shelving" },
-                  { icon: Activity, title: "Textured Patterns", desc: "Custom surface finishes printed directly" }
-                ].map((item, idx) => (
-                  <div key={idx} className="group bg-gradient-to-br from-background/80 to-muted/50 backdrop-blur-sm border border-border/50 rounded-2xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                {[{
+                icon: Brain,
+                title: "Curved Organic Designs",
+                desc: "Flowing architectural forms impossible with traditional methods"
+              }, {
+                icon: CheckCircle,
+                title: "Monolithic Finish",
+                desc: "Seamless surfaces with no visible joints"
+              }, {
+                icon: Zap,
+                title: "Built-in Features",
+                desc: "Integrated grooves for lights and shelving"
+              }, {
+                icon: Activity,
+                title: "Textured Patterns",
+                desc: "Custom surface finishes printed directly"
+              }].map((item, idx) => <div key={idx} className="group bg-gradient-to-br from-background/80 to-muted/50 backdrop-blur-sm border border-border/50 rounded-2xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
                     <div className="bg-gradient-to-br from-primary/10 to-accent/10 w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
                       <item.icon className="w-6 h-6 text-primary" />
                     </div>
                     <h5 className="font-bold mb-2 text-foreground">{item.title}</h5>
                     <p className="text-sm text-foreground/70">{item.desc}</p>
-                  </div>
-                ))}
+                  </div>)}
               </div>
             </div>
           </div>
@@ -671,12 +670,22 @@ const ThreeDPrinting = () => {
             </div>
             
             <div className="grid md:grid-cols-3 gap-6">
-              {[
-                { image: modularKitchen, title: "Modular Kitchen Frames", desc: "Custom printed cabinetry structures", icon: Target },
-                { image: bedroomComfort, title: "Feature Walls", desc: "Integrated bedroom design elements", icon: Shield },
-                { image: organicInterior, title: "Built-in Seating", desc: "Organic sitting areas and niches", icon: Database }
-              ].map((item, idx) => (
-                <div key={idx} className="group bg-gradient-to-br from-muted/60 to-background/80 backdrop-blur-sm border border-border/50 rounded-2xl overflow-hidden hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+              {[{
+              image: modularKitchen,
+              title: "Modular Kitchen Frames",
+              desc: "Custom printed cabinetry structures",
+              icon: Target
+            }, {
+              image: bedroomComfort,
+              title: "Feature Walls",
+              desc: "Integrated bedroom design elements",
+              icon: Shield
+            }, {
+              image: organicInterior,
+              title: "Built-in Seating",
+              desc: "Organic sitting areas and niches",
+              icon: Database
+            }].map((item, idx) => <div key={idx} className="group bg-gradient-to-br from-muted/60 to-background/80 backdrop-blur-sm border border-border/50 rounded-2xl overflow-hidden hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
                   <div className="h-48 overflow-hidden">
                     <img src={item.image} alt={item.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
                   </div>
@@ -687,8 +696,7 @@ const ThreeDPrinting = () => {
                     <h5 className="text-xl font-bold mb-2 text-foreground">{item.title}</h5>
                     <p className="text-foreground/70">{item.desc}</p>
                   </div>
-                </div>
-              ))}
+                </div>)}
             </div>
           </div>
 
@@ -702,20 +710,33 @@ const ThreeDPrinting = () => {
             </div>
             
             <div className="grid md:grid-cols-4 gap-6">
-              {[
-                { icon: Zap, title: "LED in Grooves", desc: "Lighting embedded in printed channels", gradient: "from-yellow-500 to-amber-500" },
-                { icon: Sun, title: "Ambient Lighting", desc: "In-wall soft illumination systems", gradient: "from-orange-500 to-red-500" },
-                { icon: Wifi, title: "Motion Control", desc: "Smart sensors for automated lighting", gradient: "from-blue-500 to-cyan-500" },
-                { icon: Activity, title: "Strip Lighting", desc: "Concealed LED strip integration", gradient: "from-purple-500 to-pink-500" }
-              ].map((item, idx) => (
-                <div key={idx} className="group bg-gradient-to-br from-muted/50 to-background backdrop-blur-sm border border-border/30 rounded-2xl p-8 hover:border-primary/50 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 text-center">
+              {[{
+              icon: Zap,
+              title: "LED in Grooves",
+              desc: "Lighting embedded in printed channels",
+              gradient: "from-yellow-500 to-amber-500"
+            }, {
+              icon: Sun,
+              title: "Ambient Lighting",
+              desc: "In-wall soft illumination systems",
+              gradient: "from-orange-500 to-red-500"
+            }, {
+              icon: Wifi,
+              title: "Motion Control",
+              desc: "Smart sensors for automated lighting",
+              gradient: "from-blue-500 to-cyan-500"
+            }, {
+              icon: Activity,
+              title: "Strip Lighting",
+              desc: "Concealed LED strip integration",
+              gradient: "from-purple-500 to-pink-500"
+            }].map((item, idx) => <div key={idx} className="group bg-gradient-to-br from-muted/50 to-background backdrop-blur-sm border border-border/30 rounded-2xl p-8 hover:border-primary/50 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 text-center">
                   <div className={`bg-gradient-to-br ${item.gradient} w-16 h-16 rounded-2xl flex items-center justify-center mb-6 mx-auto group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg`}>
                     <item.icon className="w-8 h-8 text-white" />
                   </div>
                   <h5 className="text-lg font-bold mb-3 text-foreground">{item.title}</h5>
                   <p className="text-sm text-foreground/70 leading-relaxed">{item.desc}</p>
-                </div>
-              ))}
+                </div>)}
             </div>
           </div>
 
@@ -729,21 +750,33 @@ const ThreeDPrinting = () => {
             </div>
             
             <div className="grid md:grid-cols-5 gap-4">
-              {[
-                { title: "Polished Concrete", desc: "Smooth modern finish", icon: Award },
-                { title: "Texture Prints", desc: "Custom surface patterns", icon: Layers },
-                { title: "Matte Mineral", desc: "Premium coating", icon: Shield },
-                { title: "Micro-topping", desc: "Ultra-smooth finish", icon: CheckCircle },
-                { title: "Lime-plaster Effect", desc: "Natural aesthetic", icon: Leaf }
-              ].map((item, idx) => (
-                <div key={idx} className="group bg-gradient-to-br from-background/90 to-muted/40 backdrop-blur-sm border border-border/40 rounded-xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
+              {[{
+              title: "Polished Concrete",
+              desc: "Smooth modern finish",
+              icon: Award
+            }, {
+              title: "Texture Prints",
+              desc: "Custom surface patterns",
+              icon: Layers
+            }, {
+              title: "Matte Mineral",
+              desc: "Premium coating",
+              icon: Shield
+            }, {
+              title: "Micro-topping",
+              desc: "Ultra-smooth finish",
+              icon: CheckCircle
+            }, {
+              title: "Lime-plaster Effect",
+              desc: "Natural aesthetic",
+              icon: Leaf
+            }].map((item, idx) => <div key={idx} className="group bg-gradient-to-br from-background/90 to-muted/40 backdrop-blur-sm border border-border/40 rounded-xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
                   <div className="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center mb-4 mx-auto group-hover:scale-110 transition-transform">
                     <item.icon className="w-6 h-6 text-primary" />
                   </div>
                   <h5 className="font-bold mb-2 text-sm text-foreground">{item.title}</h5>
                   <p className="text-xs text-foreground/60">{item.desc}</p>
-                </div>
-              ))}
+                </div>)}
             </div>
           </div>
 
@@ -757,30 +790,25 @@ const ThreeDPrinting = () => {
             </div>
             
             <div className="grid md:grid-cols-3 gap-8">
-              {[
-                {
-                  title: "Futuristic Minimal",
-                  image: smartInterior,
-                  features: ["Smooth white curved surfaces", "Concealed lighting systems", "Minimalist aesthetics", "High-tech integration"],
-                  gradient: "from-blue-500 to-cyan-500",
-                  icon: Zap
-                },
-                {
-                  title: "Earthy Natural",
-                  image: organicInterior,
-                  features: ["Warm organic textures", "Natural material tones", "Biophilic design", "Sustainable finishes"],
-                  gradient: "from-green-500 to-emerald-500",
-                  icon: Leaf
-                },
-                {
-                  title: "Luxury Modern",
-                  image: livingRoomLuxury,
-                  features: ["Polished premium finishes", "Sophisticated color palette", "Designer accents", "High-end materials"],
-                  gradient: "from-purple-500 to-pink-500",
-                  icon: Award
-                }
-              ].map((theme, idx) => (
-                <div key={idx} className="group bg-gradient-to-br from-muted/40 to-background/90 backdrop-blur-md border border-border/30 rounded-3xl overflow-hidden hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-3">
+              {[{
+              title: "Futuristic Minimal",
+              image: smartInterior,
+              features: ["Smooth white curved surfaces", "Concealed lighting systems", "Minimalist aesthetics", "High-tech integration"],
+              gradient: "from-blue-500 to-cyan-500",
+              icon: Zap
+            }, {
+              title: "Earthy Natural",
+              image: organicInterior,
+              features: ["Warm organic textures", "Natural material tones", "Biophilic design", "Sustainable finishes"],
+              gradient: "from-green-500 to-emerald-500",
+              icon: Leaf
+            }, {
+              title: "Luxury Modern",
+              image: livingRoomLuxury,
+              features: ["Polished premium finishes", "Sophisticated color palette", "Designer accents", "High-end materials"],
+              gradient: "from-purple-500 to-pink-500",
+              icon: Award
+            }].map((theme, idx) => <div key={idx} className="group bg-gradient-to-br from-muted/40 to-background/90 backdrop-blur-md border border-border/30 rounded-3xl overflow-hidden hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-3">
                   <div className="relative h-64 overflow-hidden">
                     <img src={theme.image} alt={theme.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                     <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
@@ -792,24 +820,19 @@ const ThreeDPrinting = () => {
                   <div className="p-8">
                     <h5 className="text-2xl font-bold mb-6 text-foreground">{theme.title}</h5>
                     <ul className="space-y-3">
-                      {theme.features.map((feature, fIdx) => (
-                        <li key={fIdx} className="flex items-start gap-3">
+                      {theme.features.map((feature, fIdx) => <li key={fIdx} className="flex items-start gap-3">
                           <CheckCircle className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
                           <span className="text-foreground/80">{feature}</span>
-                        </li>
-                      ))}
+                        </li>)}
                     </ul>
                   </div>
-                </div>
-              ))}
+                </div>)}
             </div>
           </div>
 
           {/* Call to Action */}
           <div className="text-center animate-fade-in">
-            <Button size="lg" className="bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 text-white px-8 py-6 text-lg rounded-full shadow-2xl hover:shadow-primary/50 transition-all duration-300 hover:scale-105">
-              Explore Our 3D Interior Designs →
-            </Button>
+            
           </div>
         </div>
       </section>
@@ -818,9 +841,7 @@ const ThreeDPrinting = () => {
       <section className="py-20 bg-gradient-to-b from-accent/5 via-primary/10 to-background">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12 animate-fade-in">
-            <div className="inline-block px-6 py-2 bg-primary/10 rounded-full mb-4">
-              <span className="text-primary font-bold">PHASE 7</span>
-            </div>
+            
             <h3 className="text-4xl md:text-5xl font-bold mb-4">
               Quality Control & <span className="text-emerald-500">Completion</span>
             </h3>
