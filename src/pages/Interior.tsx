@@ -533,9 +533,7 @@ const Interior = () => {
             <Button variant="secondary" size="lg">
               Schedule a Visit
             </Button>
-            <Button variant="outline" size="lg" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground/10">
-              View Portfolio
-            </Button>
+            
           </div>
         </div>
       </section>
