@@ -189,7 +189,7 @@ const ThreeDPrinting = () => {
 
       {/* Section 5: Why 3D Printing is the Future */}
       <section className="py-20 bg-gradient-to-b from-background via-primary/5 to-background bg-neutral-400">
-        <div className="container mx-auto px-4 bg-neutral-400">
+        <div className="container mx-auto px-4 bg-gray-100">
           <div className="text-center mb-16 animate-fade-in">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
               Transforming How the World <span className="text-red-600">Builds</span>
@@ -246,7 +246,7 @@ const ThreeDPrinting = () => {
           }].map((feature, idx) => <div key={idx} className={`group relative overflow-hidden rounded-3xl p-8 text-center transition-all duration-500 hover:-translate-y-3 animate-fade-in backdrop-blur-sm border border-border/50 bg-gradient-to-br ${feature.gradient} hover:border-primary/30 ${feature.glowColor} hover:shadow-2xl`} style={{
             animationDelay: `${idx * 0.1}s`
           }}>
-                <div className="absolute inset-0 bg-gradient-to-br from-background/80 via-background/60 to-background/80 backdrop-blur-xl" />
+                <div className="absolute inset-0 bg-gradient-to-br from-background/80 via-background/60 to-background/80 backdrop-blur-xl bg-slate-950" />
                 <div className="relative z-10">
                   <div className={`${feature.iconBg} w-24 h-24 rounded-2xl flex items-center justify-center mx-auto mb-6 transform group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg`}>
                     <feature.icon className={`w-12 h-12 ${feature.iconColor} transition-transform duration-500 group-hover:scale-110`} />
