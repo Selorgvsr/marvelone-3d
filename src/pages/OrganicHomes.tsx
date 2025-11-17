@@ -485,9 +485,7 @@ const OrganicHomes = () => {
             <Button variant="secondary" size="lg" className="bg-white text-green-700 hover:bg-green-50">
               Schedule Consultation
             </Button>
-            <Button variant="outline" size="lg" className="border-white text-white hover:bg-white/10">
-              Download Brochure
-            </Button>
+            
           </div>
         </div>
       </section>
