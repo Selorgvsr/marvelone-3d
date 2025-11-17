@@ -1,5 +1,4 @@
-import { useState } from "react";
-import { Cpu, Zap, Shield, Clock, DollarSign, Leaf, Database, ChevronRight } from "lucide-react";
+import { Cpu, Zap, Shield, Clock, DollarSign, Leaf, Database, ChevronRight, Building, Target, Wifi } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
@@ -72,45 +71,104 @@ const ConstructionTech = () => {
 };
 
 const WhatWeDo = () => {
-  const { ref, isVisible } = useScrollAnimation();
-  
-  const points = [
-    "We build mid-rise and high-rise structures using fully automated robotic systems.",
-    "We deploy bricklaying robots, concrete printing robots, and AI-driven drones.",
-    "We reduce manpower dependency and eliminate human error.",
-    "We accelerate construction timelines with 24/7 automated building capability.",
-    "We integrate BIM, digital twin systems, and real-time drone monitoring.",
-    "We deliver hyper-accurate structures with consistent ±2 mm precision.",
-    "We use IoT, smart sensors, and AI to ensure maximum safety and efficiency.",
-    "We provide sustainable, faster, and cost-efficient construction solutions."
+  const items = [
+    {
+      text: "We build mid-rise and high-rise structures using fully automated robotic systems",
+      highlight: "automated robotic systems",
+      icon: Building
+    },
+    {
+      text: "We deploy bricklaying robots, concrete printing robots, and AI-driven drones",
+      highlight: "AI-driven drones",
+      icon: Cpu
+    },
+    {
+      text: "We reduce manpower dependency and eliminate human error",
+      highlight: "eliminate human error",
+      icon: Shield
+    },
+    {
+      text: "We accelerate construction timelines with 24/7 automated building capability",
+      highlight: "24/7 automated",
+      icon: Clock
+    },
+    {
+      text: "We integrate BIM, digital twin systems, and real-time drone monitoring",
+      highlight: "digital twin systems",
+      icon: Database
+    },
+    {
+      text: "We deliver hyper-accurate structures with consistent ±2 mm precision",
+      highlight: "±2 mm precision",
+      icon: Target
+    },
+    {
+      text: "We use IoT, smart sensors, and AI to ensure maximum safety and efficiency",
+      highlight: "IoT, smart sensors",
+      icon: Wifi
+    },
+    {
+      text: "We provide sustainable, faster, and cost-efficient construction solutions",
+      highlight: "sustainable, faster",
+      icon: Leaf
+    }
   ];
 
   return (
-    <section ref={ref} className="py-24 bg-gradient-to-br from-[#0a1628] via-[#050b16] to-[#0a1628] relative overflow-hidden">
-      <div className="absolute inset-0 bg-[linear-gradient(to_right,#4f4f4f12_1px,transparent_1px),linear-gradient(to_bottom,#4f4f4f12_1px,transparent_1px)] bg-[size:40px_40px]" />
-      
+    <section className="relative py-24 overflow-hidden bg-gradient-to-br from-slate-900 via-teal-900 to-purple-900">
+      {/* Glowing background effects */}
+      <div className="absolute inset-0 opacity-30">
+        <div className="absolute top-20 left-10 w-96 h-96 bg-primary/30 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-20 right-10 w-96 h-96 bg-accent/30 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }}></div>
+      </div>
+
       <div className="container mx-auto px-4 relative z-10">
-        <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <h2 className="text-4xl md:text-6xl font-bold text-white mb-4">
-            What We Do in <span className="bg-gradient-to-r from-secondary to-accent bg-clip-text text-transparent">Advanced Robotic Construction</span>
+        <div className="text-center mb-16">
+          <h2 className="text-5xl md:text-6xl font-bold text-white mb-4 animate-fade-in">
+            What We Do in <span className="bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 bg-clip-text text-transparent">Advanced Robotic Construction</span>
           </h2>
+          <div className="w-32 h-1 bg-gradient-to-r from-emerald-400 to-cyan-400 mx-auto rounded-full mt-6"></div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl mx-auto">
-          {points.map((point, index) => (
-            <div 
-              key={index}
-              className={`p-6 bg-gradient-to-br from-secondary/10 to-accent/5 border border-secondary/20 rounded-2xl hover:border-secondary/50 transition-all duration-500 backdrop-blur-sm hover:shadow-glow ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}
-              style={{ transitionDelay: `${index * 100}ms` }}
+        <div className="max-w-6xl mx-auto space-y-8">
+          {items.map((item, idx) => (
+            <div
+              key={idx}
+              className="flex items-start gap-6 p-6 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 hover:border-emerald-400/50 transition-all duration-500 hover:scale-[1.02] animate-fade-in group"
+              style={{ animationDelay: `${idx * 0.1}s` }}
             >
-              <div className="flex items-start gap-4">
-                <div className="flex-shrink-0 w-8 h-8 bg-gradient-to-br from-secondary to-accent rounded-full flex items-center justify-center text-white font-bold shadow-glow">
-                  {index + 1}
-                </div>
-                <p className="text-white/90 text-lg leading-relaxed">{point}</p>
+              <div className="flex-shrink-0 w-14 h-14 rounded-full bg-gradient-to-br from-emerald-400 to-cyan-400 flex items-center justify-center shadow-lg shadow-emerald-500/50 group-hover:shadow-emerald-400/70 transition-shadow">
+                <item.icon className="w-7 h-7 text-white" />
               </div>
+              <p className="text-xl md:text-2xl font-semibold text-white leading-relaxed">
+                {item.text.split(item.highlight).map((part, i) =>
+                  i === 0 ? (
+                    <span key={i}>
+                      {part}
+                      <span className="relative inline-block">
+                        <span className="relative z-10 bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 bg-clip-text text-transparent font-bold">
+                          {item.highlight}
+                        </span>
+                        <span className="absolute inset-0 bg-gradient-to-r from-emerald-400/20 via-teal-300/20 to-cyan-400/20 blur-xl"></span>
+                      </span>
+                    </span>
+                  ) : (
+                    part
+                  )
+                )}
+              </p>
             </div>
           ))}
+        </div>
+
+        {/* Call to Action */}
+        <div className="text-center mt-16 animate-fade-in" style={{ animationDelay: '1s' }}>
+          <Button
+            size="lg"
+            className="bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-600 hover:to-cyan-600 text-white text-lg px-8 py-6 rounded-full shadow-2xl shadow-emerald-500/50 hover:shadow-emerald-400/70 transition-all duration-300 hover:scale-105"
+          >
+            Learn More About Robotic Construction →
+          </Button>
         </div>
       </div>
     </section>
