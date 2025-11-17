@@ -11,24 +11,19 @@ const ConstructionTech = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative min-h-[70vh] flex items-center justify-center overflow-hidden bg-gradient-to-br from-[#0a1628] via-[#1a2847] to-[#0f1c35]">
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0a1628] via-transparent to-transparent" />
-        
-        <div className="container mx-auto px-4 relative z-10 text-center">
-          <div className="inline-block mb-6 px-4 py-2 bg-secondary/20 border border-secondary/30 rounded-full">
-            <span className="text-secondary font-semibold text-sm tracking-wider">ADVANCED ROBOTIC CONSTRUCTION</span>
-          </div>
-          <h1 className="text-5xl md:text-7xl font-bold mb-6 text-white leading-tight">
-            Building the <span className="bg-gradient-to-r from-secondary via-accent to-secondary bg-clip-text text-transparent">Future</span>
+      <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 bg-cover bg-center" style={{
+          backgroundImage: `linear-gradient(135deg, #0a1628 0%, #1a2847 100%)`
+        }}>
+          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
+        </div>
+        <div className="relative z-10 container mx-auto px-4 text-center">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
+            Advanced Robotic Construction
           </h1>
-          <p className="text-xl md:text-2xl text-white/80 max-w-4xl mx-auto mb-8 leading-relaxed">
-            Mid-rise and high-rise construction powered by robotics, AI, and automation
-          </p>
-          <Button className="bg-gradient-to-r from-secondary to-accent hover:shadow-glow transition-all duration-300 text-white font-semibold px-8 py-6 text-lg rounded-full">
-            Explore Our Technology
-            <ChevronRight className="ml-2 h-5 w-5" />
-          </Button>
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-emerald-500">
+            Building the Future
+          </h2>
         </div>
       </section>
 
