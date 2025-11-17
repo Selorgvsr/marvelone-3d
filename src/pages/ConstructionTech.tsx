@@ -4,6 +4,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import constructionTechHero from "@/assets/construction-tech-hero.jpg";
 
 const ConstructionTech = () => {
   return (
@@ -13,7 +14,7 @@ const ConstructionTech = () => {
       {/* Hero Section */}
       <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 bg-cover bg-center" style={{
-          backgroundImage: `linear-gradient(135deg, #0a1628 0%, #1a2847 100%)`
+          backgroundImage: `url(${constructionTechHero})`
         }}>
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-background"></div>
         </div>
