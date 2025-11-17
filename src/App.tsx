@@ -7,6 +7,7 @@ import ScrollToTop from "./components/ScrollToTop";
 import Index from "./pages/Index";
 import Residential from "./pages/Residential";
 import ThreeDPrinting from "./pages/ThreeDPrinting";
+import ConstructionTech from "./pages/ConstructionTech";
 import MidRise from "./pages/MidRise";
 import HighRise from "./pages/HighRise";
 import Interior from "./pages/Interior";
@@ -33,6 +34,7 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/residential" element={<Residential />} />
           <Route path="/3d-printing-home" element={<ThreeDPrinting />} />
+          <Route path="/construction-tech" element={<ConstructionTech />} />
           <Route path="/mid-rise" element={<MidRise />} />
           <Route path="/high-rise" element={<HighRise />} />
           <Route path="/interior" element={<Interior />} />
