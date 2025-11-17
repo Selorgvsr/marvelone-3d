@@ -374,7 +374,7 @@ const PhaseFour = () => {
                   <div className="flex-shrink-0 w-8 h-8 bg-gradient-to-br from-secondary to-accent rounded-lg flex items-center justify-center text-white font-bold shadow-md">
                     ✓
                   </div>
-                  <p className="text-foreground text-lg leading-relaxed">{activity}</p>
+                  <p className="text-lg leading-relaxed text-slate-50">{activity}</p>
                 </div>
               </CardContent>
             </Card>)}
