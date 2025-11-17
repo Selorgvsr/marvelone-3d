@@ -36,7 +36,7 @@ const ConstructionTech = () => {
       <PhaseOne className="bg-yellow-100" />
 
       {/* Section 4: Phase 2 */}
-      <PhaseTwo />
+      <PhaseTwo className="bg-emerald-100" />
 
       {/* Section 5: Phase 3 */}
       <PhaseThree />
@@ -243,11 +243,11 @@ const PhaseOne = () => {
           {items.map((item, index) => <Card key={index} className={`hover:shadow-glow transition-all duration-500 border-secondary/20 bg-card/80 backdrop-blur-sm ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{
           transitionDelay: `${index * 150}ms`
         }}>
-              <CardContent className="p-8 bg-slate-950">
+              <CardContent className="p-8 bg-slate-50">
                 <div className="w-12 h-12 bg-gradient-to-br from-secondary to-accent rounded-xl flex items-center justify-center text-white font-bold text-xl mb-4 shadow-md">
                   {index + 1}
                 </div>
-                <h3 className="text-2xl font-bold mb-3 text-slate-50">{item.title}</h3>
+                <h3 className="text-2xl font-bold mb-3 text-slate-900">{item.title}</h3>
                 <p className="leading-relaxed text-slate-500">{item.description}</p>
               </CardContent>
             </Card>)}
@@ -369,7 +369,7 @@ const PhaseFour = () => {
           {activities.map((activity, index) => <Card key={index} className={`hover:shadow-glow transition-all duration-500 border-secondary/20 bg-card/80 backdrop-blur-sm hover:scale-105 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{
           transitionDelay: `${index * 100}ms`
         }}>
-              <CardContent className="p-6">
+              <CardContent className="p-6 bg-gray-950">
                 <div className="flex items-start gap-4">
                   <div className="flex-shrink-0 w-8 h-8 bg-gradient-to-br from-secondary to-accent rounded-lg flex items-center justify-center text-white font-bold shadow-md">
                     ✓
