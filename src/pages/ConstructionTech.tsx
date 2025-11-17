@@ -243,12 +243,12 @@ const PhaseOne = () => {
           {items.map((item, index) => <Card key={index} className={`hover:shadow-glow transition-all duration-500 border-secondary/20 bg-card/80 backdrop-blur-sm ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{
           transitionDelay: `${index * 150}ms`
         }}>
-              <CardContent className="p-8">
+              <CardContent className="p-8 bg-slate-950">
                 <div className="w-12 h-12 bg-gradient-to-br from-secondary to-accent rounded-xl flex items-center justify-center text-white font-bold text-xl mb-4 shadow-md">
                   {index + 1}
                 </div>
-                <h3 className="text-2xl font-bold mb-3 text-foreground">{item.title}</h3>
-                <p className="text-muted-foreground leading-relaxed">{item.description}</p>
+                <h3 className="text-2xl font-bold mb-3 text-slate-50">{item.title}</h3>
+                <p className="leading-relaxed text-slate-500">{item.description}</p>
               </CardContent>
             </Card>)}
         </div>
