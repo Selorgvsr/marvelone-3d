@@ -60,7 +60,7 @@ const ConstructionTech = () => {
       {/* CTA Section */}
       <CTASection />
 
-      <Footer />
+      <Footer className="bg-emerald-500" />
     </div>;
 };
 const WhatWeDo = () => {
@@ -214,7 +214,11 @@ const Benefits = () => {
       </div>
     </section>;
 };
-const PhaseOne = ({ className }: { className?: string }) => {
+const PhaseOne = ({
+  className
+}: {
+  className?: string;
+}) => {
   const {
     ref,
     isVisible
@@ -256,7 +260,11 @@ const PhaseOne = ({ className }: { className?: string }) => {
       </div>
     </section>;
 };
-const PhaseTwo = ({ className }: { className?: string }) => {
+const PhaseTwo = ({
+  className
+}: {
+  className?: string;
+}) => {
   const {
     ref,
     isVisible
@@ -383,7 +391,11 @@ const PhaseFour = () => {
       </div>
     </section>;
 };
-const PhaseFive = ({ className }: { className?: string }) => {
+const PhaseFive = ({
+  className
+}: {
+  className?: string;
+}) => {
   const {
     ref,
     isVisible
@@ -532,7 +544,6 @@ const SitePlan = () => {
 };
 const CTASection = () => {
   const navigate = useNavigate();
-  
   return <section className="py-24 bg-gradient-to-br from-[#0a1628] via-[#1a2847] to-[#0a1628] relative overflow-hidden">
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]" />
       
@@ -543,10 +554,7 @@ const CTASection = () => {
         <p className="text-xl text-white/80 mb-8 max-w-2xl mx-auto">
           Experience the future of construction with our advanced robotic systems
         </p>
-        <Button 
-          onClick={() => navigate('/projects')}
-          className="bg-gradient-to-r from-secondary to-accent hover:shadow-glow transition-all duration-300 text-white font-semibold px-10 py-6 text-lg rounded-full"
-        >
+        <Button onClick={() => navigate('/projects')} className="bg-gradient-to-r from-secondary to-accent hover:shadow-glow transition-all duration-300 text-white font-semibold px-10 py-6 text-lg rounded-full">
           Explore Our Robotic Projects
           <ChevronRight className="ml-2 h-5 w-5" />
         </Button>
