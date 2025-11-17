@@ -165,6 +165,7 @@ const WhatWeDo = () => {
         <div className="text-center mt-16 animate-fade-in" style={{ animationDelay: '1s' }}>
           <Button
             size="lg"
+            onClick={() => document.getElementById('digital-design')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
             className="bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-600 hover:to-cyan-600 text-white text-lg px-8 py-6 rounded-full shadow-2xl shadow-emerald-500/50 hover:shadow-emerald-400/70 transition-all duration-300 hover:scale-105"
           >
             Learn More About Robotic Construction →
@@ -286,7 +287,7 @@ const PhaseTwo = () => {
   ];
 
   return (
-    <section ref={ref} className="py-24 bg-background">
+    <section id="digital-design" ref={ref} className="py-24 bg-background">
       <div className="container mx-auto px-4">
         <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
           <div className="inline-block px-4 py-2 bg-secondary/10 border border-secondary/30 rounded-full mb-4">
