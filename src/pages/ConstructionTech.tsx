@@ -33,7 +33,7 @@ const ConstructionTech = () => {
       <Benefits />
 
       {/* Section 3: Phase 1 */}
-      <PhaseOne />
+      <PhaseOne className="bg-yellow-100" />
 
       {/* Section 4: Phase 2 */}
       <PhaseTwo />
@@ -45,7 +45,7 @@ const ConstructionTech = () => {
       <PhaseFour />
 
       {/* Section 7: Phase 5 */}
-      <PhaseFive />
+      <PhaseFive className="bg-emerald-200" />
 
       {/* Section 8: Phase 6 */}
       <PhaseSix />
@@ -190,9 +190,9 @@ const Benefits = () => {
     color: "from-indigo-500 to-blue-500"
   }];
   return <section ref={ref} className="py-24 bg-background">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto px-4 bg-neutral-950">
         <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <h2 className="text-4xl md:text-5xl font-bold mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-slate-50">
             Benefits of <span className="text-emerald-500">Robotic Construction</span>
           </h2>
         </div>
@@ -201,7 +201,7 @@ const Benefits = () => {
           {benefits.map((benefit, index) => <Card key={index} className={`group hover:scale-105 transition-all duration-500 border-secondary/20 bg-card/50 backdrop-blur-sm hover:shadow-glow hover:border-secondary/50 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{
           transitionDelay: `${index * 100}ms`
         }}>
-              <CardContent className="p-6 text-center">
+              <CardContent className="p-6 text-center bg-emerald-100">
                 <div className={`inline-block p-4 bg-gradient-to-br ${benefit.color} rounded-2xl mb-4 shadow-lg group-hover:shadow-glow transition-shadow duration-300`}>
                   <benefit.icon className="w-8 h-8 text-white" />
                 </div>
@@ -495,12 +495,12 @@ const PhaseSeven = () => {
           {items.map((item, index) => <Card key={index} className={`hover:shadow-glow transition-all duration-500 border-green-500/20 bg-card/80 backdrop-blur-sm hover:scale-105 hover:border-green-500/50 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{
           transitionDelay: `${index * 100}ms`
         }}>
-              <CardContent className="p-6 text-center">
+              <CardContent className="p-6 text-center bg-slate-950">
                 <div className="w-16 h-16 bg-gradient-to-br from-green-500 to-teal-500 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg">
                   <Leaf className="w-8 h-8 text-white" />
                 </div>
-                <h3 className="text-xl font-bold mb-2 text-foreground">{item.title}</h3>
-                <p className="text-muted-foreground text-sm">{item.description}</p>
+                <h3 className="text-xl font-bold mb-2 text-slate-50">{item.title}</h3>
+                <p className="text-sm text-slate-400">{item.description}</p>
               </CardContent>
             </Card>)}
         </div>
@@ -526,36 +526,7 @@ const SitePlan = () => {
     tech: "Smart irrigation, solar canopy"
   }];
   return <section ref={ref} className="py-24 bg-background">
-      <div className="container mx-auto px-4">
-        <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Example Site Plan <span className="text-secondary">(5000 sq. ft.)</span>
-          </h2>
-        </div>
-
-        <div className="max-w-5xl mx-auto">
-          <div className="overflow-hidden rounded-2xl border border-secondary/20 shadow-glow">
-            <table className="w-full">
-              <thead className="bg-gradient-to-r from-secondary to-accent">
-                <tr>
-                  <th className="px-6 py-4 text-left text-white font-bold">Area</th>
-                  <th className="px-6 py-4 text-left text-white font-bold">Purpose</th>
-                  <th className="px-6 py-4 text-left text-white font-bold">Technology</th>
-                </tr>
-              </thead>
-              <tbody className={`bg-card/50 backdrop-blur-sm ${isVisible ? 'opacity-100' : 'opacity-0'}`}>
-                {planData.map((row, index) => <tr key={index} className="border-t border-secondary/10 hover:bg-secondary/5 transition-colors duration-300" style={{
-                transitionDelay: `${index * 100}ms`
-              }}>
-                    <td className="px-6 py-4 font-semibold text-secondary">{row.area}</td>
-                    <td className="px-6 py-4 text-foreground">{row.purpose}</td>
-                    <td className="px-6 py-4 text-muted-foreground">{row.tech}</td>
-                  </tr>)}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
+      
     </section>;
 };
 const CTASection = () => {
