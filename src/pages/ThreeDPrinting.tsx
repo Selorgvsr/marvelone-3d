@@ -14,6 +14,14 @@ import modularKitchen from "@/assets/modular-kitchen.jpg";
 import bedroomComfort from "@/assets/bedroom-comfort.jpg";
 import organicInterior from "@/assets/organic-interior.jpg";
 import livingRoomLuxury from "@/assets/living-room-luxury.jpg";
+import organicWallMaterials from "@/assets/organic-wall-materials.jpg";
+import ecoInsulatedStructure from "@/assets/eco-insulated-structure.jpg";
+import roboticGreenConstruction from "@/assets/robotic-green-construction.jpg";
+import naturalCoolingArchitecture from "@/assets/natural-cooling-architecture.jpg";
+import sustainableMidriseFrames from "@/assets/sustainable-midrise-frames.jpg";
+import smartOrganicInterior from "@/assets/smart-organic-interior.jpg";
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
+import Autoplay from "embla-carousel-autoplay";
 const ThreeDPrinting = () => {
   return <div className="min-h-screen bg-background">
       <Header />
@@ -924,6 +932,94 @@ const ThreeDPrinting = () => {
           animationDelay: '0.4s'
         }}>
             
+          </div>
+        </div>
+      </section>
+
+      {/* Organic Homes Section */}
+      <section className="py-24 bg-gradient-to-br from-emerald-50 via-green-50 to-teal-50 dark:from-emerald-950/30 dark:via-green-950/20 dark:to-teal-950/30 overflow-hidden">
+        <div className="container mx-auto px-4">
+          {/* Title & Subtitle */}
+          <div className="text-center mb-16 animate-fade-in">
+            <h2 className="text-4xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-emerald-600 via-green-600 to-teal-600 bg-clip-text text-transparent">
+              Organic Homes—Building Naturally, Living Healthily
+            </h2>
+            <p className="text-xl md:text-2xl font-semibold text-gray-800 dark:text-gray-200 max-w-4xl mx-auto">
+              Mid-rise & High-rise buildings crafted with organic materials and future-ready eco-technologies.
+            </p>
+          </div>
+
+          {/* Main Content Card */}
+          <div className="max-w-6xl mx-auto mb-16">
+            <div className="bg-white/80 dark:bg-gray-900/80 backdrop-blur-xl rounded-3xl shadow-2xl p-8 md:p-12 border border-emerald-200/50 dark:border-emerald-800/50 animate-fade-in">
+              <p className="text-lg md:text-xl text-gray-800 dark:text-gray-200 leading-relaxed space-y-4">
+                <span className="block">
+                  We construct mid-rise and high-rise buildings using non-toxic, organic, and low-carbon materials combined with advanced robotic precision. Our innovative approach creates healthier indoor environments that promote well-being and comfort for all occupants.
+                </span>
+                <span className="block">
+                  Our organic homes feature natural cooling systems that reduce energy consumption, superior insulation that maintains optimal temperatures year-round, and zero material wastage through intelligent construction processes. Each structure is engineered for exceptional energy efficiency and long-term sustainability.
+                </span>
+                <span className="block">
+                  The result is homes that feel lighter, calmer, and more harmonious with nature—while maintaining superior structural durability and future-readiness. Our buildings are designed for eco-conscious living without compromising on modern comfort, safety, or architectural excellence.
+                </span>
+              </p>
+            </div>
+          </div>
+
+          {/* Image Carousel */}
+          <div className="max-w-7xl mx-auto animate-fade-in">
+            <h3 className="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800 dark:text-gray-200">
+              Explore Our <span className="text-emerald-600">Organic Building</span> Approach
+            </h3>
+            
+            <Carousel
+              opts={{
+                align: "start",
+                loop: true,
+              }}
+              plugins={[
+                Autoplay({
+                  delay: 4000,
+                })
+              ]}
+              className="w-full"
+            >
+              <CarouselContent className="-ml-2 md:-ml-4">
+                {[
+                  { image: organicWallMaterials, caption: "Organic Wall Materials" },
+                  { image: ecoInsulatedStructure, caption: "Eco-Insulated 3D Structures" },
+                  { image: roboticGreenConstruction, caption: "Robotic Green Construction" },
+                  { image: naturalCoolingArchitecture, caption: "Natural Cooling Architecture" },
+                  { image: sustainableMidriseFrames, caption: "Sustainable Mid-Rise Frames" },
+                  { image: smartOrganicInterior, caption: "Smart Organic Interiors" },
+                ].map((slide, idx) => (
+                  <CarouselItem key={idx} className="pl-2 md:pl-4 md:basis-1/2 lg:basis-1/3">
+                    <div className="group relative overflow-hidden rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-500 hover:scale-105">
+                      <div className="aspect-[4/3] overflow-hidden">
+                        <img
+                          src={slide.image}
+                          alt={slide.caption}
+                          className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/90 via-emerald-900/40 to-transparent opacity-60 group-hover:opacity-80 transition-opacity duration-500" />
+                      </div>
+                      <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
+                        <h4 className="text-xl font-bold drop-shadow-lg">{slide.caption}</h4>
+                      </div>
+                    </div>
+                  </CarouselItem>
+                ))}
+              </CarouselContent>
+              <CarouselPrevious className="hidden md:flex -left-12 bg-emerald-600 hover:bg-emerald-700 border-emerald-600 text-white" />
+              <CarouselNext className="hidden md:flex -right-12 bg-emerald-600 hover:bg-emerald-700 border-emerald-600 text-white" />
+            </Carousel>
+          </div>
+
+          {/* CTA Button */}
+          <div className="text-center mt-16 animate-fade-in">
+            <Button size="lg" className="bg-gradient-to-r from-emerald-600 to-green-600 hover:from-emerald-700 hover:to-green-700 text-white px-8 py-6 text-lg rounded-full shadow-2xl hover:shadow-emerald-500/50 transition-all duration-300">
+              Discover Organic Living
+            </Button>
           </div>
         </div>
       </section>
