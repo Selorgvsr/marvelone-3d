@@ -951,15 +951,15 @@ const ThreeDPrinting = () => {
 
           {/* Main Content Card */}
           <div className="max-w-6xl mx-auto mb-16">
-            <div className="bg-white/80 dark:bg-gray-900/80 backdrop-blur-xl rounded-3xl shadow-2xl p-8 md:p-12 border border-emerald-200/50 dark:border-emerald-800/50 animate-fade-in">
+            <div className="backdrop-blur-xl rounded-3xl shadow-2xl p-8 md:p-12 border border-emerald-200/50 dark:border-emerald-800/50 animate-fade-in bg-slate-950">
               <p className="text-lg md:text-xl text-gray-800 dark:text-gray-200 leading-relaxed space-y-4">
-                <span className="block">
+                <span className="block text-slate-100">
                   We construct mid-rise and high-rise buildings using non-toxic, organic, and low-carbon materials combined with advanced robotic precision. Our innovative approach creates healthier indoor environments that promote well-being and comfort for all occupants.
                 </span>
-                <span className="block">
+                <span className="block text-slate-100">
                   Our organic homes feature natural cooling systems that reduce energy consumption, superior insulation that maintains optimal temperatures year-round, and zero material wastage through intelligent construction processes. Each structure is engineered for exceptional energy efficiency and long-term sustainability.
                 </span>
-                <span className="block">
+                <span className="block text-slate-100">
                   The result is homes that feel lighter, calmer, and more harmonious with nature—while maintaining superior structural durability and future-readiness. Our buildings are designed for eco-conscious living without compromising on modern comfort, safety, or architectural excellence.
                 </span>
               </p>
@@ -972,43 +972,42 @@ const ThreeDPrinting = () => {
               Explore Our <span className="text-emerald-600">Organic Building</span> Approach
             </h3>
             
-            <Carousel
-              opts={{
-                align: "start",
-                loop: true,
-              }}
-              plugins={[
-                Autoplay({
-                  delay: 4000,
-                })
-              ]}
-              className="w-full"
-            >
+            <Carousel opts={{
+            align: "start",
+            loop: true
+          }} plugins={[Autoplay({
+            delay: 4000
+          })]} className="w-full">
               <CarouselContent className="-ml-2 md:-ml-4">
-                {[
-                  { image: organicWallMaterials, caption: "Organic Wall Materials" },
-                  { image: ecoInsulatedStructure, caption: "Eco-Insulated 3D Structures" },
-                  { image: roboticGreenConstruction, caption: "Robotic Green Construction" },
-                  { image: naturalCoolingArchitecture, caption: "Natural Cooling Architecture" },
-                  { image: sustainableMidriseFrames, caption: "Sustainable Mid-Rise Frames" },
-                  { image: smartOrganicInterior, caption: "Smart Organic Interiors" },
-                ].map((slide, idx) => (
-                  <CarouselItem key={idx} className="pl-2 md:pl-4 md:basis-1/2 lg:basis-1/3">
+                {[{
+                image: organicWallMaterials,
+                caption: "Organic Wall Materials"
+              }, {
+                image: ecoInsulatedStructure,
+                caption: "Eco-Insulated 3D Structures"
+              }, {
+                image: roboticGreenConstruction,
+                caption: "Robotic Green Construction"
+              }, {
+                image: naturalCoolingArchitecture,
+                caption: "Natural Cooling Architecture"
+              }, {
+                image: sustainableMidriseFrames,
+                caption: "Sustainable Mid-Rise Frames"
+              }, {
+                image: smartOrganicInterior,
+                caption: "Smart Organic Interiors"
+              }].map((slide, idx) => <CarouselItem key={idx} className="pl-2 md:pl-4 md:basis-1/2 lg:basis-1/3">
                     <div className="group relative overflow-hidden rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-500 hover:scale-105">
                       <div className="aspect-[4/3] overflow-hidden">
-                        <img
-                          src={slide.image}
-                          alt={slide.caption}
-                          className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                        />
+                        <img src={slide.image} alt={slide.caption} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                         <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/90 via-emerald-900/40 to-transparent opacity-60 group-hover:opacity-80 transition-opacity duration-500" />
                       </div>
                       <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
                         <h4 className="text-xl font-bold drop-shadow-lg">{slide.caption}</h4>
                       </div>
                     </div>
-                  </CarouselItem>
-                ))}
+                  </CarouselItem>)}
               </CarouselContent>
               <CarouselPrevious className="hidden md:flex -left-12 bg-emerald-600 hover:bg-emerald-700 border-emerald-600 text-white" />
               <CarouselNext className="hidden md:flex -right-12 bg-emerald-600 hover:bg-emerald-700 border-emerald-600 text-white" />
