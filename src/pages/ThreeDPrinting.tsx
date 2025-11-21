@@ -45,6 +45,13 @@ import roboticGreenConstruction from "@/assets/robotic-green-construction.jpg";
 import naturalCoolingArchitecture from "@/assets/natural-cooling-architecture.jpg";
 import sustainableMidriseFrames from "@/assets/sustainable-midrise-frames.jpg";
 import smartOrganicInterior from "@/assets/smart-organic-interior.jpg";
+import organic3dPrintingConstruction from "@/assets/organic-3d-printing-construction.jpg";
+import organicNaturalMaterials from "@/assets/organic-natural-materials.jpg";
+import organicArchitectureDesign from "@/assets/organic-architecture-design.jpg";
+import natureIntegratedHome from "@/assets/nature-integrated-home.jpg";
+import sustainableConstructionSite from "@/assets/sustainable-construction-site.jpg";
+import organicSmartHomeExterior from "@/assets/organic-smart-home-exterior.jpg";
+import printedOrganicHome from "@/assets/printed-organic-home.jpg";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 const ThreeDPrinting = () => {
@@ -1255,37 +1262,37 @@ const ThreeDPrinting = () => {
               <CarouselContent>
                 {[
                   {
-                    image: require("@/assets/organic-3d-printing-construction.jpg"),
+                    image: organic3dPrintingConstruction,
                     title: "3D Printing Organic Construction",
                     desc: "Advanced robotic systems building with natural materials",
                   },
                   {
-                    image: require("@/assets/organic-natural-materials.jpg"),
+                    image: organicNaturalMaterials,
                     title: "Natural Building Materials",
                     desc: "Eco-friendly and sustainable construction resources",
                   },
                   {
-                    image: require("@/assets/organic-architecture-design.jpg"),
+                    image: organicArchitectureDesign,
                     title: "Organic Architecture",
                     desc: "Nature-inspired flowing design forms",
                   },
                   {
-                    image: require("@/assets/nature-integrated-home.jpg"),
+                    image: natureIntegratedHome,
                     title: "Nature-Integrated Living",
                     desc: "Homes harmoniously blended with natural surroundings",
                   },
                   {
-                    image: require("@/assets/sustainable-construction-site.jpg"),
+                    image: sustainableConstructionSite,
                     title: "Sustainable Construction",
                     desc: "Green building practices and eco-technologies",
                   },
                   {
-                    image: require("@/assets/organic-smart-home-exterior.jpg"),
+                    image: organicSmartHomeExterior,
                     title: "Smart Organic Homes",
                     desc: "Technology meets natural living",
                   },
                   {
-                    image: require("@/assets/printed-organic-home.jpg"),
+                    image: printedOrganicHome,
                     title: "3D Printed Natural Homes",
                     desc: "Precision construction with organic materials",
                   },
