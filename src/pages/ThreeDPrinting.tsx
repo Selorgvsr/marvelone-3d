@@ -1215,117 +1215,111 @@ const ThreeDPrinting = () => {
         </div>
       </section>
 
-      {/* Organic Homes Section */}
-      <section className="py-24 bg-gradient-to-br from-emerald-50 via-green-50 to-teal-50 dark:from-emerald-950/30 dark:via-green-950/20 dark:to-teal-950/30 overflow-hidden">
-        <div className="container mx-auto px-4">
-          {/* Title & Subtitle */}
+      {/* Organic Home Section */}
+      <section className="py-24 bg-gradient-to-b from-background via-emerald-950/20 to-background relative overflow-hidden">
+        {/* Background Pattern */}
+        <div className="absolute inset-0 opacity-5">
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,rgba(34,197,94,0.3),transparent_70%),radial-gradient(circle_at_70%_50%,rgba(16,185,129,0.3),transparent_70%)]" />
+        </div>
+
+        <div className="container mx-auto px-4 relative z-10">
+          {/* Header */}
           <div className="text-center mb-16 animate-fade-in">
-            <h2 className="text-4xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-emerald-600 via-green-600 to-teal-600 bg-clip-text text-transparent P-4">
-              Organic Homes—Building Naturally, Living Healthily
+            <h2 className="text-4xl md:text-6xl font-bold mb-6">
+              <span className="bg-gradient-to-r from-emerald-500 via-green-500 to-teal-500 bg-clip-text text-transparent">
+                Organic Home
+              </span>
+              <span className="block mt-2 text-foreground">
+                Built with Nature, Printed with Precision
+              </span>
             </h2>
-            <p className="text-xl md:text-2xl font-semibold text-gray-800 dark:text-gray-200 max-w-4xl mx-auto">
-              Mid-rise & High-rise buildings crafted with organic materials and future-ready eco-technologies.
+            <p className="text-xl md:text-2xl text-foreground/80 max-w-4xl mx-auto leading-relaxed">
+              We construct organic homes using advanced 3D printing technology and environmentally safe materials for healthier living.
             </p>
           </div>
 
-          {/* Main Content Card */}
-          <div className="max-w-6xl mx-auto mb-16">
-            <div className="backdrop-blur-xl rounded-3xl shadow-2xl p-8 md:p-12 border border-emerald-200/50 dark:border-emerald-800/50 animate-fade-in bg-slate-950">
-              <p className="text-lg md:text-xl text-gray-800 dark:text-gray-200 leading-relaxed space-y-4">
-                <span className="block text-slate-100">
-                  We construct mid-rise and high-rise buildings using non-toxic, organic, and low-carbon materials
-                  combined with advanced robotic precision. Our innovative approach creates healthier indoor
-                  environments that promote well-being and comfort for all occupants.
-                </span>
-                <span className="block text-slate-100">
-                  Our organic homes feature natural cooling systems that reduce energy consumption, superior insulation
-                  that maintains optimal temperatures year-round, and zero material wastage through intelligent
-                  construction processes. Each structure is engineered for exceptional energy efficiency and long-term
-                  sustainability.
-                </span>
-                <span className="block text-slate-100">
-                  The result is homes that feel lighter, calmer, and more harmonious with nature—while maintaining
-                  superior structural durability and future-readiness. Our buildings are designed for eco-conscious
-                  living without compromising on modern comfort, safety, or architectural excellence.
-                </span>
-              </p>
-            </div>
-          </div>
-
           {/* Image Carousel */}
-          <div className="max-w-7xl mx-auto animate-fade-in">
-            <h3 className="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800 dark:text-gray-200">
-              Explore Our <span className="text-emerald-600">Organic Building</span> Approach
-            </h3>
-
+          <div className="max-w-7xl mx-auto mb-12 animate-fade-in">
             <Carousel
               opts={{
-                align: "start",
+                align: "center",
                 loop: true,
               }}
               plugins={[
                 Autoplay({
-                  delay: 4000,
+                  delay: 5000,
                 }),
               ]}
               className="w-full"
             >
-              <CarouselContent className="-ml-2 md:-ml-4">
+              <CarouselContent>
                 {[
                   {
-                    image: organicWallMaterials,
-                    caption: "Organic Wall Materials",
+                    image: require("@/assets/organic-3d-printing-construction.jpg"),
+                    title: "3D Printing Organic Construction",
+                    desc: "Advanced robotic systems building with natural materials",
                   },
                   {
-                    image: ecoInsulatedStructure,
-                    caption: "Eco-Insulated 3D Structures",
+                    image: require("@/assets/organic-natural-materials.jpg"),
+                    title: "Natural Building Materials",
+                    desc: "Eco-friendly and sustainable construction resources",
                   },
                   {
-                    image: roboticGreenConstruction,
-                    caption: "Robotic Green Construction",
+                    image: require("@/assets/organic-architecture-design.jpg"),
+                    title: "Organic Architecture",
+                    desc: "Nature-inspired flowing design forms",
                   },
                   {
-                    image: naturalCoolingArchitecture,
-                    caption: "Natural Cooling Architecture",
+                    image: require("@/assets/nature-integrated-home.jpg"),
+                    title: "Nature-Integrated Living",
+                    desc: "Homes harmoniously blended with natural surroundings",
                   },
                   {
-                    image: sustainableMidriseFrames,
-                    caption: "Sustainable Mid-Rise Frames",
+                    image: require("@/assets/sustainable-construction-site.jpg"),
+                    title: "Sustainable Construction",
+                    desc: "Green building practices and eco-technologies",
                   },
                   {
-                    image: smartOrganicInterior,
-                    caption: "Smart Organic Interiors",
+                    image: require("@/assets/organic-smart-home-exterior.jpg"),
+                    title: "Smart Organic Homes",
+                    desc: "Technology meets natural living",
+                  },
+                  {
+                    image: require("@/assets/printed-organic-home.jpg"),
+                    title: "3D Printed Natural Homes",
+                    desc: "Precision construction with organic materials",
                   },
                 ].map((slide, idx) => (
-                  <CarouselItem key={idx} className="pl-2 md:pl-4 md:basis-1/2 lg:basis-1/3">
-                    <div className="group relative overflow-hidden rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-500 hover:scale-105">
-                      <div className="aspect-[4/3] overflow-hidden">
+                  <CarouselItem key={idx} className="md:basis-1/2 lg:basis-1/3">
+                    <div className="group relative overflow-hidden rounded-3xl shadow-2xl hover:shadow-emerald-500/20 transition-all duration-500 hover:scale-[1.02] border border-emerald-500/10">
+                      <div className="aspect-video overflow-hidden">
                         <img
                           src={slide.image}
-                          alt={slide.caption}
+                          alt={slide.title}
                           className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                         />
-                        <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/90 via-emerald-900/40 to-transparent opacity-60 group-hover:opacity-80 transition-opacity duration-500" />
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent" />
                       </div>
                       <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
-                        <h4 className="text-xl font-bold drop-shadow-lg">{slide.caption}</h4>
+                        <h3 className="text-2xl font-bold mb-2 drop-shadow-lg">{slide.title}</h3>
+                        <p className="text-sm text-white/90 drop-shadow-md">{slide.desc}</p>
                       </div>
                     </div>
                   </CarouselItem>
                 ))}
               </CarouselContent>
-              <CarouselPrevious className="hidden md:flex -left-12 bg-emerald-600 hover:bg-emerald-700 border-emerald-600 text-white" />
-              <CarouselNext className="hidden md:flex -right-12 bg-emerald-600 hover:bg-emerald-700 border-emerald-600 text-white" />
+              <CarouselPrevious className="hidden md:flex -left-12 bg-emerald-600 hover:bg-emerald-700 border-emerald-600 text-white shadow-xl" />
+              <CarouselNext className="hidden md:flex -right-12 bg-emerald-600 hover:bg-emerald-700 border-emerald-600 text-white shadow-xl" />
             </Carousel>
           </div>
 
           {/* CTA Button */}
-          <div className="text-center mt-16 animate-fade-in">
+          <div className="text-center animate-fade-in">
             <Button
               size="lg"
-              className="bg-gradient-to-r from-emerald-600 to-green-600 hover:from-emerald-700 hover:to-green-700 text-white px-8 py-6 text-lg rounded-full shadow-2xl hover:shadow-emerald-500/50 transition-all duration-300"
+              className="bg-gradient-to-r from-emerald-600 to-green-600 hover:from-emerald-700 hover:to-green-700 text-white px-10 py-7 text-xl rounded-full shadow-2xl hover:shadow-emerald-500/50 transition-all duration-300 hover:scale-105"
             >
-              Discover Organic Living
+              Explore Organic Homes
             </Button>
           </div>
         </div>
