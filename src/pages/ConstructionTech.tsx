@@ -40,6 +40,9 @@ const ConstructionTech = () => {
         </div>
       </section>
 
+      {/* Robotic Construction Process & Equipment */}
+      <RoboticConstructionProcess />
+
       {/* Section 1: What We Do */}
       <WhatWeDo />
 
@@ -67,10 +70,7 @@ const ConstructionTech = () => {
       {/* Section 9: Phase 7 */}
       <PhaseSeven />
 
-      {/* Section 10: Robotic Construction Process */}
-      <RoboticConstructionProcess />
-
-      {/* Section 11: Site Plan */}
+      {/* Section 10: Site Plan */}
       <SitePlan />
 
       {/* CTA Section */}
