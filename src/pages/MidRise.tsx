@@ -290,6 +290,10 @@ const MidRise = () => {
             title: "Drone Surveillance",
             desc: "Aerial monitoring and progress tracking with AI-powered insights",
             gradient: "from-orange-500/20 to-red-500/20"
+          }, {
+            title: "Mivan Formwork",
+            desc: "Aluminum formwork system for rapid, high-quality concrete construction with superior finish and dimensional accuracy",
+            gradient: "from-yellow-500/20 to-amber-500/20"
           }].map((item, idx) => <Card key={idx} className={`p-6 hover-scale animate-fade-in bg-gradient-to-br ${item.gradient} backdrop-blur-sm border-2`} style={{
             animationDelay: `${idx * 0.1}s`
           }}>
