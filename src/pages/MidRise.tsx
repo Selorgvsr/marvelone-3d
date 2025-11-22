@@ -273,7 +273,7 @@ const MidRise = () => {
             </p>
           </div>
 
-          <div className="grid lg:grid-cols-4 md:grid-cols-2 gap-6 mb-12">
+          <div className="grid lg:grid-cols-4 md:grid-cols-2 gap-6 mb-12 text-slate-100 bg-slate-50">
             {[{
             title: "BIM Modeling",
             desc: "Complete 3D digital twins for precise planning and clash detection",
