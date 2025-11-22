@@ -298,7 +298,7 @@ const MidRise = () => {
             animationDelay: `${idx * 0.1}s`
           }}>
                 <h3 className="text-xl font-bold mb-3 text-foreground">{item.title}</h3>
-                <p className="text-muted-foreground text-sm">{item.desc}</p>
+                <p className="text-sm text-gray-900">{item.desc}</p>
               </Card>)}
           </div>
 
