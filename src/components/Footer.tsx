@@ -3,12 +3,12 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import logo from "@/assets/marvelone-logo.svg";
 import { cn } from "@/lib/utils";
-
 interface FooterProps {
   className?: string;
 }
-
-const Footer = ({ className }: FooterProps) => {
+const Footer = ({
+  className
+}: FooterProps) => {
   const currentYear = new Date().getFullYear();
   return <footer className={cn("bg-gradient-to-b from-[#0a1628] to-[#050b16] text-primary-foreground py-16", className)}>
       <div className="container mx-auto px-4 bg-emerald-500">
