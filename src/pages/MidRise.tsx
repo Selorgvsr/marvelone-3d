@@ -526,19 +526,7 @@ const MidRise = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-b from-muted/20 to-background">
-        <div className="container mx-auto px-4">
-          <Card className="p-12 text-center bg-gradient-to-br from-primary/10 via-accent/10 to-primary/5 border-2 animate-fade-in">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-foreground">Ready to Build Your Urban Vision?</h2>
-            <p className="text-muted-foreground text-lg mb-8 max-w-2xl mx-auto">
-              Partner with us to create exceptional mid-rise developments that set new standards in urban living.
-            </p>
-            <button className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-4 rounded-lg transition-all hover-scale">
-              Start Your Project
-            </button>
-          </Card>
-        </div>
-      </section>
+      
 
       <Footer className="bg-emerald-500" />
     </div>;
