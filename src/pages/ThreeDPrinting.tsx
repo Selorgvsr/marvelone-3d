@@ -1255,65 +1255,33 @@ const ThreeDPrinting = () => {
               <div className="relative bg-background/80 backdrop-blur-xl border border-emerald-500/20 rounded-3xl p-8 md:p-12 shadow-2xl">
                 <div className="flex items-start gap-6 mb-6">
                   <div className="flex-shrink-0 w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-500 to-green-600 flex items-center justify-center shadow-lg">
-                    <Bot className="h-8 w-8 text-white" />
+                    <Leaf className="h-8 w-8 text-white" />
                   </div>
                   <div>
                     <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-4">
-                      The Future of Robotic Construction
+                      Organic Homes Powered by 3D Printing Technology
                     </h3>
                     <div className="h-1 w-24 bg-gradient-to-r from-emerald-500 to-green-500 rounded-full" />
                   </div>
                 </div>
                 
-                <p className="text-lg md:text-xl text-foreground/90 leading-relaxed mb-6">
-                  Experience the future of construction where <span className="text-emerald-500 font-semibold">intelligent robots build with unmatched precision, speed, and consistency</span>. Our advanced robotic ecosystem transforms traditional building into a fully automated, data-driven workflow powered by AI, drones, and smart machinery.
-                </p>
-                
-                <div className="grid md:grid-cols-2 gap-6 mb-6">
-                  <div className="flex items-start gap-4">
-                    <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-emerald-500/10 flex items-center justify-center">
-                      <Zap className="h-5 w-5 text-emerald-500" />
-                    </div>
-                    <div>
-                      <h4 className="font-semibold text-foreground mb-1">Millimeter Accuracy</h4>
-                      <p className="text-sm text-foreground/70">Every stage executed with precision for stronger, safer structures</p>
-                    </div>
-                  </div>
+                <div className="space-y-5 text-lg md:text-xl text-foreground/90 leading-relaxed">
+                  <p>
+                    Our Organic Homes combine the <span className="text-emerald-500 font-semibold">purity of natural materials</span> with the precision of advanced 3D printing technology. Using eco-friendly mixes, sustainable aggregates, and low-carbon additives, our machines print structures that are healthier, stronger, and far more energy-efficient.
+                  </p>
                   
-                  <div className="flex items-start gap-4">
-                    <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-emerald-500/10 flex items-center justify-center">
-                      <Clock className="h-5 w-5 text-emerald-500" />
-                    </div>
-                    <div>
-                      <h4 className="font-semibold text-foreground mb-1">24/7 Operation</h4>
-                      <p className="text-sm text-foreground/70">Robots work without fatigue, accelerating timelines dramatically</p>
-                    </div>
-                  </div>
+                  <p>
+                    Every wall is <span className="text-emerald-500 font-semibold">digitally designed and robotically extruded</span> to create naturally breathable, temperature-balanced living spaces. This system reduces cement usage, eliminates construction waste, and delivers a toxin-free environment that supports long-term wellness.
+                  </p>
                   
-                  <div className="flex items-start gap-4">
-                    <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-emerald-500/10 flex items-center justify-center">
-                      <TrendingDown className="h-5 w-5 text-emerald-500" />
-                    </div>
-                    <div>
-                      <h4 className="font-semibold text-foreground mb-1">Cost Efficiency</h4>
-                      <p className="text-sm text-foreground/70">Eliminates errors and reduces manpower needs significantly</p>
-                    </div>
-                  </div>
+                  <p>
+                    3D printing lets us shape <span className="text-emerald-500 font-semibold">organic curves, open spaces, and nature-inspired forms</span> that aren't possible with traditional methods.
+                  </p>
                   
-                  <div className="flex items-start gap-4">
-                    <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-emerald-500/10 flex items-center justify-center">
-                      <Sparkles className="h-5 w-5 text-emerald-500" />
-                    </div>
-                    <div>
-                      <h4 className="font-semibold text-foreground mb-1">Exceptional Quality</h4>
-                      <p className="text-sm text-foreground/70">Data-driven workflow ensures excellence at every step</p>
-                    </div>
-                  </div>
+                  <p className="text-base md:text-lg text-foreground/80 italic pt-4 border-t border-emerald-500/20">
+                    The result is a home that's smart, sustainable, and beautifully aligned with nature—<span className="text-emerald-500 font-semibold not-italic">crafted by machines, made for healthy living.</span>
+                  </p>
                 </div>
-                
-                <p className="text-base md:text-lg text-foreground/80 leading-relaxed italic">
-                  Step into a world where buildings rise seamlessly through automation and engineering excellence. Explore how our robotic construction process reshapes the future of modern infrastructure.
-                </p>
               </div>
             </div>
           </div>
