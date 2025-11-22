@@ -523,7 +523,7 @@ const MidRise = () => {
                   <span className="text-4xl">{item.icon}</span>
                 </div>
                 <h3 className="text-xl font-bold mb-3 text-foreground relative">{item.title}</h3>
-                <p className="text-muted-foreground relative">{item.desc}</p>
+                <p className="relative text-slate-800">{item.desc}</p>
               </Card>)}
           </div>
         </div>
