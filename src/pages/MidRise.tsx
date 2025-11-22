@@ -294,6 +294,10 @@ const MidRise = () => {
             title: "Mivan Formwork",
             desc: "Aluminum formwork system for rapid, high-quality concrete construction with superior finish and dimensional accuracy",
             gradient: "from-yellow-500/20 to-amber-500/20"
+          }, {
+            title: "Precast Components",
+            desc: "Factory-manufactured concrete elements ensuring consistent quality, faster assembly, and reduced on-site construction time.",
+            gradient: "from-indigo-500/20 to-violet-500/20"
           }].map((item, idx) => <Card key={idx} className={`p-6 hover-scale animate-fade-in bg-gradient-to-br ${item.gradient} backdrop-blur-sm border-2`} style={{
             animationDelay: `${idx * 0.1}s`
           }}>
