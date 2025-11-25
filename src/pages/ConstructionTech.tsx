@@ -285,54 +285,164 @@ const PhaseTwo = ({
     ref,
     isVisible
   } = useScrollAnimation();
-  const robots = [{
-    name: "Site Survey Drones",
-    task: "Aerial mapping"
-  }, {
-    name: "Excavation Robots",
-    task: "Grading"
-  }, {
-    name: "Bricklaying Robots",
-    task: "Automated wall construction"
-  }, {
-    name: "Concrete Printing Robots",
-    task: "Wall printing"
-  }, {
-    name: "Rebar Robots",
-    task: "Reinforcement"
-  }, {
-    name: "AGVs",
-    task: "Material movement"
-  }, {
-    name: "Inspection Drones",
-    task: "Quality check"
-  }, {
-    name: "Painting/Plastering Robots",
-    task: "Finishing work"
-  }];
-  return <section id="digital-design" ref={ref} className="py-24 bg-background">
+  
+  const [currentSlide, setCurrentSlide] = React.useState(0);
+  const plugin = React.useRef(
+    Autoplay({ delay: 5000, stopOnInteraction: true })
+  );
+
+  const workflowSteps = [
+    {
+      title: "BIM Modeling in Revit, SketchUp, Rhino",
+      description: "Our digital twin design process integrates structure, electrical, plumbing, HVAC, and IoT layout in a single coordinated model, ensuring seamless collaboration and accuracy.",
+      image: digitalTwinHandover
+    },
+    {
+      title: "Robotic Workflow Planning",
+      description: "Robots, printers, and AGVs are algorithmically planned for optimal sequencing and reduced construction time, maximizing efficiency through smart automation.",
+      image: roboticSlabInstallation
+    },
+    {
+      title: "Site Survey Drones – Aerial Mapping",
+      description: "Drone-based land scanning creates accurate topographical maps and terrain models, providing precise data for planning and construction optimization.",
+      image: droneSurveyMapping
+    },
+    {
+      title: "Excavation Robots – Grading",
+      description: "Autonomous machines perform precise earthwork and leveling with millimeter accuracy, ensuring perfect foundation preparation for construction.",
+      image: excavationRobot
+    },
+    {
+      title: "Bricklaying Robots – Automated Wall Construction",
+      description: "Robotic brick placement delivers faster, more consistent masonry work with precision alignment, reducing construction time while improving quality.",
+      image: foundationRobot
+    },
+    {
+      title: "Concrete Printing Robots – Wall Printing",
+      description: "Layer-by-layer 3D printing technology creates organic and sustainable structures with minimal waste, revolutionizing traditional construction methods.",
+      image: wallPrintingRobot
+    },
+    {
+      title: "Rebar Robots – Reinforcement Automation",
+      description: "Robots tie rebar with pinpoint accuracy to improve structural quality and consistency, ensuring optimal reinforcement in every structure.",
+      image: robotElectricalPlumbing
+    },
+    {
+      title: "AGVs – Material Movement",
+      description: "Autonomous guided vehicles transport materials safely and efficiently across the construction site, eliminating delays and improving logistics.",
+      image: agvMaterialHandling
+    },
+    {
+      title: "Inspection Drones – Quality Check",
+      description: "Drone-based quality and safety inspection provides real-time monitoring and comprehensive coverage of the entire construction site.",
+      image: aiInspectionDrone
+    },
+    {
+      title: "Painting & Plastering Robots – Finishing Work",
+      description: "Robots execute smooth and efficient finishing with consistent quality, delivering perfect surfaces and professional results every time.",
+      image: paintingDroneFinishing
+    }
+  ];
+
+  return <section id="digital-design" ref={ref} className="py-24 bg-gradient-to-br from-slate-50 via-blue-50 to-slate-100">
       <div className="container mx-auto px-4">
         <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <div className="inline-block px-4 py-2 bg-secondary/10 border border-secondary/30 rounded-full mb-4">
-            <span className="text-secondary font-semibold text-sm">PHASE 2</span>
+          <div className="inline-block px-4 py-2 bg-blue-500/10 border border-blue-500/30 rounded-full mb-4">
+            <span className="text-blue-600 font-semibold text-sm">PHASE 2</span>
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-slate-900">
             Digital Design & <span className="text-emerald-500">Robotic Planning</span>
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            BIM modeling in Revit, SketchUp, Rhino — Integrating structure, walls, electrical, plumbing, and IoT
+          <p className="text-xl text-slate-600 max-w-3xl mx-auto">
+            Experience our cutting-edge construction automation workflow
           </p>
         </div>
 
-        <div className={`mb-12 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{
+        <div className={`max-w-6xl mx-auto transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{
         transitionDelay: '200ms'
       }}>
-          <h3 className="text-2xl font-bold mb-6 text-center">Robotic Workflow Planning</h3>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 max-w-6xl mx-auto">
-            {robots.map((robot, index) => <div key={index} className="p-4 bg-gradient-to-br from-secondary/10 to-accent/10 border border-secondary/20 rounded-xl hover:border-secondary/50 transition-all duration-300 hover:shadow-glow">
-                <h4 className="font-bold text-foreground mb-2">{robot.name}</h4>
-                <p className="text-sm text-muted-foreground">{robot.task}</p>
-              </div>)}
+          <Carousel 
+            plugins={[plugin.current]}
+            className="w-full"
+            onMouseEnter={plugin.current.stop}
+            onMouseLeave={plugin.current.reset}
+            opts={{
+              align: "start",
+              loop: true,
+            }}
+          >
+            <CarouselContent>
+              {workflowSteps.map((step, index) => (
+                <CarouselItem key={index}>
+                  <div className="p-1">
+                    <Card className="border-0 shadow-2xl overflow-hidden bg-white">
+                      <CardContent className="p-0">
+                        <div className="grid md:grid-cols-2 gap-0">
+                          {/* Image Section */}
+                          <div className="relative h-[400px] md:h-[500px] overflow-hidden group">
+                            <img 
+                              src={step.image} 
+                              alt={step.title}
+                              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            />
+                            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+                            <div className="absolute bottom-6 left-6 right-6">
+                              <div className="inline-block px-4 py-2 bg-emerald-500/90 backdrop-blur-sm rounded-full mb-3">
+                                <span className="text-white font-bold text-sm">Step {index + 1} of {workflowSteps.length}</span>
+                              </div>
+                            </div>
+                          </div>
+
+                          {/* Content Section */}
+                          <div className="p-8 md:p-12 flex flex-col justify-center bg-gradient-to-br from-white to-blue-50/30">
+                            <h3 className="text-2xl md:text-3xl font-bold text-slate-900 mb-6 leading-tight">
+                              {step.title}
+                            </h3>
+                            <p className="text-slate-600 text-lg leading-relaxed mb-8">
+                              {step.description}
+                            </p>
+                            
+                            {/* Progress Bar */}
+                            <div className="mt-auto">
+                              <div className="flex justify-between items-center mb-2">
+                                <span className="text-sm font-semibold text-slate-500">Progress</span>
+                                <span className="text-sm font-bold text-emerald-600">{Math.round(((index + 1) / workflowSteps.length) * 100)}%</span>
+                              </div>
+                              <div className="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
+                                <div 
+                                  className="h-full bg-gradient-to-r from-emerald-500 to-blue-500 transition-all duration-500 rounded-full"
+                                  style={{ width: `${((index + 1) / workflowSteps.length) * 100}%` }}
+                                ></div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </CardContent>
+                    </Card>
+                  </div>
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+            
+            {/* Navigation Buttons */}
+            <CarouselPrevious className="left-4 h-12 w-12 border-2 border-white bg-white/90 hover:bg-white shadow-xl hover:scale-110 transition-all" />
+            <CarouselNext className="right-4 h-12 w-12 border-2 border-white bg-white/90 hover:bg-white shadow-xl hover:scale-110 transition-all" />
+          </Carousel>
+
+          {/* Dot Indicators */}
+          <div className="flex justify-center gap-2 mt-8">
+            {workflowSteps.map((_, index) => (
+              <button
+                key={index}
+                className={`h-2.5 rounded-full transition-all duration-300 ${
+                  index === currentSlide 
+                    ? 'w-8 bg-emerald-500' 
+                    : 'w-2.5 bg-slate-300 hover:bg-slate-400'
+                }`}
+                onClick={() => setCurrentSlide(index)}
+                aria-label={`Go to slide ${index + 1}`}
+              />
+            ))}
           </div>
         </div>
       </div>
