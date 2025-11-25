@@ -9,6 +9,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import constructionTechHero from "@/assets/construction-tech-hero.jpg";
 import droneSurveyMapping from "@/assets/drone-survey-mapping.jpg";
+import droneAerialSurvey from "@/assets/drone-aerial-survey.jpg";
 import excavationRobot from "@/assets/excavation-robot.jpg";
 import foundationRobot from "@/assets/foundation-robot.jpg";
 import wallPrintingRobot from "@/assets/3d-wall-printing-robot.jpg";
@@ -302,7 +303,7 @@ const PhaseTwo = ({
   }, {
     title: "Site Survey Drones – Aerial Mapping",
     description: "Drone-based land scanning creates accurate topographical maps and terrain models, providing precise data for planning and construction optimization.",
-    image: droneSurveyMapping
+    image: droneAerialSurvey
   }, {
     title: "Excavation Robots – Grading",
     description: "Autonomous machines perform precise earthwork and leveling with millimeter accuracy, ensuring perfect foundation preparation for construction.",
