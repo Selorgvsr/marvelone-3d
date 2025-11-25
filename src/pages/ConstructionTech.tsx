@@ -11,6 +11,7 @@ import constructionTechHero from "@/assets/construction-tech-hero.jpg";
 import droneSurveyMapping from "@/assets/drone-survey-mapping.jpg";
 import droneAerialSurvey from "@/assets/drone-aerial-survey.jpg";
 import excavationRobot from "@/assets/excavation-robot.jpg";
+import excavationGrading from "@/assets/excavation-grading.jpg";
 import foundationRobot from "@/assets/foundation-robot.jpg";
 import wallPrintingRobot from "@/assets/3d-wall-printing-robot.jpg";
 import agvMaterialHandling from "@/assets/agv-material-handling.jpg";
@@ -307,7 +308,7 @@ const PhaseTwo = ({
   }, {
     title: "Excavation Robots – Grading",
     description: "Autonomous machines perform precise earthwork and leveling with millimeter accuracy, ensuring perfect foundation preparation for construction.",
-    image: excavationRobot
+    image: excavationGrading
   }, {
     title: "Bricklaying Robots – Automated Wall Construction",
     description: "Robotic brick placement delivers faster, more consistent masonry work with precision alignment, reducing construction time while improving quality.",
