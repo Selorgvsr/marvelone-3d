@@ -285,65 +285,52 @@ const PhaseTwo = ({
     ref,
     isVisible
   } = useScrollAnimation();
-  
   const [currentSlide, setCurrentSlide] = React.useState(0);
-  const plugin = React.useRef(
-    Autoplay({ delay: 5000, stopOnInteraction: true })
-  );
-
-  const workflowSteps = [
-    {
-      title: "BIM Modeling in Revit, SketchUp, Rhino",
-      description: "Our digital twin design process integrates structure, electrical, plumbing, HVAC, and IoT layout in a single coordinated model, ensuring seamless collaboration and accuracy.",
-      image: digitalTwinHandover
-    },
-    {
-      title: "Robotic Workflow Planning",
-      description: "Robots, printers, and AGVs are algorithmically planned for optimal sequencing and reduced construction time, maximizing efficiency through smart automation.",
-      image: roboticSlabInstallation
-    },
-    {
-      title: "Site Survey Drones – Aerial Mapping",
-      description: "Drone-based land scanning creates accurate topographical maps and terrain models, providing precise data for planning and construction optimization.",
-      image: droneSurveyMapping
-    },
-    {
-      title: "Excavation Robots – Grading",
-      description: "Autonomous machines perform precise earthwork and leveling with millimeter accuracy, ensuring perfect foundation preparation for construction.",
-      image: excavationRobot
-    },
-    {
-      title: "Bricklaying Robots – Automated Wall Construction",
-      description: "Robotic brick placement delivers faster, more consistent masonry work with precision alignment, reducing construction time while improving quality.",
-      image: foundationRobot
-    },
-    {
-      title: "Concrete Printing Robots – Wall Printing",
-      description: "Layer-by-layer 3D printing technology creates organic and sustainable structures with minimal waste, revolutionizing traditional construction methods.",
-      image: wallPrintingRobot
-    },
-    {
-      title: "Rebar Robots – Reinforcement Automation",
-      description: "Robots tie rebar with pinpoint accuracy to improve structural quality and consistency, ensuring optimal reinforcement in every structure.",
-      image: robotElectricalPlumbing
-    },
-    {
-      title: "AGVs – Material Movement",
-      description: "Autonomous guided vehicles transport materials safely and efficiently across the construction site, eliminating delays and improving logistics.",
-      image: agvMaterialHandling
-    },
-    {
-      title: "Inspection Drones – Quality Check",
-      description: "Drone-based quality and safety inspection provides real-time monitoring and comprehensive coverage of the entire construction site.",
-      image: aiInspectionDrone
-    },
-    {
-      title: "Painting & Plastering Robots – Finishing Work",
-      description: "Robots execute smooth and efficient finishing with consistent quality, delivering perfect surfaces and professional results every time.",
-      image: paintingDroneFinishing
-    }
-  ];
-
+  const plugin = React.useRef(Autoplay({
+    delay: 5000,
+    stopOnInteraction: true
+  }));
+  const workflowSteps = [{
+    title: "BIM Modeling in Revit, SketchUp, Rhino",
+    description: "Our digital twin design process integrates structure, electrical, plumbing, HVAC, and IoT layout in a single coordinated model, ensuring seamless collaboration and accuracy.",
+    image: digitalTwinHandover
+  }, {
+    title: "Robotic Workflow Planning",
+    description: "Robots, printers, and AGVs are algorithmically planned for optimal sequencing and reduced construction time, maximizing efficiency through smart automation.",
+    image: roboticSlabInstallation
+  }, {
+    title: "Site Survey Drones – Aerial Mapping",
+    description: "Drone-based land scanning creates accurate topographical maps and terrain models, providing precise data for planning and construction optimization.",
+    image: droneSurveyMapping
+  }, {
+    title: "Excavation Robots – Grading",
+    description: "Autonomous machines perform precise earthwork and leveling with millimeter accuracy, ensuring perfect foundation preparation for construction.",
+    image: excavationRobot
+  }, {
+    title: "Bricklaying Robots – Automated Wall Construction",
+    description: "Robotic brick placement delivers faster, more consistent masonry work with precision alignment, reducing construction time while improving quality.",
+    image: foundationRobot
+  }, {
+    title: "Concrete Printing Robots – Wall Printing",
+    description: "Layer-by-layer 3D printing technology creates organic and sustainable structures with minimal waste, revolutionizing traditional construction methods.",
+    image: wallPrintingRobot
+  }, {
+    title: "Rebar Robots – Reinforcement Automation",
+    description: "Robots tie rebar with pinpoint accuracy to improve structural quality and consistency, ensuring optimal reinforcement in every structure.",
+    image: robotElectricalPlumbing
+  }, {
+    title: "AGVs – Material Movement",
+    description: "Autonomous guided vehicles transport materials safely and efficiently across the construction site, eliminating delays and improving logistics.",
+    image: agvMaterialHandling
+  }, {
+    title: "Inspection Drones – Quality Check",
+    description: "Drone-based quality and safety inspection provides real-time monitoring and comprehensive coverage of the entire construction site.",
+    image: aiInspectionDrone
+  }, {
+    title: "Painting & Plastering Robots – Finishing Work",
+    description: "Robots execute smooth and efficient finishing with consistent quality, delivering perfect surfaces and professional results every time.",
+    image: paintingDroneFinishing
+  }];
   return <section id="digital-design" ref={ref} className="py-24 bg-gradient-to-br from-slate-50 via-blue-50 to-slate-100">
       <div className="container mx-auto px-4">
         <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
@@ -361,30 +348,19 @@ const PhaseTwo = ({
         <div className={`max-w-6xl mx-auto transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{
         transitionDelay: '200ms'
       }}>
-          <Carousel 
-            plugins={[plugin.current]}
-            className="w-full"
-            onMouseEnter={plugin.current.stop}
-            onMouseLeave={plugin.current.reset}
-            opts={{
-              align: "start",
-              loop: true,
-            }}
-          >
+          <Carousel plugins={[plugin.current]} className="w-full" onMouseEnter={plugin.current.stop} onMouseLeave={plugin.current.reset} opts={{
+          align: "start",
+          loop: true
+        }}>
             <CarouselContent>
-              {workflowSteps.map((step, index) => (
-                <CarouselItem key={index}>
+              {workflowSteps.map((step, index) => <CarouselItem key={index}>
                   <div className="p-1">
                     <Card className="border-0 shadow-2xl overflow-hidden bg-white">
                       <CardContent className="p-0">
                         <div className="grid md:grid-cols-2 gap-0">
                           {/* Image Section */}
                           <div className="relative h-[400px] md:h-[500px] overflow-hidden group">
-                            <img 
-                              src={step.image} 
-                              alt={step.title}
-                              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                            />
+                            <img src={step.image} alt={step.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
                             <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
                             <div className="absolute bottom-6 left-6 right-6">
                               <div className="inline-block px-4 py-2 bg-emerald-500/90 backdrop-blur-sm rounded-full mb-3">
@@ -394,7 +370,7 @@ const PhaseTwo = ({
                           </div>
 
                           {/* Content Section */}
-                          <div className="p-8 md:p-12 flex flex-col justify-center bg-gradient-to-br from-white to-blue-50/30">
+                          <div className="p-8 md:p-12 flex flex-col justify-center bg-gradient-to-br from-white to-blue-50/30 bg-gray-950">
                             <h3 className="text-2xl md:text-3xl font-bold text-slate-900 mb-6 leading-tight">
                               {step.title}
                             </h3>
@@ -406,13 +382,12 @@ const PhaseTwo = ({
                             <div className="mt-auto">
                               <div className="flex justify-between items-center mb-2">
                                 <span className="text-sm font-semibold text-slate-500">Progress</span>
-                                <span className="text-sm font-bold text-emerald-600">{Math.round(((index + 1) / workflowSteps.length) * 100)}%</span>
+                                <span className="text-sm font-bold text-emerald-600">{Math.round((index + 1) / workflowSteps.length * 100)}%</span>
                               </div>
                               <div className="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
-                                <div 
-                                  className="h-full bg-gradient-to-r from-emerald-500 to-blue-500 transition-all duration-500 rounded-full"
-                                  style={{ width: `${((index + 1) / workflowSteps.length) * 100}%` }}
-                                ></div>
+                                <div className="h-full bg-gradient-to-r from-emerald-500 to-blue-500 transition-all duration-500 rounded-full" style={{
+                              width: `${(index + 1) / workflowSteps.length * 100}%`
+                            }}></div>
                               </div>
                             </div>
                           </div>
@@ -420,8 +395,7 @@ const PhaseTwo = ({
                       </CardContent>
                     </Card>
                   </div>
-                </CarouselItem>
-              ))}
+                </CarouselItem>)}
             </CarouselContent>
             
             {/* Navigation Buttons */}
@@ -431,18 +405,7 @@ const PhaseTwo = ({
 
           {/* Dot Indicators */}
           <div className="flex justify-center gap-2 mt-8">
-            {workflowSteps.map((_, index) => (
-              <button
-                key={index}
-                className={`h-2.5 rounded-full transition-all duration-300 ${
-                  index === currentSlide 
-                    ? 'w-8 bg-emerald-500' 
-                    : 'w-2.5 bg-slate-300 hover:bg-slate-400'
-                }`}
-                onClick={() => setCurrentSlide(index)}
-                aria-label={`Go to slide ${index + 1}`}
-              />
-            ))}
+            {workflowSteps.map((_, index) => <button key={index} className={`h-2.5 rounded-full transition-all duration-300 ${index === currentSlide ? 'w-8 bg-emerald-500' : 'w-2.5 bg-slate-300 hover:bg-slate-400'}`} onClick={() => setCurrentSlide(index)} aria-label={`Go to slide ${index + 1}`} />)}
           </div>
         </div>
       </div>
@@ -647,111 +610,99 @@ const PhaseSeven = () => {
     </section>;
 };
 const RoboticConstructionProcess = () => {
-  const { ref, isVisible } = useScrollAnimation();
+  const {
+    ref,
+    isVisible
+  } = useScrollAnimation();
   const [currentSlide, setCurrentSlide] = React.useState(0);
   const [api, setApi] = React.useState<any>();
-  
-  const constructionSteps = [
-    {
-      step: 1,
-      title: "Site Survey & Mapping",
-      equipment: "Survey Drones, LiDAR Drones",
-      purpose: "3D terrain model, slope detection, digital mapping",
-      image: droneSurveyMapping,
-      description: "Advanced drones equipped with LiDAR technology scan the entire construction site, creating precise 3D terrain models and detecting slopes for optimal foundation planning."
-    },
-    {
-      step: 2,
-      title: "Ground Preparation & Excavation",
-      equipment: "Excavation Robots, Grading Robots",
-      purpose: "Leveling, digging, trenching",
-      image: excavationRobot,
-      description: "Autonomous excavation robots perform precise ground preparation, leveling terrain with millimeter accuracy while AI-driven grading systems ensure optimal foundation conditions."
-    },
-    {
-      step: 3,
-      title: "Foundation Construction",
-      equipment: "Robotic Concrete Arm, ATS Laser Alignment",
-      purpose: "Precise foundation pouring, markings",
-      image: foundationRobot,
-      description: "Robotic concrete arms with laser alignment systems pour foundations with unprecedented precision, ensuring structural integrity from the ground up with automated quality checks."
-    },
-    {
-      step: 4,
-      title: "Wall Construction",
-      equipment: "3D Concrete Printing Robot, Bricklaying Robot, Rebar Robot",
-      purpose: "Fast construction with ±2 mm accuracy",
-      image: wallPrintingRobot,
-      description: "Advanced 3D printing robots and automated bricklaying systems construct walls at incredible speed while maintaining ±2mm precision, eliminating human error and material waste."
-    },
-    {
-      step: 5,
-      title: "Material Handling",
-      equipment: "AGVs, Material Handling Robots, Robotic Lifters",
-      purpose: "Automatic movement of steel, panels, cement",
-      image: agvMaterialHandling,
-      description: "Autonomous Guided Vehicles (AGVs) and material handling robots efficiently transport construction materials across the site, optimizing logistics and reducing manual labor requirements."
-    },
-    {
-      step: 6,
-      title: "Slab & Roof Installation",
-      equipment: "Robotic Lifting Arms, Laser Alignment Bots",
-      purpose: "Slab positioning, roof placement",
-      image: roboticSlabInstallation,
-      description: "Massive robotic cranes with laser-guided positioning systems install slabs and roofing components with precision, ensuring perfect alignment and structural integrity at every level."
-    },
-    {
-      step: 7,
-      title: "Electrical & Plumbing",
-      equipment: "Conduit Routing Robots, Pipe Laying Robots",
-      purpose: "Utility installation with robots",
-      image: robotElectricalPlumbing,
-      description: "Specialized robots install electrical conduits and plumbing systems with AI-driven path planning, ensuring optimal routing and compliance with building codes."
-    },
-    {
-      step: 8,
-      title: "Interior & Exterior Finishing",
-      equipment: "Painting Drone, Plastering Robot, Tiling Robot",
-      purpose: "Finishing surfaces at high speed",
-      image: paintingDroneFinishing,
-      description: "Automated painting drones and finishing robots complete interior and exterior surfaces with consistent quality, working continuously to deliver flawless results in record time."
-    },
-    {
-      step: 9,
-      title: "AI Quality Inspection",
-      equipment: "Inspection Drones, Ultrasonic Scan Robots, AI Digital Twin",
-      purpose: "Detect cracks, check alignment, verify structure",
-      image: aiInspectionDrone,
-      description: "AI-powered inspection drones and ultrasonic scanners perform comprehensive quality checks, creating digital twins to detect structural issues and verify construction accuracy."
-    },
-    {
-      step: 10,
-      title: "Final Handover",
-      equipment: "3D Scanning Robot, AI Monitoring Dashboard",
-      purpose: "Create as-built report + digital handover",
-      image: digitalTwinHandover,
-      description: "3D scanning robots create detailed as-built documentation while AI monitoring dashboards provide comprehensive project reports, enabling seamless digital handover to clients."
-    }
-  ];
-
+  const constructionSteps = [{
+    step: 1,
+    title: "Site Survey & Mapping",
+    equipment: "Survey Drones, LiDAR Drones",
+    purpose: "3D terrain model, slope detection, digital mapping",
+    image: droneSurveyMapping,
+    description: "Advanced drones equipped with LiDAR technology scan the entire construction site, creating precise 3D terrain models and detecting slopes for optimal foundation planning."
+  }, {
+    step: 2,
+    title: "Ground Preparation & Excavation",
+    equipment: "Excavation Robots, Grading Robots",
+    purpose: "Leveling, digging, trenching",
+    image: excavationRobot,
+    description: "Autonomous excavation robots perform precise ground preparation, leveling terrain with millimeter accuracy while AI-driven grading systems ensure optimal foundation conditions."
+  }, {
+    step: 3,
+    title: "Foundation Construction",
+    equipment: "Robotic Concrete Arm, ATS Laser Alignment",
+    purpose: "Precise foundation pouring, markings",
+    image: foundationRobot,
+    description: "Robotic concrete arms with laser alignment systems pour foundations with unprecedented precision, ensuring structural integrity from the ground up with automated quality checks."
+  }, {
+    step: 4,
+    title: "Wall Construction",
+    equipment: "3D Concrete Printing Robot, Bricklaying Robot, Rebar Robot",
+    purpose: "Fast construction with ±2 mm accuracy",
+    image: wallPrintingRobot,
+    description: "Advanced 3D printing robots and automated bricklaying systems construct walls at incredible speed while maintaining ±2mm precision, eliminating human error and material waste."
+  }, {
+    step: 5,
+    title: "Material Handling",
+    equipment: "AGVs, Material Handling Robots, Robotic Lifters",
+    purpose: "Automatic movement of steel, panels, cement",
+    image: agvMaterialHandling,
+    description: "Autonomous Guided Vehicles (AGVs) and material handling robots efficiently transport construction materials across the site, optimizing logistics and reducing manual labor requirements."
+  }, {
+    step: 6,
+    title: "Slab & Roof Installation",
+    equipment: "Robotic Lifting Arms, Laser Alignment Bots",
+    purpose: "Slab positioning, roof placement",
+    image: roboticSlabInstallation,
+    description: "Massive robotic cranes with laser-guided positioning systems install slabs and roofing components with precision, ensuring perfect alignment and structural integrity at every level."
+  }, {
+    step: 7,
+    title: "Electrical & Plumbing",
+    equipment: "Conduit Routing Robots, Pipe Laying Robots",
+    purpose: "Utility installation with robots",
+    image: robotElectricalPlumbing,
+    description: "Specialized robots install electrical conduits and plumbing systems with AI-driven path planning, ensuring optimal routing and compliance with building codes."
+  }, {
+    step: 8,
+    title: "Interior & Exterior Finishing",
+    equipment: "Painting Drone, Plastering Robot, Tiling Robot",
+    purpose: "Finishing surfaces at high speed",
+    image: paintingDroneFinishing,
+    description: "Automated painting drones and finishing robots complete interior and exterior surfaces with consistent quality, working continuously to deliver flawless results in record time."
+  }, {
+    step: 9,
+    title: "AI Quality Inspection",
+    equipment: "Inspection Drones, Ultrasonic Scan Robots, AI Digital Twin",
+    purpose: "Detect cracks, check alignment, verify structure",
+    image: aiInspectionDrone,
+    description: "AI-powered inspection drones and ultrasonic scanners perform comprehensive quality checks, creating digital twins to detect structural issues and verify construction accuracy."
+  }, {
+    step: 10,
+    title: "Final Handover",
+    equipment: "3D Scanning Robot, AI Monitoring Dashboard",
+    purpose: "Create as-built report + digital handover",
+    image: digitalTwinHandover,
+    description: "3D scanning robots create detailed as-built documentation while AI monitoring dashboards provide comprehensive project reports, enabling seamless digital handover to clients."
+  }];
   React.useEffect(() => {
     if (!api) return;
-
     api.on("select", () => {
       setCurrentSlide(api.selectedScrollSnap());
     });
   }, [api]);
-
   const scrollToSlide = (index: number) => {
     api?.scrollTo(index);
   };
-
-  return (
-    <section ref={ref} className="py-24 bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 relative overflow-hidden">
+  return <section ref={ref} className="py-24 bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 relative overflow-hidden">
       {/* Animated background effects */}
       <div className="absolute inset-0 opacity-20">
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-cyan-500/30 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-blue-500/30 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1.5s' }}></div>
+        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-blue-500/30 rounded-full blur-3xl animate-pulse" style={{
+        animationDelay: '1.5s'
+      }}></div>
       </div>
 
       <div className="container mx-auto px-4 relative z-10">
@@ -774,31 +725,19 @@ const RoboticConstructionProcess = () => {
 
         {/* Carousel */}
         <div className={`max-w-7xl mx-auto transition-all duration-1000 ${isVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'}`}>
-          <Carousel
-            setApi={setApi}
-            opts={{
-              align: "start",
-              loop: true,
-            }}
-            plugins={[
-              Autoplay({
-                delay: 5000,
-              }),
-            ]}
-            className="w-full"
-          >
+          <Carousel setApi={setApi} opts={{
+          align: "start",
+          loop: true
+        }} plugins={[Autoplay({
+          delay: 5000
+        })]} className="w-full">
             <CarouselContent>
-              {constructionSteps.map((step, index) => (
-                <CarouselItem key={index}>
+              {constructionSteps.map((step, index) => <CarouselItem key={index}>
                   <div className="p-4">
                     <div className="grid md:grid-cols-2 gap-8 items-center bg-gradient-to-br from-slate-800/40 via-slate-900/40 to-blue-900/40 backdrop-blur-xl border border-cyan-500/20 rounded-3xl p-8 shadow-2xl shadow-cyan-500/10 hover:border-cyan-400/40 transition-all duration-500">
                       {/* Image */}
                       <div className="relative group overflow-hidden rounded-2xl">
-                        <img
-                          src={step.image}
-                          alt={step.title}
-                          className="w-full h-[400px] object-cover transition-transform duration-700 group-hover:scale-110"
-                        />
+                        <img src={step.image} alt={step.title} className="w-full h-[400px] object-cover transition-transform duration-700 group-hover:scale-110" />
                         <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                         <div className="absolute top-4 left-4 bg-cyan-500/90 backdrop-blur-sm px-4 py-2 rounded-full">
                           <span className="text-white font-bold text-sm">STEP {step.step}</span>
@@ -838,8 +777,7 @@ const RoboticConstructionProcess = () => {
                       </div>
                     </div>
                   </div>
-                </CarouselItem>
-              ))}
+                </CarouselItem>)}
             </CarouselContent>
             
             {/* Navigation Arrows */}
@@ -849,50 +787,27 @@ const RoboticConstructionProcess = () => {
 
           {/* Timeline Navigation */}
           <div className="mt-12 flex flex-wrap justify-center gap-3">
-            {constructionSteps.map((step, index) => (
-              <button
-                key={index}
-                onClick={() => scrollToSlide(index)}
-                className={`group relative px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-300 ${
-                  currentSlide === index
-                    ? 'bg-gradient-to-r from-cyan-500 to-blue-500 text-white shadow-lg shadow-cyan-500/50 scale-105'
-                    : 'bg-slate-800/50 text-slate-400 border border-slate-700/50 hover:bg-slate-700/50 hover:border-cyan-500/30 hover:text-cyan-400'
-                }`}
-              >
+            {constructionSteps.map((step, index) => <button key={index} onClick={() => scrollToSlide(index)} className={`group relative px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-300 ${currentSlide === index ? 'bg-gradient-to-r from-cyan-500 to-blue-500 text-white shadow-lg shadow-cyan-500/50 scale-105' : 'bg-slate-800/50 text-slate-400 border border-slate-700/50 hover:bg-slate-700/50 hover:border-cyan-500/30 hover:text-cyan-400'}`}>
                 <span className="relative z-10">{step.step}</span>
-                {currentSlide === index && (
-                  <div className="absolute inset-0 bg-gradient-to-r from-cyan-400/20 to-blue-400/20 rounded-xl blur-xl"></div>
-                )}
-              </button>
-            ))}
+                {currentSlide === index && <div className="absolute inset-0 bg-gradient-to-r from-cyan-400/20 to-blue-400/20 rounded-xl blur-xl"></div>}
+              </button>)}
           </div>
 
           {/* Step Labels */}
           <div className="mt-8 grid grid-cols-2 md:grid-cols-5 gap-4 text-center">
-            {constructionSteps.map((step, index) => (
-              <div
-                key={index}
-                className={`transition-all duration-300 ${
-                  currentSlide === index ? 'opacity-100 scale-105' : 'opacity-50 scale-100'
-                }`}
-              >
-                <p className={`text-xs font-medium ${
-                  currentSlide === index ? 'text-cyan-400' : 'text-slate-500'
-                }`}>
+            {constructionSteps.map((step, index) => <div key={index} className={`transition-all duration-300 ${currentSlide === index ? 'opacity-100 scale-105' : 'opacity-50 scale-100'}`}>
+                <p className={`text-xs font-medium ${currentSlide === index ? 'text-cyan-400' : 'text-slate-500'}`}>
                   {step.title}
                 </p>
-              </div>
-            ))}
+              </div>)}
           </div>
         </div>
       </div>
 
       {/* Decorative Elements */}
       <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-cyan-500/50 to-transparent"></div>
-    </section>
-  );
+    </section>;
 };
-
 const SitePlan = () => {
   const {
     ref,
