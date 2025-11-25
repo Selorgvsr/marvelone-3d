@@ -4,7 +4,7 @@ import { Card } from "@/components/ui/card";
 import foundationConcrete from "@/assets/foundation-concrete.jpg";
 import foundationTesting from "@/assets/foundation-testing.jpg";
 import sitPreparation from "@/assets/site-preparation.jpg";
-import midRiseBuilding from "@/assets/mid-rise.jpg";
+import midRiseBuilding from "@/assets/midrise-hero.jpg";
 import printingProcess from "@/assets/printing-process.jpg";
 import smartAutomation from "@/assets/smart-automation.jpg";
 import smartInterior from "@/assets/smart-interior.jpg";
