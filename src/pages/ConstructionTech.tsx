@@ -14,6 +14,7 @@ import foundationRobot from "@/assets/foundation-robot.jpg";
 import wallPrintingRobot from "@/assets/3d-wall-printing-robot.jpg";
 import agvMaterialHandling from "@/assets/agv-material-handling.jpg";
 import roboticSlabInstallation from "@/assets/robotic-slab-installation.jpg";
+import roboticWorkflowPlanning from "@/assets/robotic-workflow-planning.jpg";
 import robotElectricalPlumbing from "@/assets/robot-electrical-plumbing.jpg";
 import paintingDroneFinishing from "@/assets/painting-drone-finishing.jpg";
 import aiInspectionDrone from "@/assets/ai-inspection-drone.jpg";
@@ -297,7 +298,7 @@ const PhaseTwo = ({
   }, {
     title: "Robotic Workflow Planning",
     description: "Robots, printers, and AGVs are algorithmically planned for optimal sequencing and reduced construction time, maximizing efficiency through smart automation.",
-    image: roboticSlabInstallation
+    image: roboticWorkflowPlanning
   }, {
     title: "Site Survey Drones – Aerial Mapping",
     description: "Drone-based land scanning creates accurate topographical maps and terrain models, providing precise data for planning and construction optimization.",
