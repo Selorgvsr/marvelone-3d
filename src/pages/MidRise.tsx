@@ -27,10 +27,7 @@ const MidRise = () => {
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-emerald-500">
             Urban Landscapes
           </h2>
-          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-8 animate-fade-in">
-            Innovative mid-rise construction solutions combining cutting-edge technology, 
-            sustainable practices, and architectural excellence for modern urban living.
-          </p>
+          
         </div>
       </section>
 
