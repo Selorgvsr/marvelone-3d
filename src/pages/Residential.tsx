@@ -35,233 +35,6 @@ const Residential = () => {
         </div>
       </section>
 
-      {/* Elegant Residential Living Spaces */}
-      <section className="py-24 bg-gradient-to-br from-background via-accent/5 to-background">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16 animate-fade-in">
-            <div className="flex items-center justify-center gap-3 mb-6">
-              <div className="h-[2px] w-12 bg-gradient-to-r from-transparent via-primary to-primary rounded-full" />
-              <Home className="w-6 h-6 text-primary" />
-              <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-primary to-primary rounded-full" />
-            </div>
-            <h2 className="text-4xl md:text-5xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-emerald-500">
-                Elegant Residential Living Spaces
-              </span>
-            </h2>
-            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
-              Experience luxurious living with our premium villas and apartments designed for comfort, style, and
-              sophistication
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-8 items-center">
-            <div className="space-y-6 animate-fade-in">
-              <h3 className="text-3xl font-bold text-foreground">Premium Villas & Apartments</h3>
-              <p className="text-muted-foreground leading-relaxed">
-                Our residential properties redefine luxury living with meticulously crafted spaces that blend
-                contemporary architecture with timeless elegance. Each home features spacious layouts, premium finishes,
-                and thoughtful design elements that create an atmosphere of refined comfort.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-                From exclusive villas with private gardens to sophisticated apartments with panoramic views, we deliver
-                residential excellence that exceeds expectations. Every detail is carefully considered to enhance your
-                lifestyle and provide lasting value.
-              </p>
-              <div className="flex flex-wrap gap-4 pt-4">
-                <div className="flex items-center gap-2 text-primary">
-                  <Shield className="w-5 h-5" />
-                  <span className="font-semibold">Premium Quality</span>
-                </div>
-                <div className="flex items-center gap-2 text-primary">
-                  <Heart className="w-5 h-5" />
-                  <span className="font-semibold">Lifestyle Focus</span>
-                </div>
-              </div>
-            </div>
-            <div className="relative group animate-fade-in" style={{
-            animationDelay: "0.2s"
-          }}>
-              <img src={apartmentExterior} alt="Modern Apartment Building" className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500" />
-              <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Sustainable & Eco-Friendly Homes */}
-      <section className="py-24 bg-gradient-to-br from-accent/5 via-background to-accent/5 bg-lime-400">
-        <div className="container mx-auto px-4 text-red-600">
-          <div className="text-center mb-16 animate-fade-in">
-            <div className="flex items-center justify-center gap-3 mb-6">
-              <div className="h-[2px] w-12 bg-gradient-to-r from-transparent via-accent to-accent rounded-full" />
-              <Leaf className="w-6 h-6 text-accent" />
-              <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-accent to-accent rounded-full" />
-            </div>
-            <h2 className="text-4xl md:text-5xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-accent via-primary to-accent bg-clip-text text-emerald-500">
-                Sustainable & Eco-Friendly Homes
-              </span>
-            </h2>
-            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
-              Building a greener future with solar energy, natural materials, and innovative green architecture
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-8 items-center">
-            <div className="relative group animate-fade-in order-2 md:order-1">
-              <img src={ecoHome} alt="Eco-Friendly Home" className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500" />
-              <div className="absolute inset-0 bg-gradient-to-t from-accent/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-            </div>
-            <div className="space-y-6 animate-fade-in order-1 md:order-2" style={{
-            animationDelay: "0.2s"
-          }}>
-              <h3 className="text-3xl font-bold text-foreground">Green Living for a Better Tomorrow</h3>
-              <p className="text-muted-foreground leading-relaxed">
-                Our eco-friendly homes are designed to harmonize with nature while reducing environmental impact. Each
-                property incorporates solar panels for renewable energy, rainwater harvesting systems, and
-                energy-efficient insulation that significantly lowers carbon footprint.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-                We use sustainable, locally-sourced materials and integrate green walls, natural ventilation, and
-                passive cooling techniques. These homes not only benefit the environment but also create healthier
-                living spaces that promote wellness and reduce utility costs.
-              </p>
-              <div className="grid grid-cols-2 gap-4 pt-4">
-                <Card className="bg-card/60 border-accent/30">
-                  <CardContent className="p-4 text-center">
-                    <p className="text-3xl font-bold text-accent mb-1">40%</p>
-                    <p className="text-sm text-muted-foreground">Energy Savings</p>
-                  </CardContent>
-                </Card>
-                <Card className="bg-card/60 border-accent/30">
-                  <CardContent className="p-4 text-center">
-                    <p className="text-3xl font-bold text-accent mb-1">100%</p>
-                    <p className="text-sm text-muted-foreground">Eco Materials</p>
-                  </CardContent>
-                </Card>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Modern Architecture & Interior Design */}
-      <section className="py-24 bg-gradient-to-br from-background via-primary/5 to-background">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16 animate-fade-in">
-            <div className="flex items-center justify-center gap-3 mb-6 text-red-600">
-              <div className="h-[2px] w-12 bg-gradient-to-r from-transparent via-primary to-primary rounded-full" />
-              <Building2 className="w-6 h-6 text-primary" />
-              <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-primary to-primary rounded-full" />
-            </div>
-            <h2 className="text-4xl md:text-5xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-emerald-500">
-                Modern Architecture & Interior Design
-              </span>
-            </h2>
-            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
-              Stunning interiors and exteriors that blend aesthetics with functionality and innovation
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-8 items-center">
-            <div className="space-y-6 animate-fade-in">
-              <h3 className="text-3xl font-bold text-foreground">Timeless Design Meets Innovation</h3>
-              <p className="text-muted-foreground leading-relaxed">
-                Our architectural philosophy combines contemporary aesthetics with functional excellence. Every space is
-                designed to maximize natural light, optimize flow, and create an inviting atmosphere that feels both
-                modern and timeless.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-                From minimalist interiors with clean lines to bold architectural statements, we craft spaces that
-                reflect your personality and lifestyle. Premium materials, sophisticated color palettes, and custom
-                finishes ensure your home is truly one-of-a-kind.
-              </p>
-              <div className="space-y-3 pt-4">
-                <div className="flex items-start gap-3">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2" />
-                  <p className="text-muted-foreground">Open-concept layouts for seamless living</p>
-                </div>
-                <div className="flex items-start gap-3">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2" />
-                  <p className="text-muted-foreground">Floor-to-ceiling windows for natural light</p>
-                </div>
-                <div className="flex items-start gap-3">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2" />
-                  <p className="text-muted-foreground">Custom finishes and premium materials</p>
-                </div>
-              </div>
-            </div>
-            <div className="relative group animate-fade-in" style={{
-            animationDelay: "0.2s"
-          }}>
-              <img src={smartInterior} alt="Modern Interior Design" className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500" />
-              <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Smart Living Solutions */}
-      <section className="py-24 bg-gradient-to-br from-accent/5 via-background to-primary/5 bg-yellow-400">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16 animate-fade-in">
-            <div className="flex items-center justify-center gap-3 mb-6">
-              <div className="h-[2px] w-12 bg-gradient-to-r from-transparent via-primary to-primary rounded-full" />
-              <Lightbulb className="w-6 h-6 text-primary" />
-              <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-primary to-primary rounded-full" />
-            </div>
-            <h2 className="text-4xl md:text-5xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-emerald-500">
-                Smart Living Solutions
-              </span>
-            </h2>
-            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
-              Experience homes that adapt to your lifestyle with intelligent automation and cutting-edge technology
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-8 items-center">
-            <div className="relative group animate-fade-in order-2 md:order-1">
-              <img src={smartAutomation} alt="Smart Home Automation" className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500" />
-              <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-            </div>
-            <div className="space-y-6 animate-fade-in order-1 md:order-2" style={{
-            animationDelay: "0.2s"
-          }}>
-              <h3 className="text-3xl font-bold text-foreground">Technology That Thinks For You</h3>
-              <p className="text-muted-foreground leading-relaxed">
-                Transform your living experience with intelligent home automation systems that provide seamless control
-                over lighting, climate, security, and entertainment. Voice-activated controls and smartphone integration
-                make managing your home effortless.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-                Our smart homes learn your preferences and adapt automatically, creating the perfect ambiance for every
-                moment. Advanced security systems, energy monitoring, and automated schedules ensure peace of mind while
-                optimizing efficiency.
-              </p>
-              <div className="grid grid-cols-2 gap-4 pt-4">
-                <Card className="bg-card/60 border-primary/30 hover:shadow-glow transition-shadow duration-300">
-                  <CardContent className="p-4">
-                    <Lightbulb className="w-8 h-8 text-primary mb-2" />
-                    <p className="font-semibold text-foreground">Smart Lighting</p>
-                    <p className="text-sm text-muted-foreground">Automated ambiance</p>
-                  </CardContent>
-                </Card>
-                <Card className="bg-card/60 border-primary/30 hover:shadow-glow transition-shadow duration-300">
-                  <CardContent className="p-4">
-                    <Shield className="w-8 h-8 text-primary mb-2" />
-                    <p className="font-semibold text-foreground">Security</p>
-                    <p className="text-sm text-muted-foreground">24/7 protection</p>
-                  </CardContent>
-                </Card>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Traditional Construction Section */}
       <section className="py-24 bg-gradient-to-br from-primary/5 via-accent/10 to-background">
         <div className="container mx-auto px-4">
@@ -521,6 +294,233 @@ const Residential = () => {
                       <TreePine className="w-6 h-6 text-accent" />
                     </div>
                     <p className="font-semibold text-sm text-foreground">Eco-Friendly</p>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Elegant Residential Living Spaces */}
+      <section className="py-24 bg-gradient-to-br from-background via-accent/5 to-background">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16 animate-fade-in">
+            <div className="flex items-center justify-center gap-3 mb-6">
+              <div className="h-[2px] w-12 bg-gradient-to-r from-transparent via-primary to-primary rounded-full" />
+              <Home className="w-6 h-6 text-primary" />
+              <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-primary to-primary rounded-full" />
+            </div>
+            <h2 className="text-4xl md:text-5xl font-bold mb-4">
+              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-emerald-500">
+                Elegant Residential Living Spaces
+              </span>
+            </h2>
+            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
+              Experience luxurious living with our premium villas and apartments designed for comfort, style, and
+              sophistication
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8 items-center">
+            <div className="space-y-6 animate-fade-in">
+              <h3 className="text-3xl font-bold text-foreground">Premium Villas & Apartments</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Our residential properties redefine luxury living with meticulously crafted spaces that blend
+                contemporary architecture with timeless elegance. Each home features spacious layouts, premium finishes,
+                and thoughtful design elements that create an atmosphere of refined comfort.
+              </p>
+              <p className="text-muted-foreground leading-relaxed">
+                From exclusive villas with private gardens to sophisticated apartments with panoramic views, we deliver
+                residential excellence that exceeds expectations. Every detail is carefully considered to enhance your
+                lifestyle and provide lasting value.
+              </p>
+              <div className="flex flex-wrap gap-4 pt-4">
+                <div className="flex items-center gap-2 text-primary">
+                  <Shield className="w-5 h-5" />
+                  <span className="font-semibold">Premium Quality</span>
+                </div>
+                <div className="flex items-center gap-2 text-primary">
+                  <Heart className="w-5 h-5" />
+                  <span className="font-semibold">Lifestyle Focus</span>
+                </div>
+              </div>
+            </div>
+            <div className="relative group animate-fade-in" style={{
+            animationDelay: "0.2s"
+          }}>
+              <img src={apartmentExterior} alt="Modern Apartment Building" className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500" />
+              <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Sustainable & Eco-Friendly Homes */}
+      <section className="py-24 bg-gradient-to-br from-accent/5 via-background to-accent/5 bg-lime-400">
+        <div className="container mx-auto px-4 text-red-600">
+          <div className="text-center mb-16 animate-fade-in">
+            <div className="flex items-center justify-center gap-3 mb-6">
+              <div className="h-[2px] w-12 bg-gradient-to-r from-transparent via-accent to-accent rounded-full" />
+              <Leaf className="w-6 h-6 text-accent" />
+              <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-accent to-accent rounded-full" />
+            </div>
+            <h2 className="text-4xl md:text-5xl font-bold mb-4">
+              <span className="bg-gradient-to-r from-accent via-primary to-accent bg-clip-text text-emerald-500">
+                Sustainable & Eco-Friendly Homes
+              </span>
+            </h2>
+            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
+              Building a greener future with solar energy, natural materials, and innovative green architecture
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8 items-center">
+            <div className="relative group animate-fade-in order-2 md:order-1">
+              <img src={ecoHome} alt="Eco-Friendly Home" className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500" />
+              <div className="absolute inset-0 bg-gradient-to-t from-accent/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+            </div>
+            <div className="space-y-6 animate-fade-in order-1 md:order-2" style={{
+            animationDelay: "0.2s"
+          }}>
+              <h3 className="text-3xl font-bold text-foreground">Green Living for a Better Tomorrow</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Our eco-friendly homes are designed to harmonize with nature while reducing environmental impact. Each
+                property incorporates solar panels for renewable energy, rainwater harvesting systems, and
+                energy-efficient insulation that significantly lowers carbon footprint.
+              </p>
+              <p className="text-muted-foreground leading-relaxed">
+                We use sustainable, locally-sourced materials and integrate green walls, natural ventilation, and
+                passive cooling techniques. These homes not only benefit the environment but also create healthier
+                living spaces that promote wellness and reduce utility costs.
+              </p>
+              <div className="grid grid-cols-2 gap-4 pt-4">
+                <Card className="bg-card/60 border-accent/30">
+                  <CardContent className="p-4 text-center">
+                    <p className="text-3xl font-bold text-accent mb-1">40%</p>
+                    <p className="text-sm text-muted-foreground">Energy Savings</p>
+                  </CardContent>
+                </Card>
+                <Card className="bg-card/60 border-accent/30">
+                  <CardContent className="p-4 text-center">
+                    <p className="text-3xl font-bold text-accent mb-1">100%</p>
+                    <p className="text-sm text-muted-foreground">Eco Materials</p>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Modern Architecture & Interior Design */}
+      <section className="py-24 bg-gradient-to-br from-background via-primary/5 to-background">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16 animate-fade-in">
+            <div className="flex items-center justify-center gap-3 mb-6 text-red-600">
+              <div className="h-[2px] w-12 bg-gradient-to-r from-transparent via-primary to-primary rounded-full" />
+              <Building2 className="w-6 h-6 text-primary" />
+              <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-primary to-primary rounded-full" />
+            </div>
+            <h2 className="text-4xl md:text-5xl font-bold mb-4">
+              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-emerald-500">
+                Modern Architecture & Interior Design
+              </span>
+            </h2>
+            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
+              Stunning interiors and exteriors that blend aesthetics with functionality and innovation
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8 items-center">
+            <div className="space-y-6 animate-fade-in">
+              <h3 className="text-3xl font-bold text-foreground">Timeless Design Meets Innovation</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Our architectural philosophy combines contemporary aesthetics with functional excellence. Every space is
+                designed to maximize natural light, optimize flow, and create an inviting atmosphere that feels both
+                modern and timeless.
+              </p>
+              <p className="text-muted-foreground leading-relaxed">
+                From minimalist interiors with clean lines to bold architectural statements, we craft spaces that
+                reflect your personality and lifestyle. Premium materials, sophisticated color palettes, and custom
+                finishes ensure your home is truly one-of-a-kind.
+              </p>
+              <div className="space-y-3 pt-4">
+                <div className="flex items-start gap-3">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2" />
+                  <p className="text-muted-foreground">Open-concept layouts for seamless living</p>
+                </div>
+                <div className="flex items-start gap-3">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2" />
+                  <p className="text-muted-foreground">Floor-to-ceiling windows for natural light</p>
+                </div>
+                <div className="flex items-start gap-3">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2" />
+                  <p className="text-muted-foreground">Custom finishes and premium materials</p>
+                </div>
+              </div>
+            </div>
+            <div className="relative group animate-fade-in" style={{
+            animationDelay: "0.2s"
+          }}>
+              <img src={smartInterior} alt="Modern Interior Design" className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500" />
+              <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Smart Living Solutions */}
+      <section className="py-24 bg-gradient-to-br from-accent/5 via-background to-primary/5 bg-yellow-400">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16 animate-fade-in">
+            <div className="flex items-center justify-center gap-3 mb-6">
+              <div className="h-[2px] w-12 bg-gradient-to-r from-transparent via-primary to-primary rounded-full" />
+              <Lightbulb className="w-6 h-6 text-primary" />
+              <div className="h-[2px] w-12 bg-gradient-to-l from-transparent via-primary to-primary rounded-full" />
+            </div>
+            <h2 className="text-4xl md:text-5xl font-bold mb-4">
+              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-emerald-500">
+                Smart Living Solutions
+              </span>
+            </h2>
+            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
+              Experience homes that adapt to your lifestyle with intelligent automation and cutting-edge technology
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8 items-center">
+            <div className="relative group animate-fade-in order-2 md:order-1">
+              <img src={smartAutomation} alt="Smart Home Automation" className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500" />
+              <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+            </div>
+            <div className="space-y-6 animate-fade-in order-1 md:order-2" style={{
+            animationDelay: "0.2s"
+          }}>
+              <h3 className="text-3xl font-bold text-foreground">Technology That Thinks For You</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Transform your living experience with intelligent home automation systems that provide seamless control
+                over lighting, climate, security, and entertainment. Voice-activated controls and smartphone integration
+                make managing your home effortless.
+              </p>
+              <p className="text-muted-foreground leading-relaxed">
+                Our smart homes learn your preferences and adapt automatically, creating the perfect ambiance for every
+                moment. Advanced security systems, energy monitoring, and automated schedules ensure peace of mind while
+                optimizing efficiency.
+              </p>
+              <div className="grid grid-cols-2 gap-4 pt-4">
+                <Card className="bg-card/60 border-primary/30 hover:shadow-glow transition-shadow duration-300">
+                  <CardContent className="p-4">
+                    <Lightbulb className="w-8 h-8 text-primary mb-2" />
+                    <p className="font-semibold text-foreground">Smart Lighting</p>
+                    <p className="text-sm text-muted-foreground">Automated ambiance</p>
+                  </CardContent>
+                </Card>
+                <Card className="bg-card/60 border-primary/30 hover:shadow-glow transition-shadow duration-300">
+                  <CardContent className="p-4">
+                    <Shield className="w-8 h-8 text-primary mb-2" />
+                    <p className="font-semibold text-foreground">Security</p>
+                    <p className="text-sm text-muted-foreground">24/7 protection</p>
                   </CardContent>
                 </Card>
               </div>
