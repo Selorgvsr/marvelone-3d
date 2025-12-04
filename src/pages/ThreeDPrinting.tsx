@@ -532,9 +532,8 @@ const ThreeDPrinting = () => {
           <div style={{
           animationDelay: "0.4s"
         }} className="text-center bg-gradient-to-r from-primary/20 via-accent/20 to-primary/20 border border-primary/30 rounded-2xl p-6 animate-fade-in bg-red-400">
-            <p className="text-xl font-bold text-foreground">
-              ⏱ <span className="text-red-600">1,000–1,500 sq. ft</span> printed in{" "}
-              <span className="text-red-600">48–72 hours</span>
+            <p className="text-lg text-foreground leading-relaxed">
+              Your home is printed in days, not months—beautiful organic curves, integrated smart systems, lower energy bills, and a healthier, eco-friendly living environment.
             </p>
           </div>
         </div>
