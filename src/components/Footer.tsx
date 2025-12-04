@@ -35,7 +35,7 @@ const Footer = ({
           <div className="bg-slate-50">
             <h4 className="font-semibold text-lg mb-4 text-zinc-900">Company</h4>
             <ul className="space-y-3">
-              <li className="text-zinc-950 bg-indigo-700"><a href="/about" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">About Us</a></li>
+              <li className="bg-indigo-700 text-card-foreground"><a href="/about" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">About Us</a></li>
               <li className="text-neutral-950 bg-indigo-700"><a href="/sustainability" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Sustainability</a></li>
               <li className="text-neutral-950 bg-indigo-700"><a href="/safety" className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">Safety</a></li>
               
