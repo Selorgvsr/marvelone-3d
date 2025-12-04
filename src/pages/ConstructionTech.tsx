@@ -80,7 +80,7 @@ const ConstructionTech = () => {
       {/* CTA Section */}
       <CTASection />
 
-      <Footer className="bg-emerald-500" />
+      <Footer />
     </div>;
 };
 const WhatWeDo = () => {
