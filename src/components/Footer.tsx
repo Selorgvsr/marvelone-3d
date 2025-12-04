@@ -52,7 +52,7 @@ const Footer = ({
           </div>
 
           {/* Newsletter Signup */}
-          <div className="bg-indigo-500">
+          <div className="bg-primary-foreground">
             <h4 className="font-semibold text-lg mb-4 text-neutral-950">Stay Updated</h4>
             <p className="text-sm mb-4 text-neutral-950">
               Get the latest project updates and industry insights.
