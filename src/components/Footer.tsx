@@ -58,7 +58,7 @@ const Footer = ({
               Get the latest project updates and industry insights.
             </p>
             <div className="flex flex-col gap-2">
-              <Input type="email" placeholder="Enter your email" className="bg-background/10 border-primary-foreground/20 text-primary-foreground placeholder:text-primary-foreground/50" />
+              <Input type="email" placeholder="Enter your email" className="bg-background/10 border-primary-foreground/20 text-foreground placeholder:text-muted-foreground" />
               <Button className="font-semibold bg-slate-900 hover:bg-slate-800 text-slate-50">
                 Subscribe
               </Button>
