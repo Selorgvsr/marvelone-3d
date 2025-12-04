@@ -533,7 +533,7 @@ const MidRise = () => {
       {/* CTA Section */}
       
 
-      <Footer className="bg-emerald-500" />
+      <Footer />
     </div>;
 };
 export default MidRise;

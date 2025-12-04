@@ -906,7 +906,7 @@ const HighRise = () => {
         </div>
       </section>
 
-      <Footer className="bg-emerald-500" />
+      <Footer />
     </div>;
 };
 export default HighRise;
