@@ -44,9 +44,12 @@ const ThreeDPrinting = () => {
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
             The Future of Home Building
           </h1>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-teal-300">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-6 animate-fade-in text-teal-300">
             3D-Printed Homes
           </h2>
+          <p className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto animate-fade-in">
+            You want a stronger, smarter, future-ready home built faster and with less hassle.
+          </p>
         </div>
       </section>
 
