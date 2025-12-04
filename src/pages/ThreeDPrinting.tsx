@@ -1135,7 +1135,7 @@ const ThreeDPrinting = () => {
         </div>
       </section>
 
-      <Footer />
+      <Footer className="bg-primary-foreground" />
     </div>;
 };
 export default ThreeDPrinting;
