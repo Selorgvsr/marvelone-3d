@@ -15,6 +15,7 @@ import foundationTesting from "@/assets/foundation-testing.jpg";
 import printingProcess from "@/assets/printing-process.jpg";
 import mivanTechnology from "@/assets/mivan-technology.jpg";
 import glassFacades from "@/assets/glass-facades.jpg";
+import digitalSurveying from "@/assets/digital-surveying.png";
 const HighRise = () => {
   const constructionSection = useScrollAnimation();
   const sustainabilitySection = useScrollAnimation();
@@ -192,7 +193,7 @@ These systems enable rapid on-site assembly, slashing construction timelines fro
             transitionDelay: '500ms'
           }} className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-accent/20 hover:border-accent/50 bg-slate-50">
               <div className="aspect-video overflow-hidden">
-                <img src={printingProcess} alt="Digital surveying" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                <img src={digitalSurveying} alt="Digital Surveying" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
               <CardContent className="p-6 bg-slate-50">
                 <div className="flex items-center gap-2 mb-3">
