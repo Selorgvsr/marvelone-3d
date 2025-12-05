@@ -78,7 +78,7 @@ const Residential = () => {
                         <Layers className="w-5 h-5 text-accent" />
                       </div>
                       <div>
-                        <h4 className="font-bold text-foreground mb-2">Proven Foundation Methods</h4>
+                        <h4 className="font-bold text-foreground mb-2">Proven Foundation </h4>
                         <p className="text-sm text-muted-foreground leading-relaxed">
                           Reinforced concrete slabs to deep pile systems based on comprehensive soil analysis
                         </p>
