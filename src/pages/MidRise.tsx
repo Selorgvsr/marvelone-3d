@@ -2,7 +2,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Card } from "@/components/ui/card";
 import deepFoundationAerial from "@/assets/deep-foundation-aerial.jpg";
-import foundationTesting from "@/assets/foundation-testing.jpg";
+import structuralTestingSite from "@/assets/structural-testing-site.jpg";
 import sitPreparation from "@/assets/site-preparation.jpg";
 import midRiseBuilding from "@/assets/midrise-hero.jpg";
 import printingProcess from "@/assets/printing-process.jpg";
@@ -50,7 +50,7 @@ const MidRise = () => {
             img: deepFoundationAerial,
             title: "Deep Foundation Technology"
           }, {
-            img: foundationTesting,
+            img: structuralTestingSite,
             title: "Structural Testing"
           }, {
             img: sitPreparation,
