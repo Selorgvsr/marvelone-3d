@@ -126,9 +126,13 @@ const Residential = () => {
                         <TreePine className="w-5 h-5 text-primary" />
                       </div>
                       <div>
-                        <h4 className="font-bold text-foreground mb-2">Environmental Balance</h4>
+                        <h4 className="font-bold text-foreground mb-2">​Brick &amp; Mortar Masonry
+
+       </h4>
                         <p className="text-sm text-muted-foreground leading-relaxed">
-                          Adapts to various soil conditions while maintaining ecological harmony
+                          
+
+Time-tested construction method offering excellent thermal properties.
                         </p>
                       </div>
                     </div>
