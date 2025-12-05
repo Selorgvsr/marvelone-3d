@@ -320,9 +320,8 @@ Time-tested construction method offering excellent thermal properties.
                 Elegant Residential Living Spaces
               </span>
             </h2>
-            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
-              Experience luxurious living with our premium villas and apartments designed for comfort, style, and
-              sophistication
+            <p className="text-lg max-w-3xl mx-auto text-card-foreground">
+              Residents living in bright, quiet, energy‑efficient homes. Developers handing over projects faster, with 30–40% time savings, 45% lower energy use, and 95%+ client satisfaction.
             </p>
           </div>
 
