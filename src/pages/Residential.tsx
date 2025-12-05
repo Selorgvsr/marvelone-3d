@@ -96,7 +96,7 @@ const Residential = () => {
                       <div>
                         <h4 className="font-bold text-foreground mb-2">​Isolated Footing      </h4>
                         <p className="text-sm text-muted-foreground leading-relaxed">
-                          ​         
+                          ​Individual column footings perfect for traditional homes on stable soil conditions.         
                         </p>
                       </div>
                     </div>
