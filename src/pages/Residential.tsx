@@ -10,6 +10,7 @@ import smartInterior from "@/assets/smart-interior.jpg";
 import apartmentExterior from "@/assets/apartment-exterior.jpg";
 import familyHome from "@/assets/family-home.jpg";
 import smartAutomation from "@/assets/smart-automation.jpg";
+import smartLivingTech from "@/assets/smart-living-tech.jpg";
 import trustedFoundations from "@/assets/trusted-foundations.jpg";
 import foundationTesting from "@/assets/foundation-testing.jpg";
 import { Home, Leaf, Building2, Lightbulb, Heart, Shield, HardHat, Gauge, CheckCircle, Layers, Settings, TreePine } from "lucide-react";
@@ -494,7 +495,7 @@ Time-tested construction method offering excellent thermal properties.
 
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div className="relative group animate-fade-in order-2 md:order-1">
-              <img src={smartAutomation} alt="Smart Home Automation" className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500" />
+              <img src={smartLivingTech} alt="Smart Home Automation" className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500" />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
             </div>
             <div className="space-y-6 animate-fade-in order-1 md:order-2" style={{
