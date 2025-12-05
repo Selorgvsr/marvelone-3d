@@ -7,6 +7,7 @@ import sitPreparation from "@/assets/site-preparation.jpg";
 import midRiseBuilding from "@/assets/midrise-hero.jpg";
 import printingProcess from "@/assets/printing-process.jpg";
 import smartAutomation from "@/assets/smart-automation.jpg";
+import digitalConstruction from "@/assets/digital-construction.jpg";
 import smartInterior from "@/assets/smart-interior.jpg";
 import smartInteriors from "@/assets/smart-interiors.jpg";
 const MidRise = () => {
@@ -316,7 +317,7 @@ const MidRise = () => {
           <div className="grid md:grid-cols-2 gap-8 mb-12">
             <Card className="overflow-hidden group hover-scale animate-fade-in">
               <div className="relative h-72 overflow-hidden">
-                <img src={smartAutomation} alt="Construction Technology" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                <img src={digitalConstruction} alt="Construction Technology" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
                 <div className="absolute bottom-4 left-4 right-4">
                   <h3 className="text-white font-bold text-2xl mb-2">Digital Construction</h3>
