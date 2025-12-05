@@ -533,7 +533,7 @@ const ThreeDPrinting = () => {
           animationDelay: "0.4s"
         }} className="text-center bg-gradient-to-r from-primary/20 via-accent/20 to-primary/20 border border-primary/30 rounded-2xl p-6 animate-fade-in bg-red-400">
             <p className="text-lg text-foreground leading-relaxed">
-              Your home is printed in days, not months—beautiful organic curves, integrated smart systems, lower energy bills, and a healthier, eco-friendly living environment.
+              Home is printed in days, not months—beautiful organic curves, integrated smart systems, lower energy bills, and a healthier, eco-friendly living environment.
             </p>
           </div>
         </div>
