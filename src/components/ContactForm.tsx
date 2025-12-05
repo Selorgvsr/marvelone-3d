@@ -41,7 +41,7 @@ const ContactForm = () => {
               Get Started Today
             </h2>
             <p className="text-primary-foreground/80">
-              ​Ready to build differently? Book a 3D-printing consultation and start your smart home project today.          
+              ​Ready to build your next residential project? Book a free engineering consultation now.          
             </p>
           </div>
 
