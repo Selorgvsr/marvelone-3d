@@ -12,6 +12,7 @@ import community from "@/assets/3d-community.jpg";
 import smartInterior from "@/assets/smart-interior.jpg";
 import modularKitchen from "@/assets/modular-kitchen.jpg";
 import bedroomComfort from "@/assets/bedroom-comfort.jpg";
+import featureWallsFurniture from "@/assets/feature-walls-furniture.jpg";
 import organicInterior from "@/assets/organic-interior.jpg";
 import livingRoomLuxury from "@/assets/living-room-luxury.jpg";
 import organicWallMaterials from "@/assets/organic-wall-materials.jpg";
@@ -727,7 +728,7 @@ const ThreeDPrinting = () => {
               desc: "Custom printed cabinetry structures",
               icon: Target
             }, {
-              image: bedroomComfort,
+              image: featureWallsFurniture,
               title: "Feature Walls",
               desc: "Integrated bedroom design elements",
               icon: Shield
