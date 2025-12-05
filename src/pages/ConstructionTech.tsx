@@ -348,7 +348,7 @@ const PhaseTwo = ({
             Digital Design & <span className="text-emerald-500">Robotic Planning</span>
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-            Experience our cutting-edge construction automation workflow
+            Projects finish on time with 24/7 robotic workflows, fewer workers on risky tasks, ultra-clean finishes, automated QA reports, and a live digital twin your team can monitor from anywhere
           </p>
         </div>
 
