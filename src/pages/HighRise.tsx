@@ -89,10 +89,12 @@ const HighRise = () => {
                   <div className="p-2 bg-gradient-to-br from-secondary to-primary rounded-lg">
                     <Building2 className="w-5 h-5 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold">Modular Systems</h3>
+                  <h3 className="text-xl font-bold">​Mivan Technology </h3>
                 </div>
                 <p className="text-muted-foreground mb-4 leading-relaxed">
-                  Revolutionizing skyscraper construction through prefabricated modular components manufactured with precision engineering. Our systematic approach enables faster assembly, superior quality control, and minimal on-site waste, delivering projects 40% faster than traditional methods.
+                  Mivan Technology uses aluminum formwork for rapid monolithic construction, pouring walls and slabs in one go for enhanced strength.​
+Reusable up to 250 times, it cuts construction time by 30-50% over timber/steel methods while providing smooth finishes that reduce plastering and labor.​
+It boosts seismic resistance and suits high-rise/mass housing in India and the Middle East for faster, durable, eco-friendly real estate projects.
                 </p>
                 <div className="space-y-2">
                   <div className="flex items-center justify-between text-sm">
