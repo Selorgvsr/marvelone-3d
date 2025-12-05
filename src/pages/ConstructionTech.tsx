@@ -847,7 +847,7 @@ const CTASection = () => {
           Ready to Build with <span className="bg-gradient-to-r from-secondary to-accent bg-clip-text text-emerald-500">Robots?</span>
         </h2>
         <p className="text-xl text-white/80 mb-8 max-w-2xl mx-auto">
-          Experience the future of construction with our advanced robotic systems
+          If you’re planning your next villa, office, or R&amp;D facility, book a robotic construction consult today and see how automation can cut your build time by up to 3x
         </p>
         <Button onClick={() => navigate('/projects')} className="bg-gradient-to-r from-secondary to-accent hover:shadow-glow transition-all duration-300 text-white font-semibold px-10 py-6 text-lg rounded-full">
           Explore Our Robotic Projects
