@@ -12,6 +12,7 @@ import apartmentExterior from "@/assets/apartment-exterior.jpg";
 import foundationConcrete from "@/assets/foundation-concrete.jpg";
 import foundationTesting from "@/assets/foundation-testing.jpg";
 import printingProcess from "@/assets/printing-process.jpg";
+import mivanTechnology from "@/assets/mivan-technology.jpg";
 const HighRise = () => {
   const constructionSection = useScrollAnimation();
   const sustainabilitySection = useScrollAnimation();
@@ -82,7 +83,7 @@ const HighRise = () => {
             transitionDelay: '100ms'
           }}>
               <div className="aspect-video overflow-hidden">
-                <img src={midRiseImage} alt="Modular construction" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                <img src={mivanTechnology} alt="Mivan Technology" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
               <CardContent className="p-6 bg-slate-50">
                 <div className="flex items-center gap-2 mb-3">
