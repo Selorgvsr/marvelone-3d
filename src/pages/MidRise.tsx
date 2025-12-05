@@ -295,6 +295,14 @@ const MidRise = () => {
             title: "Precast Components",
             desc: "Factory-manufactured concrete elements ensuring consistent quality, faster assembly, and reduced on-site construction time.",
             gradient: "from-indigo-500/20 to-violet-500/20"
+          }, {
+            title: "Modular Construction",
+            desc: "Off-site manufacturing of building modules for rapid assembly, superior quality control, and reduced environmental impact.",
+            gradient: "from-teal-500/20 to-cyan-500/20"
+          }, {
+            title: "Raft Foundation",
+            desc: "Large concrete slab supporting the entire building, distributing loads evenly across weak soils.",
+            gradient: "from-slate-500/20 to-gray-500/20"
           }].map((item, idx) => <Card key={idx} className={`p-6 hover-scale animate-fade-in bg-gradient-to-br ${item.gradient} backdrop-blur-sm border-2`} style={{
             animationDelay: `${idx * 0.1}s`
           }}>
