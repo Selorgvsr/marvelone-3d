@@ -94,9 +94,9 @@ const Residential = () => {
                         <Shield className="w-5 h-5 text-primary" />
                       </div>
                       <div>
-                        <h4 className="font-bold text-foreground mb-2">Rigorous Safety Standards</h4>
+                        <h4 className="font-bold text-foreground mb-2">​Isolated Footing      </h4>
                         <p className="text-sm text-muted-foreground leading-relaxed">
-                          International building codes with quality testing at every construction phase
+                          ​         
                         </p>
                       </div>
                     </div>
