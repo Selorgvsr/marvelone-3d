@@ -141,7 +141,7 @@ const HighRise = () => {
                   <div className="p-2 bg-gradient-to-br from-primary to-secondary rounded-lg">
                     <Award className="w-5 h-5 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold">Steel Innovation</h3>
+                  <h3 className="text-xl font-bold">Precast &amp; Prefab System</h3>
                 </div>
                 <p className="text-muted-foreground mb-4 leading-relaxed">
                    Systems involve factory-manufactured concrete components, cast in reusable molds and cured in controlled environments for precise quality and durability.​
