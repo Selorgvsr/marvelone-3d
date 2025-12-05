@@ -10,6 +10,7 @@ import highRiseImage from "@/assets/highrise-hero.jpg";
 import midRiseImage from "@/assets/mid-rise.jpg";
 import apartmentExterior from "@/assets/apartment-exterior.jpg";
 import foundationConcrete from "@/assets/foundation-concrete.jpg";
+import precastPrefabSystem from "@/assets/precast-prefab-system.jpg";
 import foundationTesting from "@/assets/foundation-testing.jpg";
 import printingProcess from "@/assets/printing-process.jpg";
 import mivanTechnology from "@/assets/mivan-technology.jpg";
@@ -135,7 +136,7 @@ const HighRise = () => {
             transitionDelay: '300ms'
           }}>
               <div className="aspect-video overflow-hidden">
-                <img src={foundationConcrete} alt="Steel framework" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                <img src={precastPrefabSystem} alt="Precast & Prefab System" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
               <CardContent className="p-6 bg-slate-50">
                 <div className="flex items-center gap-2 mb-3">
