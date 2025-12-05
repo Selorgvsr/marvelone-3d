@@ -8,6 +8,7 @@ import midRiseBuilding from "@/assets/midrise-hero.jpg";
 import printingProcess from "@/assets/printing-process.jpg";
 import smartAutomation from "@/assets/smart-automation.jpg";
 import digitalConstruction from "@/assets/digital-construction.jpg";
+import modernConstructionCrane from "@/assets/modern-construction-crane.jpg";
 import smartInterior from "@/assets/smart-interior.jpg";
 import smartInteriors from "@/assets/smart-interiors.jpg";
 const MidRise = () => {
@@ -137,7 +138,7 @@ const MidRise = () => {
           <div className="grid md:grid-cols-2 gap-8 mb-12">
             <Card className="overflow-hidden group hover-scale animate-fade-in">
               <div className="relative h-80 overflow-hidden">
-                <img src={printingProcess} alt="Structural Framework" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                <img src={modernConstructionCrane} alt="Structural Framework" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
                 <h3 className="absolute bottom-4 left-4 text-white font-bold text-2xl">Modern Construction</h3>
               </div>
