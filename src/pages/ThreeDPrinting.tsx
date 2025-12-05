@@ -9,6 +9,7 @@ import sitePrep from "@/assets/site-preparation.jpg";
 import printingProcess from "@/assets/printing-process.jpg";
 import smartFinishing from "@/assets/smart-finishing.jpg";
 import community from "@/assets/3d-community.jpg";
+import communityNew from "@/assets/3d-community-new.jpg";
 import smartInterior from "@/assets/smart-interior.jpg";
 import modularKitchen from "@/assets/modular-kitchen.jpg";
 import bedroomComfort from "@/assets/bedroom-comfort.jpg";
@@ -279,7 +280,7 @@ const ThreeDPrinting = () => {
           </div>
 
           <div className="rounded-3xl overflow-hidden shadow-2xl animate-fade-in">
-            <img src={community} alt="3D Printed Community" className="w-full h-[500px] object-cover" />
+            <img src={communityNew} alt="3D Printed Community" className="w-full h-[500px] object-cover" />
           </div>
         </div>
       </section>
