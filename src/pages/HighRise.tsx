@@ -267,7 +267,7 @@ These systems enable rapid on-site assembly, slashing construction timelines fro
               <div className="absolute bottom-0 left-0 right-0 p-8 text-white">
                 <h3 className="text-3xl font-bold mb-2">Carbon-Smart Buildings</h3>
                 <p className="text-slate-200 max-w-2xl text-lg">
-                  Implementing net-zero carbon strategies with renewable energy integration and sustainable material sourcing.
+                  An iconic, energy‑smart tower with 45% lower consumption, near‑zero downtime, and a waitlist of buyers who want to live and invest there.
                 </p>
               </div>
             </div>
