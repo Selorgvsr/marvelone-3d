@@ -1,7 +1,7 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Card } from "@/components/ui/card";
-import foundationConcrete from "@/assets/foundation-concrete.jpg";
+import deepFoundationAerial from "@/assets/deep-foundation-aerial.jpg";
 import foundationTesting from "@/assets/foundation-testing.jpg";
 import sitPreparation from "@/assets/site-preparation.jpg";
 import midRiseBuilding from "@/assets/midrise-hero.jpg";
@@ -47,7 +47,7 @@ const MidRise = () => {
 
           <div className="grid md:grid-cols-3 gap-8 mb-12">
             {[{
-            img: foundationConcrete,
+            img: deepFoundationAerial,
             title: "Deep Foundation Technology"
           }, {
             img: foundationTesting,
