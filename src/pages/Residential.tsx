@@ -10,7 +10,7 @@ import smartInterior from "@/assets/smart-interior.jpg";
 import apartmentExterior from "@/assets/apartment-exterior.jpg";
 import familyHome from "@/assets/family-home.jpg";
 import smartAutomation from "@/assets/smart-automation.jpg";
-import foundationConcrete from "@/assets/foundation-concrete.jpg";
+import trustedFoundations from "@/assets/trusted-foundations.jpg";
 import foundationTesting from "@/assets/foundation-testing.jpg";
 import { Home, Leaf, Building2, Lightbulb, Heart, Shield, HardHat, Gauge, CheckCircle, Layers, Settings, TreePine } from "lucide-react";
 const Residential = () => {
@@ -178,7 +178,7 @@ Time-tested construction method offering excellent thermal properties.
             animationDelay: "0.2s"
           }}>
               <div className="absolute -inset-4 bg-gradient-to-r from-accent/20 via-primary/20 to-accent/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-500 opacity-60" />
-              <img src={foundationConcrete} alt="Reinforced Foundation Construction" className="relative w-full h-[550px] object-cover rounded-2xl shadow-2xl group-hover:scale-[1.02] transition-transform duration-500" />
+              <img src={trustedFoundations} alt="Reinforced Foundation Construction" className="relative w-full h-[550px] object-cover rounded-2xl shadow-2xl group-hover:scale-[1.02] transition-transform duration-500" />
               <div className="absolute inset-0 bg-gradient-to-t from-accent/30 via-transparent to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
             </div>
           </div>
