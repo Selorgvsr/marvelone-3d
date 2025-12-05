@@ -14,6 +14,7 @@ import modularKitchen from "@/assets/modular-kitchen.jpg";
 import bedroomComfort from "@/assets/bedroom-comfort.jpg";
 import featureWallsFurniture from "@/assets/feature-walls-furniture.jpg";
 import organicInterior from "@/assets/organic-interior.jpg";
+import builtinSeatingFurniture from "@/assets/builtin-seating-furniture.jpg";
 import livingRoomLuxury from "@/assets/living-room-luxury.jpg";
 import organicWallMaterials from "@/assets/organic-wall-materials.jpg";
 import ecoInsulatedStructure from "@/assets/eco-insulated-structure.jpg";
@@ -733,7 +734,7 @@ const ThreeDPrinting = () => {
               desc: "Integrated bedroom design elements",
               icon: Shield
             }, {
-              image: organicInterior,
+              image: builtinSeatingFurniture,
               title: "Built-in Seating",
               desc: "Organic sitting areas and niches",
               icon: Database
