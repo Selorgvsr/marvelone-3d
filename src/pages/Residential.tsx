@@ -110,9 +110,9 @@ const Residential = () => {
                         <Settings className="w-5 h-5 text-accent" />
                       </div>
                       <div>
-                        <h4 className="font-bold text-foreground mb-2">Advanced Engineering</h4>
+                        <h4 className="font-bold text-foreground mb-2">Pile</h4>
                         <p className="text-sm text-muted-foreground leading-relaxed">
-                          Optimal load distribution and superior stability through precise calculations
+                          Deep foundation system for challenging soil conditions and enhanced stability.
                         </p>
                       </div>
                     </div>
