@@ -88,7 +88,7 @@ const ContactForm = () => {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">Call us</p>
-                  <p className="font-semibold text-foreground">+1 (555) 123-4567</p>
+                  <p className="font-semibold text-foreground">+91 9444126240              </p>
                 </div>
               </div>
               <div className="flex items-center gap-4">
