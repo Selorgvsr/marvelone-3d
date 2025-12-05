@@ -110,12 +110,8 @@ const Interior = () => {
             <h3 className="text-2xl font-semibold mb-4 text-center text-emerald-500">
               A Streamlined Journey from Idea to Reality
             </h3>
-            <p className="text-foreground/80 max-w-4xl mx-auto leading-relaxed mb-8 text-center">
-              Our design process begins with understanding your unique vision and lifestyle requirements. Through comprehensive 
-              consultation, we explore your aesthetic preferences, functional needs, and budget parameters. We then translate these 
-              insights into stunning visual concepts through detailed moodboards featuring carefully curated colors, textures, 
-              and materials. Our expert team creates optimized space plans that balance beauty with functionality, ensuring every 
-              square inch serves a purpose while maintaining visual harmony.
+            <p className="max-w-4xl mx-auto leading-relaxed mb-8 text-center text-card-foreground">
+              Every room becomes a sanctuary—smart storage hidden in beautiful furniture, modular kitchens that make cooking effortless, bedrooms that recharge you, and living rooms that impress every guest
             </p>
           </div>
 
