@@ -523,7 +523,7 @@ const Interior = () => {
             Ready to Transform Your Space?
           </h2>
           <p className="text-lg mb-8 max-w-2xl mx-auto opacity-90">
-            Let's bring your vision to life. Schedule a consultation with our design experts today.
+            Ready to transform your home? Book a design consultation and get a personalized 3D interior plan for your space.”
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button variant="secondary" size="lg">
