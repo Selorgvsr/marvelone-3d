@@ -144,7 +144,8 @@ const HighRise = () => {
                   <h3 className="text-xl font-bold">Steel Innovation</h3>
                 </div>
                 <p className="text-muted-foreground mb-4 leading-relaxed">
-                  Deploying advanced steel framework engineering with optimized load distribution, seismic resistance, and lightweight high-strength alloys. Our structural systems incorporate cutting-edge welding techniques and precision fabrication for unparalleled safety and longevity.
+                   Systems involve factory-manufactured concrete components, cast in reusable molds and cured in controlled environments for precise quality and durability.​
+These systems enable rapid on-site assembly, slashing construction timelines from weeks to days while minimizing weather delays and labor needs.
                 </p>
                 <div className="space-y-2">
                   <div className="flex items-center justify-between text-sm">
