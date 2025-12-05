@@ -267,8 +267,8 @@ const MidRise = () => {
             <h2 className="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-emerald-500">
               Advanced Construction Technologies
             </h2>
-            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
-              Leveraging innovation for superior construction outcomes
+            <p className="text-lg max-w-3xl mx-auto text-card-foreground">
+              Phase handovers ahead of schedule, 30–40% faster build cycles, and residents praising quality instead of complaining about defects.
             </p>
           </div>
 
