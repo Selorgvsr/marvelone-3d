@@ -268,7 +268,7 @@ const MidRise = () => {
               Advanced Construction Technologies
             </h2>
             <p className="text-lg max-w-3xl mx-auto text-card-foreground">
-              Phase handovers ahead of schedule, 30–40% faster build cycles, and residents praising quality instead of complaining about defects.
+              Mid‑rise experts using deep foundations, Mivan and precast systems, and BIM coordination to deliver faster, cleaner, more profitable buildings.
             </p>
           </div>
 
