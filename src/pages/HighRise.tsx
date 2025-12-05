@@ -14,6 +14,7 @@ import precastPrefabSystem from "@/assets/precast-prefab-system.jpg";
 import foundationTesting from "@/assets/foundation-testing.jpg";
 import printingProcess from "@/assets/printing-process.jpg";
 import mivanTechnology from "@/assets/mivan-technology.jpg";
+import glassFacades from "@/assets/glass-facades.jpg";
 const HighRise = () => {
   const constructionSection = useScrollAnimation();
   const sustainabilitySection = useScrollAnimation();
@@ -164,7 +165,7 @@ These systems enable rapid on-site assembly, slashing construction timelines fro
             transitionDelay: '400ms'
           }} className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-secondary/20 hover:border-secondary/50 bg-slate-50">
               <div className="aspect-video overflow-hidden">
-                <img src={foundationTesting} alt="Glass technology" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                <img src={glassFacades} alt="Glass Façades" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
               <CardContent className="p-6 bg-slate-50">
                 <div className="flex items-center gap-2 mb-3">
