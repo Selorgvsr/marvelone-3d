@@ -95,7 +95,7 @@ const Contact = () => {
                     </div>
                     <div>
                       <p className="text-sm text-muted-foreground mb-1">Call Us</p>
-                      <p className="font-semibold text-foreground text-lg">+91 9444126444</p>
+                      <p className="font-semibold text-foreground text-lg">+91 9444126240</p>
                       <p className="text-sm text-muted-foreground mt-1">Available 24/7 for emergencies</p>
                     </div>
                   </div>
