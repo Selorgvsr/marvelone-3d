@@ -91,7 +91,7 @@ const HighRise = () => {
                   </div>
                   <h3 className="text-xl font-bold">​Mivan Technology </h3>
                 </div>
-                <p className="text-muted-foreground mb-4 leading-relaxed">Mivan Technology uses aluminum formwork for rapid monolithic construction, pouring walls and slabs in one go for enhanced strength.​ Reusable up to 250 times, it cuts construction time by 30-50% over timber/steel methods while providing smooth finishes that reduce plastering and labor.​ It boosts seismic resistance and suits high-rise/mass housing in India and the Middle East for faster, dura</p>
+                <p className="text-muted-foreground mb-4 leading-relaxed">Mivan Technology uses aluminum formwork for rapid monolithic construction, pouring walls and slabs in one go for enhanced strength.​ Reusable up to 250 times, it cuts construction time by 30-50% over timber/steel methods while providing smooth finishes that reduce plastering and labor.​ It boosts seismic resistance and suits high-rise/mass housing in India and the Middle Eas.</p>
                 <div className="space-y-2">
                   <div className="flex items-center justify-between text-sm">
                     <span className="text-muted-foreground">Efficiency Gain</span>
