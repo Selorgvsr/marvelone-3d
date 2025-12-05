@@ -336,40 +336,40 @@ const MidRise = () => {
             </Card>
           </div>
 
-          <Card className="p-8 bg-gradient-to-br from-card via-primary/5 to-accent/5 border-2 animate-fade-in">
-            <h3 className="text-2xl font-bold mb-6 text-foreground">Technology-Driven Construction Excellence</h3>
+          <Card className="p-8 bg-gradient-to-br from-card via-primary/5 to-accent/5 border-2 animate-fade-in bg-sky-600">
+            <h3 className="text-2xl font-bold mb-6 text-slate-950">Technology-Driven Construction Excellence</h3>
             <div className="space-y-4">
-              <p className="text-muted-foreground">
+              <p className="text-card-foreground">
                 Building Information Modeling (BIM) is at the heart of our construction process, creating comprehensive 
                 digital representations that allow for virtual construction before breaking ground. This technology enables 
                 clash detection, cost optimization, and seamless coordination between architectural, structural, and MEP 
                 systems, reducing costly errors and rework by up to 75%.
               </p>
-              <p className="text-muted-foreground">
+              <p className="text-card-foreground">
                 Our smart construction analytics platform collects and analyzes data from multiple sources including IoT 
                 sensors, equipment telematics, and progress tracking systems. Machine learning algorithms identify patterns 
                 and predict potential delays or quality issues before they occur, enabling proactive management and ensuring 
                 projects stay on schedule and within budget.
               </p>
-              <p className="text-muted-foreground">
+              <p className="text-card-foreground">
                 Robotic machinery and automated construction equipment deliver unprecedented precision and consistency in 
                 tasks ranging from concrete placement to finishing work. These systems work continuously with minimal 
                 supervision, dramatically improving productivity while maintaining the highest quality standards. Automated 
                 quality control systems using computer vision verify work quality in real-time.
               </p>
-              <p className="text-muted-foreground">
+              <p className="text-card-foreground">
                 Energy-efficient wall systems incorporating advanced insulation materials and thermal break technology 
                 minimize heat transfer, reducing heating and cooling costs by up to 40%. These walls also integrate 
                 acoustic insulation that exceeds industry standards, creating peaceful living environments even in dense 
                 urban settings with noise reduction ratings of STC 60+.
               </p>
-              <p className="text-muted-foreground">
+              <p className="text-card-foreground">
                 Green building certifications including LEED, BREEAM, and local environmental standards are integrated 
                 into every project from conception. Our sustainable construction practices include waste reduction strategies, 
                 water conservation systems, renewable energy preparation, and the use of low-VOC materials that contribute 
                 to superior indoor air quality and occupant health.
               </p>
-              <p className="text-muted-foreground">
+              <p className="text-card-foreground">
                 Drone technology provides unprecedented visibility into construction progress with daily or weekly aerial 
                 surveys that create detailed 3D models. These models are compared against BIM plans using AI algorithms to 
                 automatically identify deviations, ensuring construction accuracy and providing stakeholders with transparent, 
