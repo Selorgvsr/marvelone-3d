@@ -206,193 +206,19 @@ const Projects = () => {
       </section>
 
       {/* Project Locations Map Section */}
-      <section ref={locationsSection.ref} className="py-20 bg-background">
-        <div className={`container mx-auto px-4 transition-all duration-1000 ${locationsSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Expanding Our Footprint
-            </h2>
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-              Discover where technology meets lifestyle—across cities and regions where our innovation comes to life.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
-            {cities.map((city, index) => <Card key={index} className="group overflow-hidden border-border/50 hover:shadow-glow transition-all duration-500 hover:scale-[1.05] cursor-pointer">
-                <div className="relative aspect-square overflow-hidden">
-                  <img src={city.image} alt={city.name} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-foreground/90 via-foreground/30 to-transparent" />
-                  
-                  <div className="absolute inset-0 flex flex-col items-center justify-center text-primary-foreground">
-                    <h3 className="text-2xl font-bold mb-2">{city.name}</h3>
-                    <p className="text-sm opacity-90">{city.projects} Projects</p>
-                  </div>
-                </div>
-              </Card>)}
-          </div>
-        </div>
-      </section>
+      
 
       {/* Signature Projects Section */}
-      <section ref={signatureSection.ref} className="py-20 bg-gradient-light">
-        <div className={`container mx-auto px-4 transition-all duration-1000 ${signatureSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Building Icons of Tomorrow
-            </h2>
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-              Our signature developments embody the fusion of technology and creativity—from eco-friendly homes to luxury towers designed for tomorrow's lifestyle.
-            </p>
-          </div>
-
-          <div className="space-y-20">
-            {/* Project 1 - SkyGrid Towers */}
-            <div className="grid md:grid-cols-2 gap-8 items-center">
-              <div className="order-2 md:order-1">
-                <h3 className="text-3xl font-bold text-foreground mb-4">SkyGrid Towers</h3>
-                <p className="text-muted-foreground leading-relaxed mb-6">
-                  Next-gen high-rise project featuring 3D concrete printing and smart energy systems. SkyGrid Towers represents the pinnacle 
-                  of vertical living, incorporating cutting-edge construction technology with intelligent building management systems. Each floor 
-                  is designed with energy efficiency in mind, featuring solar panels, rainwater harvesting systems, and smart climate control. 
-                  The automated construction process reduces build time by 40% while ensuring superior structural integrity and design precision. 
-                  Residents enjoy premium amenities including smart home automation, high-speed connectivity, and breathtaking panoramic views.
-                </p>
-                <Button className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-glow">
-                  Explore This Project
-                </Button>
-              </div>
-              <div className="order-1 md:order-2 relative aspect-video overflow-hidden rounded-lg shadow-lg">
-                <img src={projectSkyward} alt="SkyGrid Towers" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
-              </div>
-            </div>
-
-            {/* Project 2 - EcoNest Villas */}
-            <div className="grid md:grid-cols-2 gap-8 items-center">
-              <div className="relative aspect-video overflow-hidden rounded-lg shadow-lg">
-                <img src={projectEconest} alt="EcoNest Villas" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
-              </div>
-              <div>
-                <h3 className="text-3xl font-bold text-foreground mb-4">EcoNest Villas</h3>
-                <p className="text-muted-foreground leading-relaxed mb-6">
-                  Sustainable organic homes designed with solar roofing and smart automation. EcoNest Villas seamlessly blend modern luxury 
-                  with environmental consciousness, creating a harmonious living experience. Each villa features green roofs, natural ventilation 
-                  systems, and locally sourced sustainable materials that reduce carbon footprint by 60%. The integration of smart home technology 
-                  allows residents to monitor and optimize energy consumption in real-time. Surrounded by lush gardens and outdoor living spaces, 
-                  these villas offer a serene escape while maintaining connectivity to urban conveniences.
-                </p>
-                <Button className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-glow">
-                  Explore This Project
-                </Button>
-              </div>
-            </div>
-
-            {/* Project 3 - PrintSphere Residences */}
-            <div className="grid md:grid-cols-2 gap-8 items-center">
-              <div className="order-2 md:order-1">
-                <h3 className="text-3xl font-bold text-foreground mb-4">PrintSphere Residences</h3>
-                <p className="text-muted-foreground leading-relaxed mb-6">
-                  A community of AI-printed homes optimized for minimal environmental impact. PrintSphere Residences showcases the future 
-                  of sustainable housing with its revolutionary 3D printing construction method. Each home is crafted using recycled materials 
-                  and eco-friendly concrete mixtures, reducing construction waste by 75%. The organic curved designs not only create visually 
-                  stunning aesthetics but also improve structural efficiency and thermal performance. This innovative community features shared 
-                  green spaces, community gardens, and smart infrastructure that promotes sustainable living while fostering social connections 
-                  among residents.
-                </p>
-                <Button className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-glow">
-                  Explore This Project
-                </Button>
-              </div>
-              <div className="order-1 md:order-2 relative aspect-video overflow-hidden rounded-lg shadow-lg">
-                <img src={projectPrintsphere} alt="PrintSphere Residences" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      
 
       {/* Behind the Build Section */}
-      <section ref={behindBuildSection.ref} className="py-20 bg-background">
-        <div className={`container mx-auto px-4 transition-all duration-1000 ${behindBuildSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div>
-              <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-                Technology That Transforms Spaces
-              </h2>
-              <p className="text-muted-foreground leading-relaxed mb-6">
-                Behind every project lies a foundation of AI, robotics, and sustainable engineering. We use advanced 3D modeling, 
-                automated printing, and smart infrastructure systems to deliver homes faster, safer, and greener. Our cutting-edge 
-                robotic construction systems work with precision accuracy, eliminating human error and ensuring consistent quality 
-                across every build.
-              </p>
-              <p className="text-muted-foreground leading-relaxed mb-6">
-                Our proprietary AI algorithms optimize material usage, reduce construction time by up to 50%, and minimize waste 
-                to near-zero levels. By integrating IoT sensors and real-time monitoring systems throughout the construction process, 
-                we maintain complete transparency and quality control. This technological approach not only accelerates project delivery 
-                but also significantly reduces costs while enhancing structural integrity and sustainability.
-              </p>
-              <Button className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-glow">
-                Learn About Our Technology
-              </Button>
-            </div>
-            
-            <div className="relative aspect-video overflow-hidden rounded-lg shadow-glow">
-              <img src={behindBuild} alt="Construction Technology" className="w-full h-full object-cover" />
-            </div>
-          </div>
-        </div>
-      </section>
+      
 
       {/* Project Gallery Section */}
-      <section ref={gallerySection.ref} className="py-20 bg-gradient-light">
-        <div className={`container mx-auto px-4 transition-all duration-1000 ${gallerySection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
-          <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Experience Our Work Up Close
-            </h2>
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-              Browse through the gallery of our completed and ongoing works—each telling a story of design, innovation, and craftsmanship.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {galleryImages.map((item, index) => <Card key={index} className="group overflow-hidden border-border/50 hover:shadow-glow transition-all duration-500 hover:scale-[1.02] cursor-pointer">
-                <div className="relative aspect-[4/3] overflow-hidden">
-                  <img src={item.image} alt={item.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-foreground/90 via-foreground/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                  
-                  <div className="absolute bottom-0 left-0 right-0 p-6 text-primary-foreground translate-y-full group-hover:translate-y-0 transition-transform duration-500">
-                    <Badge className="bg-primary text-primary-foreground mb-2">{item.category}</Badge>
-                    <h3 className="text-xl font-bold">{item.title}</h3>
-                  </div>
-                </div>
-              </Card>)}
-          </div>
-        </div>
-      </section>
+      
 
       {/* Statistics Bar */}
-      <section className="py-16 bg-gradient-secondary">
-        <div className="container mx-auto px-4">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-            <div>
-              <h3 className="text-5xl font-bold text-primary-foreground mb-2">30+</h3>
-              <p className="text-primary-foreground/80">Projects Completed</p>
-            </div>
-            <div>
-              <h3 className="text-5xl font-bold text-primary-foreground mb-2">10+</h3>
-              <p className="text-primary-foreground/80">Cities</p>
-            </div>
-            <div>
-              <h3 className="text-5xl font-bold text-primary-foreground mb-2">500+</h3>
-              <p className="text-primary-foreground/80">Happy Families</p>
-            </div>
-            <div>
-              <h3 className="text-5xl font-bold text-primary-foreground mb-2">75%</h3>
-              <p className="text-primary-foreground/80">Waste Reduction</p>
-            </div>
-          </div>
-        </div>
-      </section>
+      
 
       {/* Contact Section */}
       <section ref={contactSection.ref} className="py-20 relative overflow-hidden">
