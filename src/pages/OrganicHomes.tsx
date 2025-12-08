@@ -457,16 +457,9 @@ const OrganicHomes = () => {
           </div>
 
           <div className={`transition-all duration-700 delay-200 ${experienceAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-            <p className="text-foreground/80 leading-relaxed text-lg text-center max-w-4xl mx-auto">
-              Organic Homes represent a fundamental shift in how we think about living spaces. These aren't just houses—they're living 
-              ecosystems that support your health, reduce your environmental impact, and reconnect you with nature. Every morning begins 
-              with natural light gently waking you, fresh air circulating through your home, and the knowledge that your lifestyle is 
-              contributing to planetary healing rather than harm. Urban living no longer means disconnection from nature; it means reimagining 
-              how cities can exist in harmony with the environment. Organic Homes prove that luxury and sustainability aren't mutually 
-              exclusive—they're complementary. High-end finishes, cutting-edge technology, and exceptional comfort coexist with environmental 
-              responsibility. This is conscious living without compromise, where every day you enjoy beauty, comfort, and the peace of mind 
-              that comes from living in alignment with your values. Welcome to the future of residential architecture, where homes heal both 
-              inhabitants and the planet.
+            <p className="leading-relaxed text-lg text-center max-w-4xl mx-auto text-card-foreground">
+              It promises living in a smart organic home with clean air, clean water, nutritious food, tech support, and rental income, plus commercial spaces that generate cash flow, cut energy bills, and attract premium tenants.​
+It also shows a vision where children grow up in a toxin‑free, longevity‑optimized environment.​
             </p>
           </div>
         </div>
