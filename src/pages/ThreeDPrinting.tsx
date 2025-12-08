@@ -1087,7 +1087,7 @@ const ThreeDPrinting = () => {
             <h2 className="text-4xl md:text-5xl font-bold mb-6 text-slate-50">
               From Blueprint to <span className="text-emerald-500">Reality</span>
             </h2>
-            <p className="text-xl max-w-3xl mx-auto text-zinc-950">Four Stages of Smart Construction</p>
+            <p className="text-xl max-w-3xl mx-auto text-sidebar-border">Four Stages of Smart Construction</p>
           </div>
 
           <div className="max-w-5xl mx-auto">
