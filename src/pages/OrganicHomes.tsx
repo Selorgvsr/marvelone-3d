@@ -57,7 +57,7 @@ const OrganicHomes = () => {
           <div className="grid md:grid-cols-2 gap-12 mb-16">
             <Card className={`group overflow-hidden border-green-200 dark:border-green-800 hover:shadow-glow transition-all duration-500 ${natureAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
               <div className="aspect-[4/3] overflow-hidden">
-                <img src={natureTechUnite} alt="Green Building with Solar Panels" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                <img alt="Green Building with Solar Panels" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/lovable-uploads/6b3f26e5-9469-442e-8d68-cb3438a53fdf.png" />
               </div>
             </Card>
 
