@@ -59,7 +59,7 @@ const HighRise = () => {
             transitionDelay: '0ms'
           }} className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-primary/20 hover:border-primary/50 bg-slate-50">
               <div className="aspect-video overflow-hidden">
-                <img src={highRiseImage} alt="High-rise building" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                <img alt="High-rise building" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/lovable-uploads/b0b58539-dabc-4547-bcf6-b39cbf8959cb.jpg" />
               </div>
               <CardContent className="p-6 bg-slate-50">
                 <div className="flex items-center gap-2 mb-3">
@@ -111,7 +111,7 @@ const HighRise = () => {
             transitionDelay: '200ms'
           }}>
               <div className="aspect-video overflow-hidden">
-                <img src={apartmentExterior} alt="Modern materials" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                <img alt="Modern materials" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/lovable-uploads/9a7bca3b-304a-4e49-82e1-89985e745922.jpg" />
               </div>
               <CardContent className="p-6 bg-slate-50">
                 <div className="flex items-center gap-2 mb-3">
