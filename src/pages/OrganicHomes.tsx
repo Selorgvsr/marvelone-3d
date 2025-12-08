@@ -126,48 +126,21 @@ const OrganicHomes = () => {
               <h3 className="text-2xl font-bold mb-4 text-green-700 dark:text-green-400">
                 Discover Your Unique Design Aesthetic
               </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                Bio-climatic architecture forms the foundation of every Organic Home we design. This scientific approach considers your 
-                specific geographic location, local climate patterns, and seasonal variations to optimize natural heating and cooling. 
-                Cross-ventilation systems are strategically positioned to capture prevailing breezes, reducing or eliminating the need for 
-                mechanical cooling. Building orientation maximizes passive solar gain in winter while providing natural shade in summer. 
-                Natural lighting is choreographed through the day, with strategically placed windows and skylights reducing artificial 
-                lighting needs by up to 70%. Recycled construction materials undergo rigorous testing to ensure they meet both structural 
-                and environmental standards. From reclaimed timber that adds character to recycled steel that provides strength, every 
-                material tells a story of responsible resource management. Thermal mass principles regulate indoor temperatures naturally, 
-                creating comfortable living spaces year-round without excessive energy consumption.
-              </p>
+              <p className="text-foreground/80 leading-relaxed">Bio-climatic architecture forms the foundation of every Organic Home we design. This scientific approach considers your specific geographic location, local climate patterns, and seasonal variations to optimize natural heating and cooling. Cross-ventilation systems are strategically positioned to capture prevailing breezes, reducing or eliminating the need for mechanical cooling. Building orientation maximizes passive solar gain in winter while providing natural shade in summer. Thermal mass principles regulate indoor temperatures naturally, creating comfortable living spaces year-round without excessive energy consumption.</p>
             </div>
 
             <div className={`transition-all duration-700 delay-300 ${blendingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-yellow-700 dark:text-yellow-400">
                 From Contemporary to Classic: Tailored for Every Lifestyle
               </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                Living rooftops transform unused space into thriving ecosystems that provide insulation, manage stormwater, and support 
-                local biodiversity. These green roofs reduce urban heat island effects while creating private gardens in the sky. Solar 
-                atriums serve as the heart of the home, flooded with natural light and warmth that extends throughout adjacent spaces. 
-                These multi-functional areas work as passive solar collectors in winter and can be opened for natural ventilation in summer. 
-                Green facades do more than beautify—they actively improve air quality, provide natural insulation, and create habitats for 
-                beneficial insects and birds. Native plant species are selected for minimal water requirements and maximum environmental 
-                benefit. The result is architecture that doesn't just sit in nature but becomes part of it, creating symbiotic relationships 
-                between built environment and natural ecosystem.
-              </p>
+              <p className="text-foreground/80 leading-relaxed">Living rooftops transform unused space into thriving ecosystems that provide insulation, manage stormwater, and support local biodiversity. These green roofs reduce urban heat island effects while creating private gardens in the sky. Solar atriums serve as the heart of the home, flooded with natural light and warmth that extends throughout adjacent spaces.Green facades do more than beautify—they actively improve air quality, provide natural insulation, and create habitats for beneficial insects and birds. Native plant species are selected for minimal water requirements and maximum environmental benefit. The result is architecture that doesn't just sit in nature but becomes part of it, creating symbiotic relationships between built environment and natural ecosystem.</p>
             </div>
 
             <div className={`transition-all duration-700 delay-400 ${blendingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-blue-700 dark:text-blue-400">
                 Visualize Your Space in Every Style
               </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                Advanced environmental modeling allows us to predict and optimize every aspect of your home's performance. Using sophisticated 
-                software, we simulate sunlight patterns throughout the year, airflow dynamics, thermal behavior, and moisture management. 
-                These insights inform design decisions that maximize comfort while minimizing environmental impact. Virtual reality 
-                walkthroughs let you experience your organic home before construction begins, understanding how natural light will play 
-                across surfaces, how spaces will feel at different times of day, and how the integration of natural elements creates 
-                harmony. We provide detailed performance projections including estimated energy production, consumption patterns, and 
-                long-term sustainability metrics, giving you complete confidence in your investment.
-              </p>
+              <p className="text-foreground/80 leading-relaxed">Advanced environmental modeling allows us to predict and optimize every aspect of your home's performance. Using sophisticated software, we simulate sunlight patterns throughout the year, airflow dynamics, thermal behavior, and moisture management. These insights inform design decisions that maximize comfort while minimizing environmental impact. Virtual reality walkthroughs let you experience your organic home before construction begins, understanding how natural light will play across surfaces, how spaces will feel at different times of day, and how the integration of natural elements creates harmony. </p>
             </div>
           </div>
         </div>
