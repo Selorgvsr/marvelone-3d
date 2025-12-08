@@ -78,7 +78,7 @@ const Sustainability = () => {
               </div>
             </div>
             <div className="relative">
-              <img src={rooftopSolar} alt="Rooftop Solar Integration" className="rounded-2xl shadow-2xl w-full h-[500px] object-cover" />
+              <img alt="Rooftop Solar Integration" className="rounded-2xl shadow-2xl w-full h-[500px] object-cover" src="/lovable-uploads/61d4ebca-28f7-49fc-9685-901b27718866.jpg" />
             </div>
           </div>
         </div>
