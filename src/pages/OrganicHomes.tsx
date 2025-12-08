@@ -75,46 +75,21 @@ const OrganicHomes = () => {
               <h3 className="text-2xl font-bold mb-4 text-green-700 dark:text-green-400">
                 A Streamlined Journey from Idea to Reality
               </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                Organic Homes represent the future of sustainable architecture where environmental consciousness meets modern convenience. 
-                Our homes are built with renewable materials sourced from responsible suppliers, ensuring minimal environmental impact from 
-                the ground up. Bamboo structures provide strength and flexibility while maintaining a carbon-negative footprint. Solar 
-                integration isn't an afterthought—it's seamlessly woven into the architectural design, with photovoltaic panels becoming 
-                part of the aesthetic appeal. Water conservation systems harvest rainwater and recycle greywater, dramatically reducing 
-                consumption. Smart home automation enhances comfort while optimizing energy efficiency, learning your habits to minimize 
-                waste. Every element works in harmony to create living spaces that actively contribute to planetary health while elevating 
-                your quality of life. The result is a home that's not just built on the land, but exists as part of the ecosystem.
-              </p>
+              <p className="text-foreground/80 leading-relaxed">Organic Homes represent the future of sustainable architecture where environmental consciousness meets modern convenience. Our homes are built with renewable materials sourced from responsible suppliers, ensuring minimal environmental impact from the ground up. Bamboo structures provide strength and flexibility while maintaining a carbon-negative footprint.  Water conservation systems harvest rainwater and recycle greywater, dramatically reducing consumption. Smart home automation enhances comfort while optimizing energy efficiency, learning your habits to minimize waste.The result is a home that's not just built on the land, but exists as part of the ecosystem.</p>
             </div>
 
             <div className={`transition-all duration-700 delay-300 ${natureAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-blue-700 dark:text-blue-400">
                 Collaboration with Our Expert Designers
               </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                Our interdisciplinary team brings together environmental scientists, architects, and technology experts to create truly 
-                integrated organic living solutions. We believe sustainable living shouldn't require sacrifice—it should enhance your 
-                lifestyle. Through comprehensive consultation, we understand your daily routines, wellness goals, and environmental values. 
-                Our designers then craft personalized solutions that align with your vision while maximizing ecological benefits. Advanced 
-                modeling software allows us to simulate energy flows, natural lighting patterns, and climate responses before breaking ground. 
-                We provide transparent sustainability metrics, showing exactly how your home will perform in terms of energy production, 
-                carbon offset, and resource conservation. Regular progress reviews ensure you're informed and involved at every stage.
-              </p>
+              <p className="text-foreground/80 leading-relaxed">Our interdisciplinary team brings together environmental scientists, architects, and technology experts to create truly integrated organic living solutions. We believe sustainable living shouldn't require sacrifice—it should enhance your lifestyle. Advanced modeling software allows us to simulate energy flows, natural lighting patterns, and climate responses before breaking ground. We provide transparent sustainability metrics, showing exactly how your home will perform in terms of energy production, carbon offset, and resource conservation. Regular progress reviews ensure you're informed and involved at every stage.</p>
             </div>
 
             <div className={`transition-all duration-700 delay-400 ${natureAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-teal-700 dark:text-teal-400">
                 Seamless Execution with On-Time Delivery
               </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                Building an organic home requires specialized knowledge and meticulous attention to detail. Our construction teams are 
-                trained in sustainable building practices and work exclusively with certified eco-friendly materials. We maintain strict 
-                timelines without compromising on quality or environmental standards. Advanced project management systems track every 
-                milestone, from foundation to final inspection, ensuring accountability and transparency. Quality control extends beyond 
-                traditional construction standards to include environmental impact assessments at each phase. We conduct comprehensive 
-                testing of air quality, insulation efficiency, and system performance before handover. Post-construction support includes 
-                detailed guidance on maximizing your home's sustainable features and ongoing maintenance assistance.
-              </p>
+              <p className="text-foreground/80 leading-relaxed">Building an organic home requires specialized knowledge and meticulous attention to detail. Our construction teams are trained in sustainable building practices and work exclusively with certified eco-friendly materials.  Advanced project management systems track every milestone, from foundation to final inspection, ensuring accountability and transparency. Quality control extends beyond traditional construction standards to include environmental impact assessments at each phase. We conduct comprehensive testing of air quality, insulation efficiency, and system performance before handover. </p>
             </div>
           </div>
         </div>
