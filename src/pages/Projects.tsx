@@ -177,9 +177,7 @@ const Projects = () => {
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <img src={project.image} alt={project.name} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                   <div className="absolute inset-0 bg-gradient-to-t from-foreground/80 via-foreground/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                  <Badge className={`absolute top-4 right-4 ${project.status === "Completed" ? "bg-primary text-primary-foreground" : "bg-secondary text-secondary-foreground"}`}>
-                    {project.status}
-                  </Badge>
+                  
                 </div>
                 
                 
