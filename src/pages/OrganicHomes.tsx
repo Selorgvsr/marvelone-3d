@@ -318,7 +318,7 @@ const OrganicHomes = () => {
 
             <Card className={`group overflow-hidden border-emerald-200 dark:border-emerald-800 hover:shadow-glow transition-all duration-500 ${experienceAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
               <div className="aspect-[4/3] overflow-hidden">
-                <img src={organicLifestyle} alt="Organic Lifestyle Community" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                <img alt="Organic Lifestyle Community" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/lovable-uploads/5a73abed-6398-4213-bf4c-6fd4ca9275d2.jpg" />
               </div>
             </Card>
           </div>
