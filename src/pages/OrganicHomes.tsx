@@ -52,7 +52,7 @@ const OrganicHomes = () => {
               Where <span className="text-green-600 dark:text-green-400">Nature</span> and <span className="text-blue-600 dark:text-blue-400">Technology</span> Unite
             </h2>
             <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
-              Creating smarter, greener homes through sustainable innovation
+              We wants a home that protects children’s health and future.
             </p>
           </div>
 
