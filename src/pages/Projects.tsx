@@ -169,12 +169,7 @@ const Projects = () => {
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
               Where Innovation Meets Architecture
             </h2>
-            <p className="text-lg text-muted-foreground max-w-4xl mx-auto leading-relaxed">
-              Each of our projects is a benchmark in construction excellence—combining smart design, advanced materials, and eco-conscious solutions. 
-              Explore our latest creations that redefine the way communities live, grow, and connect. From 3D-printed homes that minimize environmental 
-              impact to smart residential towers that adapt to modern lifestyles, we're building the future today. Our commitment to innovation ensures 
-              every structure we create not only meets but exceeds industry standards in sustainability, efficiency, and design aesthetics.
-            </p>
+            
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -196,8 +191,8 @@ const Projects = () => {
                     <span>{project.location}</span>
                   </div>
                   
-                  <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground">
-                    View Details
+                  <Button className="w-full text-primary-foreground bg-cyan-400 hover:bg-cyan-300">
+                    ​
                   </Button>
                 </div>
               </Card>)}
