@@ -47,7 +47,7 @@ const Safety = () => {
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
               <span className="text-emerald-500">Advanced Fire Protection</span>
             </h2>
-            <p className="text-muted-foreground text-lg max-w-3xl mx-auto leading-relaxed">
+            <p className="text-lg max-w-3xl mx-auto leading-relaxed text-gray-300">
               Our state-of-the-art fire protection systems combine AI-driven monitoring with intelligent suppression technologies to prevent and control hazards effectively. With smart sensors, flame-resistant materials, and automated response mechanisms, we ensure maximum safety across all building zones. These advanced systems are designed to protect people, assets, and infrastructure 24/7.
             </p>
           </div>
