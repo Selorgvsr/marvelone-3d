@@ -57,7 +57,7 @@ const Safety = () => {
               <img src={fireProtection} alt="Fire Protection Systems" className="w-full h-64 object-cover" />
             </div>
             <div className={`rounded-xl overflow-hidden shadow-lg transition-all duration-1000 delay-200 ${fireSection.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-              <img src={fireProtection} alt="Smart Suppression" className="w-full h-64 object-cover" />
+              <img alt="Smart Suppression" className="w-full h-64 object-cover" src="/lovable-uploads/158c50cf-537c-4e62-b9db-a27ef4fca34d.jpg" />
             </div>
           </div>
 
