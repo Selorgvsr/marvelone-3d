@@ -555,7 +555,7 @@ Time-tested construction method offering excellent thermal properties.
           <div className="grid md:grid-cols-3 gap-8">
             <Card className="group overflow-hidden border-border/50 hover:shadow-2xl hover:scale-105 transition-all duration-300 animate-fade-in">
               <div className="aspect-square overflow-hidden">
-                <img src={familyHome} alt="Happy Family" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+                <img alt="Happy Family" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="/lovable-uploads/b7c12ca6-f05a-4ded-8464-bd0ce3e31652.jpg" />
               </div>
               <CardContent className="p-6">
                 <h4 className="font-bold text-lg mb-2 text-foreground">The Johnson Family</h4>
