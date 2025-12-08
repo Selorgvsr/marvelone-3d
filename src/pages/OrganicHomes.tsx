@@ -159,7 +159,7 @@ const OrganicHomes = () => {
           <div className="grid md:grid-cols-2 gap-12 mb-16">
             <Card className={`group overflow-hidden border-green-200 dark:border-green-800 hover:shadow-glow transition-all duration-500 ${wellnessAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
               <div className="aspect-[4/3] overflow-hidden">
-                <img src={wellnessInterior} alt="Wellness Interior Space" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                <img alt="Wellness Interior Space" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/lovable-uploads/90dcaf8c-0fee-42a1-9141-183c63299c4c.jpg" />
               </div>
             </Card>
 
