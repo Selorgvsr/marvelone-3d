@@ -228,47 +228,21 @@ const OrganicHomes = () => {
               <h3 className="text-2xl font-bold mb-4 text-green-700 dark:text-green-400">
                 The Heart of Every Home
               </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                Energy efficiency isn't a feature—it's the foundation of every Organic Home. Our homes are designed to achieve net-zero or 
-                net-positive energy consumption, producing as much or more power than they use. Solar panel systems are optimized for your 
-                location and roof orientation, with battery storage ensuring power availability 24/7. Smart energy management systems 
-                automatically balance consumption with generation, selling excess power back to the grid when beneficial. High-performance 
-                insulation, triple-pane windows, and strategic thermal mass work together to dramatically reduce heating and cooling needs. 
-                The result is significantly lower utility costs and a reduced carbon footprint that makes a real difference for the planet. 
-                Real-time energy monitoring shows exactly how your home performs, gamifying conservation and helping you make informed decisions 
-                about usage patterns.
-              </p>
+              <p className="text-foreground/80 leading-relaxed">Energy efficiency isn't a feature—it's the foundation of every Organic Home. Our homes are designed to achieve net-zero or net-positive energy consumption, producing as much or more power than they use. Solar panel systems are optimized for your location and roof orientation, with battery storage ensuring power availability 24/7. Smart energy management systems automatically balance consumption with generation, selling excess power back to the grid when beneficial. High-performance insulation, triple-pane windows, and strategic thermal mass work together to dramatically reduce heating and cooling needs. The result is significantly lower utility costs and a reduced carbon footprint that makes a real difference for the planet. </p>
             </div>
 
             <div className={`transition-all duration-700 delay-300 ${differAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-emerald-700 dark:text-emerald-400">
                 Make a Lasting Impression
               </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                Locally sourced materials reduce transportation emissions while supporting regional economies and preserving traditional 
-                building techniques. We partner with local artisans, craftspeople, and suppliers who share our commitment to sustainability. 
-                This approach ensures fresher materials with lower embodied energy and strengthens community connections. Material selection 
-                prioritizes renewable, rapidly regenerating resources like bamboo, which grows to full height in just 3-5 years, cork that's 
-                harvested without harming trees, and reclaimed materials that give new life to existing resources. Every material is vetted 
-                for environmental impact, durability, and health safety. Eco-communities surrounding Organic Homes create neighborhoods where 
-                sustainability becomes a shared lifestyle, with community gardens, shared renewable energy systems, and collective commitment 
-                to environmental stewardship.
-              </p>
+              <p className="text-foreground/80 leading-relaxed">Locally sourced materials reduce transportation emissions while supporting regional economies and preserving traditional building techniques. We partner with local artisans, craftspeople, and suppliers who share our commitment to sustainability. This approach ensures fresher materials with lower embodied energy and strengthens community connections.  Every material is vetted for environmental impact, durability, and health safety. Eco-communities surrounding Organic Homes create neighborhoods where sustainability becomes a shared lifestyle, with community gardens, shared renewable energy systems, and collective commitment to environmental stewardship.</p>
             </div>
 
             <div className={`transition-all duration-700 delay-400 ${differAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-teal-700 dark:text-teal-400">
                 Modern Living Spaces that Reflect You
               </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                Sustainable lifestyle integration extends beyond the physical structure to encompass daily living practices. Home design 
-                facilitates composting, recycling, and waste reduction through dedicated spaces and systems. Edible landscaping and food 
-                gardens transform yards into productive ecosystems that provide fresh, organic produce while supporting pollinators and 
-                beneficial insects. Smart irrigation systems use weather data and soil moisture sensors to optimize water use for gardens. 
-                Education and support help residents maximize the sustainable features of their homes. We provide detailed guides on everything 
-                from maintaining green roofs to optimizing solar production, ensuring you get maximum benefit from every eco-friendly feature. 
-                Living in an Organic Home means joining a community committed to environmental responsibility and healthy living.
-              </p>
+              <p className="text-foreground/80 leading-relaxed">Sustainable lifestyle integration extends beyond the physical structure to encompass daily living practices. Home design facilitates composting, recycling, and waste reduction through dedicated spaces and systems. Edible landscaping and food gardens transform yards into productive ecosystems that provide fresh, organic produce while supporting pollinators and beneficial insects. SEducation and support help residents maximize the sustainable features of their homes. We provide detailed guides on everything from maintaining green roofs to optimizing solar production, ensuring you get maximum benefit from every eco-friendly feature. Living in an Organic Home means joining a community committed to environmental responsibility and healthy living.</p>
             </div>
           </div>
         </div>
@@ -305,48 +279,21 @@ const OrganicHomes = () => {
               <h3 className="text-2xl font-bold mb-4 text-green-700 dark:text-green-400">
                 A Streamlined Journey from Idea to Reality
               </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                Your Organic Home journey begins with comprehensive wellness consultation where we explore not just your housing needs but 
-                your health goals, lifestyle aspirations, and environmental values. We discuss everything from daily routines and activity 
-                levels to dietary preferences and wellness priorities. This holistic understanding ensures your home supports every aspect of 
-                your well-being. Environmental site analysis evaluates your property's unique characteristics—solar exposure, wind patterns, 
-                soil composition, existing vegetation, and microclimate factors. This data informs every design decision, ensuring your home 
-                works in harmony with its natural setting. Eco-design development translates consultation insights and site analysis into 
-                detailed architectural plans. We present multiple design options, each optimized for sustainability and wellness, allowing you 
-                to choose the approach that best resonates with your vision. Every plan includes sustainability metrics showing projected 
-                energy performance, water savings, and environmental impact.
-              </p>
+              <p className="text-foreground/80 leading-relaxed">Your Organic Home journey begins with comprehensive wellness consultation where we explore not just your housing needs but your health goals, lifestyle aspirations, and environmental values. This holistic understanding ensures your home supports every aspect of your well-being. Environmental site analysis evaluates your property's unique characteristics—solar exposure, wind patterns, soil composition, existing vegetation, and microclimate factors. This data informs every design decision, ensuring your home works in harmony with its natural setting.We present multiple design options, each optimized for sustainability and wellness, allowing you to choose the approach that best resonates with your vision. </p>
             </div>
 
             <div className={`transition-all duration-700 delay-300 ${processAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-blue-700 dark:text-blue-400">
                 Collaboration with Our Expert Designers
               </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                On-site execution follows sustainable construction practices with minimal environmental disruption. We schedule work to 
-                protect nesting birds and other wildlife, implement erosion control measures, and minimize noise and dust impacts on neighbors. 
-                Construction waste is sorted for recycling and reuse, with less than 10% typically going to landfills. Throughout the build, 
-                we maintain open communication with regular site visits, photo updates, and progress reports. Material selection happens in 
-                collaboration with you, with samples of eco-materials available for review. We explain the environmental and health benefits 
-                of each option, empowering informed decisions. Installation of smart systems is handled by certified technicians who ensure 
-                perfect integration and operation. Comprehensive training is provided on all systems, from solar management to wellness 
-                technology, ensuring you're confident in using every feature.
-              </p>
+              <p className="text-foreground/80 leading-relaxed">On-site execution follows sustainable construction practices with minimal environmental disruption. We schedule work to protect nesting birds and other wildlife, implement erosion control measures, and minimize noise and dust impacts on neighbors. Throughout the build, we maintain open communication with regular site visits, photo updates, and progress reports. Material selection happens in collaboration with you, with samples of eco-materials available for review. We explain the environmental and health benefits of each option, empowering informed decisions. Installation of smart systems is handled by certified technicians who ensure perfect integration and operation. </p>
             </div>
 
             <div className={`transition-all duration-700 delay-400 ${processAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-teal-700 dark:text-teal-400">
                 Seamless Execution with On-Time Delivery
               </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                Personalized optimization occurs after construction as we fine-tune systems based on your actual usage patterns. Smart systems 
-                learn from your behaviors, automatically adjusting to maximize efficiency and comfort. We monitor performance remotely, 
-                identifying opportunities for improvement and addressing any issues proactively. Seasonal checkups ensure your home continues 
-                performing optimally throughout the year, with adjustments made for changing weather patterns. Educational support continues 
-                long after move-in, with resources helping you make the most of your sustainable features. Annual wellness reviews assess how 
-                your home is supporting your health goals, with recommendations for adjustments or additions that could further enhance your 
-                well-being. The result is a home that continuously evolves to better serve you and the environment.
-              </p>
+              <p className="text-foreground/80 leading-relaxed">Personalized optimization occurs after construction as we fine-tune systems based on your actual usage patterns. Smart systems learn from your behaviors, automatically adjusting to maximize efficiency and comfort. We monitor performance remotely, identifying opportunities for improvement and addressing any issues proactively.Educational support continues long after move-in, with resources helping you make the most of your sustainable features. Annual wellness reviews assess how your home is supporting your health goals, with recommendations for adjustments or additions that could further enhance your well-being. </p>
             </div>
           </div>
         </div>
