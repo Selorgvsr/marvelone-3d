@@ -70,30 +70,6 @@ const Projects = () => {
     location: "Bengaluru",
     status: "Ongoing",
     image: projectEconest
-  }, {
-    name: "PrintSphere Residences",
-    description: "AI-printed homes optimized for minimal environmental impact",
-    location: "Hyderabad",
-    status: "Completed",
-    image: projectPrintsphere
-  }, {
-    name: "Azure Heights",
-    description: "Modern luxury apartments with contemporary design and smart features",
-    location: "Pune",
-    status: "Ongoing",
-    image: project1
-  }, {
-    name: "Curve Residences",
-    description: "3D-printed villas with organic curved architecture",
-    location: "Coimbatore",
-    status: "Completed",
-    image: project2
-  }, {
-    name: "Urban Living Townhouses",
-    description: "Smart luxury townhouses with glass facades and modern amenities",
-    location: "Chennai",
-    status: "Ongoing",
-    image: project3
   }];
   const galleryImages = [{
     image: highRise,
