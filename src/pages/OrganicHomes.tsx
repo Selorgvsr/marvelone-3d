@@ -177,47 +177,21 @@ const OrganicHomes = () => {
               <h3 className="text-2xl font-bold mb-4 text-green-700 dark:text-green-400">
                 Smart Design for Every Inch of Space
               </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                Health-centric design begins with the air you breathe. Our advanced air purification systems go beyond standard filters to 
-                actively remove pollutants, allergens, and volatile organic compounds. Integration with indoor plants creates natural air 
-                cleaning that's both effective and beautiful. Smart climate control systems maintain optimal temperature and humidity levels 
-                automatically, learning your preferences while prioritizing energy efficiency. These systems respond to occupancy, outdoor 
-                conditions, and time of day to create perfectly comfortable environments. Medical-grade water filtration ensures every tap 
-                delivers pure, healthy water free from contaminants, chlorine, and heavy metals. Real-time monitoring displays water quality 
-                metrics, giving you confidence in what you're drinking. Noise-reduction architecture employs strategic material selection, 
-                room positioning, and soundproofing techniques to create peaceful sanctuaries. Natural sound barriers using vegetation further 
-                insulate your home from urban noise, promoting better sleep and reduced stress.
-              </p>
+              <p className="text-foreground/80 leading-relaxed">Health-centric design begins with the air you breathe. Our advanced air purification systems go beyond standard filters to actively remove pollutants, allergens, and volatile organic compounds. Integration with indoor plants creates natural air cleaning that's both effective and beautiful. Smart climate control systems maintain optimal temperature and humidity levels automatically, learning your preferences while prioritizing energy efficiency. These systems respond to occupancy, outdoor conditions, and time of day to create perfectly comfortable environments. Medical-grade water filtration ensures every tap delivers pure, healthy water free from contaminants, chlorine, and heavy metals. Real-time monitoring displays water quality metrics, giving you confidence in what you're drinking. </p>
             </div>
 
             <div className={`transition-all duration-700 delay-300 ${wellnessAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-blue-700 dark:text-blue-400">
                 Creative Storage Without Compromise
               </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                Smart wellness technology seamlessly integrates into daily life without intrusion. Automated systems work quietly in the 
-                background, constantly optimizing your environment for health and comfort. Biometric sensors can track sleep quality, activity 
-                levels, and stress indicators, providing insights to help you live healthier. Circadian lighting systems adjust color 
-                temperature throughout the day, supporting your natural rhythms and promoting better sleep at night. These systems can be 
-                controlled intuitively through voice commands, smartphone apps, or simply allowed to function autonomously. Health dashboards 
-                consolidate data from various systems, showing air quality trends, water consumption, energy use, and wellness metrics in 
-                easy-to-understand formats. Integration with personal health devices creates a comprehensive wellness ecosystem.
-              </p>
+              <p className="text-foreground/80 leading-relaxed">Smart wellness technology seamlessly integrates into daily life without intrusion. Automated systems work quietly in the background, constantly optimizing your environment for health and comfort. Biometric sensors can track sleep quality, activity levels, and stress indicators, providing insights to help you live healthier. These systems can be controlled intuitively through voice commands, smartphone apps, or simply allowed to function autonomously. Health dashboards consolidate data from various systems, showing air quality trends, water consumption, energy use, and wellness metrics in easy-to-understand formats. Integration with personal health devices creates a comprehensive wellness ecosystem.</p>
             </div>
 
             <div className={`transition-all duration-700 delay-400 ${wellnessAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
               <h3 className="text-2xl font-bold mb-4 text-purple-700 dark:text-purple-400">
                 Compact Living with Maximum Comfort
               </h3>
-              <p className="text-foreground/80 leading-relaxed">
-                Physical and mental well-being are inseparable, which is why our wellness systems address both. Dedicated meditation and yoga 
-                spaces are designed with acoustic optimization and natural lighting conducive to mindfulness practices. Biophilic design 
-                principles ensure constant connection with nature through living walls, indoor gardens, and views of natural landscapes. 
-                Materials are selected not just for sustainability but for their positive impact on occupant health—natural wood that regulates 
-                humidity, stone that provides thermal stability, and fabrics free from harmful chemicals. The cumulative effect is a home that 
-                actively supports your well-being, reducing stress, improving sleep quality, and promoting overall health through thoughtful 
-                integration of technology and nature.
-              </p>
+              <p className="text-foreground/80 leading-relaxed">Physical and mental well-being are inseparable, which is why our wellness systems address both. Dedicated meditation and yoga spaces are designed with acoustic optimization and natural lighting conducive to mindfulness practices. Materials are selected not just for sustainability but for their positive impact on occupant health—natural wood that regulates humidity, stone that provides thermal stability, and fabrics free from harmful chemicals. The cumulative effect is a home that actively supports your well-being, reducing stress, improving sleep quality, and promoting overall health through thoughtful integration of technology and nature.</p>
             </div>
           </div>
         </div>
