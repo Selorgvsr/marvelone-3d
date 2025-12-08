@@ -381,7 +381,7 @@ Time-tested construction method offering excellent thermal properties.
 
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div className="relative group animate-fade-in order-2 md:order-1">
-              <img src={ecoHome} alt="Eco-Friendly Home" className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500" />
+              <img alt="Eco-Friendly Home" className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500" src="/lovable-uploads/2b557df0-f26e-46fc-be00-ddb7a3813af2.jpg" />
               <div className="absolute inset-0 bg-gradient-to-t from-accent/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
             </div>
             <div className="space-y-6 animate-fade-in order-1 md:order-2" style={{
