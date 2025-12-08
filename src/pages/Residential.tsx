@@ -467,7 +467,7 @@ Time-tested construction method offering excellent thermal properties.
             <div className="relative group animate-fade-in" style={{
             animationDelay: "0.2s"
           }}>
-              <img src={smartInterior} alt="Modern Interior Design" className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500" />
+              <img alt="Modern Interior Design" className="w-full h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-transform duration-500" src="/lovable-uploads/d71323c8-c61b-4f61-a2e7-6869ce255cb6.jpg" />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
             </div>
           </div>
