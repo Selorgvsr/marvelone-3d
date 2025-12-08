@@ -216,7 +216,7 @@ const OrganicHomes = () => {
 
             <Card className={`group overflow-hidden border-emerald-200 dark:border-emerald-800 hover:shadow-glow transition-all duration-500 ${differAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
               <div className="aspect-[4/3] overflow-hidden">
-                <img src={sustainableExterior} alt="Sustainable Home Exterior" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                <img alt="Sustainable Home Exterior" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/lovable-uploads/d2766892-720f-4eea-a5b8-aac67df8978c.jpg" />
               </div>
             </Card>
           </div>
