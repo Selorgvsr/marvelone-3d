@@ -51,9 +51,7 @@ const OrganicHomes = () => {
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               Where <span className="text-green-600 dark:text-green-400">Nature</span> and <span className="text-blue-600 dark:text-blue-400">Technology</span> Unite
             </h2>
-            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
-              We wants a home that protects children’s health and future.
-            </p>
+            <p className="text-muted-foreground text-lg max-w-3xl mx-auto">We delivers a home that protects children’s health and future.</p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-12 mb-16">
