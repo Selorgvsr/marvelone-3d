@@ -68,7 +68,7 @@ const Footer = ({
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-muted-foreground text-sm">
-            © {currentYear} shekar@marvelone3d. All rights reserved.
+            © {currentYear} shekar@marvelone3d.com All rights reserved.
           </p>
           <div className="flex gap-4">
             <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
