@@ -591,7 +591,7 @@ Time-tested construction method offering excellent thermal properties.
             animationDelay: "0.2s"
           }}>
               <div className="aspect-square overflow-hidden">
-                <img src={ecoHome} alt="Eco-Friendly Home" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+                <img alt="Eco-Friendly Home" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="/lovable-uploads/a3452c49-be47-40fb-9ec4-caf982df894b.jpg" />
               </div>
               <CardContent className="p-6">
                 <h4 className="font-bold text-lg mb-2 text-foreground">Sustainable Excellence</h4>
