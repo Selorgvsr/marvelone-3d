@@ -526,7 +526,7 @@ const Interior = () => {
             Ready to transform your home? Book a design consultation and get a personalized 3D interior plan for your space.”
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button variant="secondary" size="lg">
+            <Button variant="secondary" size="lg" onClick={() => window.location.href = '/contact'}>
               Schedule a Visit
             </Button>
             
