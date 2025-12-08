@@ -558,7 +558,7 @@ Time-tested construction method offering excellent thermal properties.
                 <img alt="Happy Family" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="/lovable-uploads/b7c12ca6-f05a-4ded-8464-bd0ce3e31652.jpg" />
               </div>
               <CardContent className="p-6">
-                <h4 className="font-bold text-lg mb-2 text-foreground">The Johnson Family</h4>
+                <h4 className="font-bold text-lg mb-2 text-foreground">Family</h4>
                 <p className="text-muted-foreground text-sm leading-relaxed">
                   "Our dream home became reality. The attention to detail and quality exceeded all expectations. We're
                   finally living the lifestyle we always wanted."
