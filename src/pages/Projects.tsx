@@ -182,19 +182,7 @@ const Projects = () => {
                   </Badge>
                 </div>
                 
-                <div className="p-6">
-                  <h3 className="text-2xl font-bold text-foreground mb-3">{project.name}</h3>
-                  <p className="text-muted-foreground mb-4 line-clamp-2">{project.description}</p>
-                  
-                  <div className="flex items-center gap-2 text-sm text-muted-foreground mb-4">
-                    <MapPin className="w-4 h-4 text-primary" />
-                    <span>{project.location}</span>
-                  </div>
-                  
-                  <Button className="w-full text-primary-foreground bg-cyan-400 hover:bg-cyan-300">
-                    ​
-                  </Button>
-                </div>
+                
               </Card>)}
           </div>
         </div>
