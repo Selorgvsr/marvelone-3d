@@ -282,7 +282,7 @@ const Interior = () => {
               <div className="grid md:grid-cols-2 gap-0 items-center">
                 <div className={`transition-all duration-700 ${spaceSavingAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
                   <div className="aspect-[4/3] overflow-hidden">
-                    <img src={spaceSaving} alt="Space Saving Solutions" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
+                    <img alt="Space Saving Solutions" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" src="/lovable-uploads/eeba2fed-7d99-4eb9-9707-1ab11ec2053f.jpg" />
                   </div>
                 </div>
                 <div className={`p-8 md:p-12 transition-all duration-700 ${spaceSavingAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
@@ -378,7 +378,7 @@ const Interior = () => {
                 </div>
                 <div className={`order-1 md:order-2 transition-all duration-700 ${kitchenAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
                   <div className="aspect-[4/3] overflow-hidden">
-                    <img src={modularKitchen} alt="Modular Kitchen Design" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
+                    <img alt="Modular Kitchen Design" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" src="/lovable-uploads/e739f461-aa80-4ecd-a1a0-4aa7f0fd1782.jpg" />
                   </div>
                 </div>
               </div>
@@ -405,7 +405,7 @@ const Interior = () => {
               <div className="grid md:grid-cols-2 gap-0 items-center">
                 <div className={`transition-all duration-700 ${bedroomAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
                   <div className="aspect-[4/3] overflow-hidden">
-                    <img src={bedroomComfort} alt="Bedroom Interior Design" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
+                    <img alt="Bedroom Interior Design" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" src="/lovable-uploads/7ef404b8-8861-47bb-baa4-18b4efd59d02.jpg" />
                   </div>
                 </div>
                 <div className={`p-8 md:p-12 transition-all duration-700 ${bedroomAnimation.isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
