@@ -165,7 +165,7 @@ const Safety = () => {
           </div>
 
           <div className={`mb-12 rounded-xl overflow-hidden shadow-2xl transition-all duration-1000 delay-100 ${digitalSection.isVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'}`}>
-            <img src={digitalTwin} alt="Digital Twin Dashboard" className="w-full h-96 object-cover" />
+            <img alt="Digital Twin Dashboard" className="w-full h-96 object-cover" src="/lovable-uploads/1ec25e19-95a5-45ad-a34b-26327328d4b8.jpg" />
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
