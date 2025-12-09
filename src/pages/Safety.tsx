@@ -201,7 +201,7 @@ const Safety = () => {
                   <div className="text-sm text-muted-foreground">{item.metricLabel}</div>
                 </div>
                 <h3 className="text-xl font-bold mb-3 text-foreground">{item.title}</h3>
-                <p className="text-muted-foreground leading-relaxed">{item.description}</p>
+                <p className="leading-relaxed text-primary">{item.description}</p>
               </div>)}
           </div>
         </div>
