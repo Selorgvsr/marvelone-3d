@@ -683,7 +683,7 @@ const ThreeDPrinting = () => {
 
             <div className="grid md:grid-cols-2 gap-8 mb-8">
               <div className="rounded-3xl overflow-hidden shadow-2xl border border-border/50">
-                <img alt="3D Printed Interior" className="w-full h-[400px] object-cover" src="/lovable-uploads/d6112c49-ed75-4442-826f-2ecd292c62e9.png" />
+                <img alt="3D Printed Interior" className="w-full h-[400px] object-cover" src="/lovable-uploads/6b1f3979-4a44-4146-821c-f5c6746cfcae.png" />
               </div>
 
               <div className="grid grid-cols-2 gap-4">
