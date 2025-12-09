@@ -1,32 +1,21 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
-
 const TermsConditions = () => {
   const hero = useScrollAnimation();
-
-  return (
-    <div className="min-h-screen bg-background">
+  return <div className="min-h-screen bg-background">
       <Header />
       
       {/* Hero Section */}
       <section className="relative py-20 bg-gradient-to-br from-secondary via-background to-secondary/20">
-        <div 
-          ref={hero.ref}
-          className={`container mx-auto px-4 text-center transition-all duration-1000 ${
-            hero.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}
-        >
+        <div ref={hero.ref} className={`container mx-auto px-4 text-center transition-all duration-1000 ${hero.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
           <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
             Terms and Conditions
           </h1>
           <p className="text-muted-foreground text-lg max-w-3xl mx-auto mb-6">
             Please read these terms carefully before using our website or engaging our construction services.
           </p>
-          <div className="text-sm text-muted-foreground space-y-1">
-            <p>Last Updated: January 15, 2025</p>
-            <p>Effective Date: January 1, 2025</p>
-          </div>
+          
         </div>
       </section>
 
@@ -252,8 +241,6 @@ const TermsConditions = () => {
       </section>
 
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default TermsConditions;
