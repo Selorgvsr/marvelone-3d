@@ -1,22 +1,14 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
-
 const PrivacyPolicy = () => {
   const hero = useScrollAnimation();
-
-  return (
-    <div className="min-h-screen bg-background">
+  return <div className="min-h-screen bg-background">
       <Header />
       
       {/* Hero Section */}
       <section className="relative py-20 bg-gradient-to-br from-secondary via-background to-secondary/20">
-        <div 
-          ref={hero.ref}
-          className={`container mx-auto px-4 text-center transition-all duration-1000 ${
-            hero.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-          }`}
-        >
+        <div ref={hero.ref} className={`container mx-auto px-4 text-center transition-all duration-1000 ${hero.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
           <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
             Privacy Policy
           </h1>
@@ -24,8 +16,8 @@ const PrivacyPolicy = () => {
             Your privacy matters. Here's how we collect, use, and protect your personal information.
           </p>
           <div className="text-sm text-muted-foreground space-y-1">
-            <p>Last Updated: January 15, 2025</p>
-            <p>Effective Date: January 1, 2025</p>
+            
+            
           </div>
         </div>
       </section>
@@ -227,9 +219,9 @@ const PrivacyPolicy = () => {
                 us through the following channels. If preferred:
               </p>
               <div className="bg-secondary/10 p-6 rounded-lg space-y-2 text-muted-foreground">
-                <p><strong className="text-foreground">📧 Email:</strong> privacy@marvelone3d.com</p>
-                <p><strong className="text-foreground">📞 Phone:</strong> +91 8447144251 (Monday–Friday, 9 AM – 6 PM IST)</p>
-                <p><strong className="text-foreground">🏢 Mail:</strong> marvelone3d, Cosmos Ltd., Mumbai, Maharashtra, India</p>
+                <p><strong className="text-foreground">📧 Email:</strong>📧 Email: contactmarvelone3d@gmail.com</p>
+                <p><strong className="text-foreground">📞 Phone:</strong>📞 Phone: +91 9444126240 (Monday–Friday, 9 AM – 6 PM IST)</p>
+                <p><strong className="text-foreground">🏢 Mail:</strong>🏢 Mail: marvelone3d, C</p>
               </div>
               <p className="text-muted-foreground leading-relaxed mt-3">
                 We respond to all privacy requests within 30 days and may require identity verification for security purposes. 
@@ -254,8 +246,6 @@ const PrivacyPolicy = () => {
       </section>
 
       <Footer />
-    </div>
-  );
+    </div>;
 };
-
 export default PrivacyPolicy;
