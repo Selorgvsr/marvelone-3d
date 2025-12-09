@@ -444,7 +444,7 @@ const AboutUs = () => {
                   </div>
                   <div>
                     <p className="text-sm font-medium">Call Us</p>
-                    <p className="text-sm text-muted-foreground">+1 (555) 123-4567</p>
+                    <p className="text-sm text-muted-foreground">+91 9444126240  </p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
@@ -453,7 +453,7 @@ const AboutUs = () => {
                   </div>
                   <div>
                     <p className="text-sm font-medium">Email Us</p>
-                    <p className="text-sm text-muted-foreground">hello@marvelone3d.com</p>
+                    <p className="text-sm text-muted-foreground">contactmarvelone3d@gmail.com</p>
                   </div>
                 </div>
               </div>
