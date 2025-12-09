@@ -290,7 +290,7 @@ const AboutUs = () => {
                 </div>
                 <div className="flex-1">
                   <h3 className="text-xl font-semibold mb-2 text-slate-50">Consultation & Requirement Mapping</h3>
-                  <p className="text-muted-foreground">
+                  <p className="text-gray-300">
                     We begin by understanding your vision, budget, and site specifications. Our team conducts comprehensive consultations to map out every detail and requirement, ensuring alignment with your goals and expectations from day one.
                   </p>
                 </div>
@@ -305,7 +305,7 @@ const AboutUs = () => {
                 </div>
                 <div className="flex-1">
                   <h3 className="text-xl font-semibold mb-2 text-slate-50">Design Visualization</h3>
-                  <p className="text-muted-foreground">
+                  <p className="text-gray-300">
                     Leveraging BIM and AI-powered design tools, we create detailed 3D models and immersive visualizations. You'll see exactly how your project will look and function before construction even begins, allowing for informed decisions and adjustments.
                   </p>
                 </div>
@@ -320,7 +320,7 @@ const AboutUs = () => {
                 </div>
                 <div className="flex-1">
                   <h3 className="text-xl font-semibold mb-2 text-slate-50">Smart & Sustainable Planning</h3>
-                  <p className="text-muted-foreground">
+                  <p className="text-gray-300">
                     Our team integrates sustainable materials, energy-efficient systems, and smart home technologies into the blueprint. Every element is optimized for environmental impact, cost efficiency, and long-term durability.
                   </p>
                 </div>
@@ -335,7 +335,7 @@ const AboutUs = () => {
                 </div>
                 <div className="flex-1">
                   <h3 className="text-xl font-semibold mb-2 text-slate-50">Modular Fabrication</h3>
-                  <p className="text-muted-foreground">
+                  <p className="text-gray-300">
                     Using state-of-the-art 3D printing and prefabrication techniques, we construct modular components with precision and speed. This approach reduces on-site construction time dramatically while ensuring consistent quality and minimal waste.
                   </p>
                 </div>
@@ -350,7 +350,7 @@ const AboutUs = () => {
                 </div>
                 <div className="flex-1">
                   <h3 className="text-xl font-semibold mb-2 text-slate-50">Final Setup & Handover</h3>
-                  <p className="text-muted-foreground">
+                  <p className="text-gray-300">
                     After installation and quality checks, we conduct final walkthroughs, provide comprehensive documentation, and ensure all systems are operational. We remain available for ongoing support to guarantee your complete satisfaction.
                   </p>
                 </div>
