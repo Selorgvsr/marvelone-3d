@@ -608,7 +608,7 @@ It also shows a vision where children grow up in a toxin‑free, longevity‑opt
              If you care about your family's health and future,Marvelone 3D is your next move                                                                                                                                                    
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button variant="secondary" size="lg" className="bg-white text-green-700 hover:bg-green-50">
+            <Button variant="secondary" size="lg" className="bg-white text-green-700 hover:bg-green-50" onClick={() => window.location.href = '/projects'}>
               Schedule Consultation
             </Button>
             
