@@ -280,7 +280,7 @@ const ThreeDPrinting = () => {
           </div>
 
           <div className="rounded-3xl overflow-hidden shadow-2xl animate-fade-in">
-            <img src={communityNew} alt="3D Printed Community" className="w-full h-[500px] object-cover" />
+            <img alt="3D Printed Community" className="w-full h-[500px] object-cover" src="/lovable-uploads/70a05b26-fc36-4626-9430-d1676d24343c.png" />
           </div>
         </div>
       </section>
