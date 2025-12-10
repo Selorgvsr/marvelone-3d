@@ -128,9 +128,7 @@ const Projects = () => {
           <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/25 to-background"></div>
         </div>
         <div className="relative z-10 container mx-auto px-4 text-center">
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
-            Our Landmark Projects
-          </h1>
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">Our Projects</h1>
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-foreground">
             Shaping the Future, One Build at a Time
           </h2>
