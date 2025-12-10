@@ -225,7 +225,7 @@ const Benefits = () => {
           {benefits.map((benefit, index) => <Card key={index} className={`group hover:scale-105 transition-all duration-500 border-secondary/20 bg-card/50 backdrop-blur-sm hover:shadow-glow hover:border-secondary/50 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{
           transitionDelay: `${index * 100}ms`
         }}>
-              <CardContent className="p-6 text-center bg-emerald-100">
+              <CardContent className="p-6 text-center bg-primary-foreground">
                 <div className={`inline-block p-4 bg-gradient-to-br ${benefit.color} rounded-2xl mb-4 shadow-lg group-hover:shadow-glow transition-shadow duration-300`}>
                   <benefit.icon className="w-8 h-8 text-white" />
                 </div>
