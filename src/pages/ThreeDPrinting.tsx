@@ -1073,7 +1073,7 @@ const ThreeDPrinting = () => {
 
           {/* CTA Button */}
           <div className="text-center animate-fade-in">
-            <Button size="lg" className="bg-gradient-to-r from-emerald-600 to-green-600 hover:from-emerald-700 hover:to-green-700 text-white px-10 py-7 text-xl rounded-full shadow-2xl hover:shadow-emerald-500/50 transition-all duration-300 hover:scale-105">
+            <Button size="lg" className="bg-gradient-to-r from-emerald-600 to-green-600 hover:from-emerald-700 hover:to-green-700 text-white px-10 py-7 text-xl rounded-full shadow-2xl hover:shadow-emerald-500/50 transition-all duration-300 hover:scale-105" onClick={() => window.location.href = '/projects'}>
               Explore Organic Homes
             </Button>
           </div>
