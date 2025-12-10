@@ -6,37 +6,36 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Card } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
 import { useToast } from "@/hooks/use-toast";
-import { MapPin, Calendar } from "lucide-react";
 import { useState } from "react";
 
 // Import images
 import projectsHero from "@/assets/projects-hero.jpg";
-import behindBuild from "@/assets/behind-build.jpg";
-import projectSkyward from "@/assets/project-skyward.jpg";
-import projectEconest from "@/assets/project-econest.jpg";
-import projectPrintsphere from "@/assets/project-printsphere.jpg";
-import project1 from "@/assets/project-1.jpg";
-import project2 from "@/assets/project-2.jpg";
-import project3 from "@/assets/project-3.jpg";
-import highRise from "@/assets/high-rise.jpg";
-import midRise from "@/assets/mid-rise.jpg";
-import residentials from "@/assets/residentials.jpg";
-import threeDPrintingHomes from "@/assets/3d-printing-homes.jpg";
-import organicHomes from "@/assets/organic-homes.jpg";
 import cityscapeBlur from "@/assets/cityscape-blur.jpg";
+
+// 3D Printed Projects images
+import threeDPrintingHomes from "@/assets/3d-printing-homes.jpg";
+import threeDWallPrintingRobot from "@/assets/3d-wall-printing-robot.jpg";
+import smartInterior from "@/assets/smart-interior.jpg";
+
+// Commercial Projects images
+import midRise from "@/assets/mid-rise.jpg";
+import roboticSlabInstallation from "@/assets/robotic-slab-installation.jpg";
+import livingRoomLuxury from "@/assets/living-room-luxury.jpg";
+
+// Organic Projects images
+import organicHomes from "@/assets/organic-homes.jpg";
+import organic3DPrintingConstruction from "@/assets/organic-3d-printing-construction.jpg";
+import organicInterior from "@/assets/organic-interior.jpg";
+
 const Projects = () => {
   const heroSection = useScrollAnimation();
-  const featuredSection = useScrollAnimation();
-  const locationsSection = useScrollAnimation();
-  const signatureSection = useScrollAnimation();
-  const behindBuildSection = useScrollAnimation();
-  const gallerySection = useScrollAnimation();
+  const printedSection = useScrollAnimation();
+  const commercialSection = useScrollAnimation();
+  const organicSection = useScrollAnimation();
   const contactSection = useScrollAnimation();
-  const {
-    toast
-  } = useToast();
+  
+  const { toast } = useToast();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -44,6 +43,7 @@ const Projects = () => {
     projectType: "",
     message: ""
   });
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     toast({
@@ -58,122 +58,254 @@ const Projects = () => {
       message: ""
     });
   };
-  const featuredProjects = [{
-    name: "SkyGrid Towers",
-    description: "Next-gen high-rise featuring 3D concrete printing and smart energy systems",
-    location: "Chennai",
-    status: "Completed",
-    image: projectSkyward
-  }, {
-    name: "EcoNest Villas",
-    description: "Sustainable organic homes with solar roofing and smart automation",
-    location: "Bengaluru",
-    status: "Ongoing",
-    image: projectEconest
-  }];
-  const galleryImages = [{
-    image: highRise,
-    title: "High-Rise Excellence",
-    category: "High-Rise"
-  }, {
-    image: midRise,
-    title: "Mid-Rise Innovation",
-    category: "Mid-Rise"
-  }, {
-    image: residentials,
-    title: "Residential Comfort",
-    category: "Residential"
-  }, {
-    image: threeDPrintingHomes,
-    title: "3D Printing Revolution",
-    category: "3D Printing"
-  }, {
-    image: organicHomes,
-    title: "Organic Living",
-    category: "Organic Homes"
-  }, {
-    image: projectSkyward,
-    title: "Modern Architecture",
-    category: "High-Rise"
-  }];
-  const cities = [{
-    name: "Chennai",
-    projects: 8,
-    image: project1
-  }, {
-    name: "Bengaluru",
-    projects: 6,
-    image: projectEconest
-  }, {
-    name: "Hyderabad",
-    projects: 5,
-    image: projectPrintsphere
-  }, {
-    name: "Coimbatore",
-    projects: 4,
-    image: project2
-  }, {
-    name: "Pune",
-    projects: 3,
-    image: project3
-  }];
-  return <div className="min-h-screen bg-background">
+
+  // 3D Printed Projects Gallery
+  const printedProjects = [
+    {
+      image: threeDPrintingHomes,
+      title: "Curved Wall Residence",
+      description: "3D printed home exterior with curved walls and clean modern design"
+    },
+    {
+      image: threeDWallPrintingRobot,
+      title: "Robotic Wall Printing",
+      description: "Advanced robotic 3D printer creating wall layers on-site"
+    },
+    {
+      image: smartInterior,
+      title: "Printed Interior Design",
+      description: "Completed 3D printed interior with unique textures and smart elements"
+    }
+  ];
+
+  // Commercial Projects Gallery
+  const commercialProjects = [
+    {
+      image: midRise,
+      title: "Mid-Rise Commercial Complex",
+      description: "Modern commercial building exterior constructed using robotics"
+    },
+    {
+      image: roboticSlabInstallation,
+      title: "Robotic Steel Framework",
+      description: "Precision robotic equipment working on structural elements"
+    },
+    {
+      image: livingRoomLuxury,
+      title: "Premium Office Interior",
+      description: "Completed office space with modern lighting and finishing"
+    }
+  ];
+
+  // Organic Projects Gallery
+  const organicProjects = [
+    {
+      image: organicHomes,
+      title: "Eco-Friendly Residence",
+      description: "Organic eco-home constructed with sustainable natural materials"
+    },
+    {
+      image: organic3DPrintingConstruction,
+      title: "Sustainable 3D Printing",
+      description: "3D printing machine using eco-friendly organic material mix"
+    },
+    {
+      image: organicInterior,
+      title: "Nature-Integrated Living",
+      description: "Interior blending plants, wood textures, and natural light"
+    }
+  ];
+
+  return (
+    <div className="min-h-screen bg-background">
       <Header />
 
       {/* Hero Section */}
-      <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-cover bg-center" style={{
-        backgroundImage: `url(${projectsHero})`
-      }}>
-          <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/25 to-background"></div>
+      <section ref={heroSection.ref} className="relative h-[600px] flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url(${projectsHero})` }}>
+          <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/30 to-background"></div>
         </div>
         <div className="relative z-10 container mx-auto px-4 text-center">
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">Our Projects</h1>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-foreground">
+          <h1 className={`text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 transition-all duration-1000 ${heroSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
+            Our Projects
+          </h1>
+          <p className={`text-xl md:text-2xl text-white/90 max-w-3xl mx-auto transition-all duration-1000 delay-200 ${heroSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
             Shaping the Future, One Build at a Time
-          </h2>
-          
+          </p>
         </div>
       </section>
 
-      {/* Featured Projects Section */}
-      <section ref={featuredSection.ref} className="py-20 bg-gradient-light">
-        <div className={`container mx-auto px-4 transition-all duration-1000 ${featuredSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
+      {/* 3D Printed Projects Section */}
+      <section ref={printedSection.ref} className="py-24 relative overflow-hidden">
+        {/* Futuristic dark gradient background */}
+        <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900">
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/20 via-transparent to-transparent"></div>
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,_var(--tw-gradient-stops))] from-accent/10 via-transparent to-transparent"></div>
+          {/* Subtle grid pattern */}
+          <div className="absolute inset-0 opacity-5" style={{ 
+            backgroundImage: `linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px)`,
+            backgroundSize: '50px 50px'
+          }}></div>
+        </div>
+
+        <div className={`container mx-auto px-4 relative z-10 transition-all duration-1000 ${printedSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
+          {/* Section Header with glowing underline */}
           <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Where Innovation Meets Architecture
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+              3D Printed Projects
             </h2>
-            
+            <div className="w-32 h-1 mx-auto bg-gradient-to-r from-primary via-accent to-primary rounded-full shadow-[0_0_20px_rgba(var(--primary),0.5)]"></div>
+            <p className="text-lg text-white/80 mt-6 max-w-2xl mx-auto">
+              Revolutionary construction through advanced 3D printing technology, creating homes with unmatched precision and futuristic design
+            </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {featuredProjects.map((project, index) => <Card key={index} className="group overflow-hidden border-border/50 hover:shadow-glow transition-all duration-500 hover:scale-[1.02]">
-                <div className="relative aspect-[4/3] overflow-hidden">
-                  <img src={project.image} alt={project.name} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-foreground/80 via-foreground/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                  
+          {/* 3-Column Gallery Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {printedProjects.map((project, index) => (
+              <div 
+                key={index} 
+                className="group relative overflow-hidden rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-primary/50 transition-all duration-500"
+                style={{ animationDelay: `${index * 150}ms` }}
+              >
+                <div className="aspect-[4/3] overflow-hidden">
+                  <img 
+                    src={project.image} 
+                    alt={project.title}
+                    className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                  />
+                  {/* Glass morphism overlay on hover */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-60 group-hover:opacity-90 transition-opacity duration-500"></div>
                 </div>
                 
-                
-              </Card>)}
+                {/* Content overlay */}
+                <div className="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
+                  <h3 className="text-xl font-bold text-white mb-2">{project.title}</h3>
+                  <p className="text-white/70 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                    {project.description}
+                  </p>
+                </div>
+
+                {/* Glow effect on hover */}
+                <div className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none shadow-[inset_0_0_30px_rgba(var(--primary),0.2)]"></div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* Project Locations Map Section */}
-      
+      {/* Commercial Projects Section */}
+      <section ref={commercialSection.ref} className="py-24 relative overflow-hidden bg-gradient-to-b from-slate-50 to-white dark:from-slate-900 dark:to-slate-800">
+        {/* Geometric grid pattern overlay */}
+        <div className="absolute inset-0 opacity-[0.03]" style={{
+          backgroundImage: `
+            linear-gradient(90deg, hsl(var(--foreground)) 1px, transparent 1px),
+            linear-gradient(hsl(var(--foreground)) 1px, transparent 1px)
+          `,
+          backgroundSize: '60px 60px'
+        }}></div>
 
-      {/* Signature Projects Section */}
-      
+        <div className={`container mx-auto px-4 relative z-10 transition-all duration-1000 ${commercialSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
+          {/* Section Header */}
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
+              Commercial Projects
+            </h2>
+            <div className="w-32 h-1 mx-auto bg-gradient-to-r from-slate-400 via-slate-600 to-slate-400 rounded-full"></div>
+            <p className="text-lg text-muted-foreground mt-6 max-w-2xl mx-auto">
+              Precision-engineered commercial buildings constructed with cutting-edge robotics and advanced automation systems
+            </p>
+          </div>
 
-      {/* Behind the Build Section */}
-      
+          {/* 3-Column Gallery Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {commercialProjects.map((project, index) => (
+              <Card 
+                key={index} 
+                className="group overflow-hidden border border-border/50 bg-background/80 backdrop-blur-sm hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500 hover:-translate-y-2"
+                style={{ animationDelay: `${index * 150}ms` }}
+              >
+                <div className="aspect-[4/3] overflow-hidden relative">
+                  <img 
+                    src={project.image} 
+                    alt={project.title}
+                    className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
+                  />
+                  {/* Subtle gradient overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-0 group-hover:opacity-60 transition-opacity duration-500"></div>
+                </div>
+                
+                {/* Content */}
+                <div className="p-6 border-t border-border/30">
+                  <h3 className="text-xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors duration-300">
+                    {project.title}
+                  </h3>
+                  <p className="text-muted-foreground text-sm leading-relaxed">
+                    {project.description}
+                  </p>
+                </div>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
 
-      {/* Project Gallery Section */}
-      
+      {/* Organic Projects Section */}
+      <section ref={organicSection.ref} className="py-24 relative overflow-hidden">
+        {/* Earthy gradient background */}
+        <div className="absolute inset-0 bg-gradient-to-br from-emerald-900/90 via-amber-900/80 to-stone-900">
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-emerald-800/30 via-transparent to-transparent"></div>
+          {/* Leaf-textured pattern overlay */}
+          <div className="absolute inset-0 opacity-10" style={{
+            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0C30 16.569 16.569 30 0 30c16.569 0 30 13.431 30 30 0-16.569 13.431-30 30-30C43.431 30 30 16.569 30 0z' fill='%23ffffff' fill-opacity='0.4'/%3E%3C/svg%3E")`,
+            backgroundSize: '40px 40px'
+          }}></div>
+        </div>
 
-      {/* Statistics Bar */}
-      
+        <div className={`container mx-auto px-4 relative z-10 transition-all duration-1000 ${organicSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
+          {/* Section Header */}
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+              Organic Projects
+            </h2>
+            <div className="w-32 h-1 mx-auto bg-gradient-to-r from-emerald-400 via-amber-400 to-emerald-400 rounded-full shadow-[0_0_15px_rgba(52,211,153,0.4)]"></div>
+            <p className="text-lg text-white/80 mt-6 max-w-2xl mx-auto">
+              Eco-friendly, nature-integrated construction harmonizing sustainable living with innovative design
+            </p>
+          </div>
+
+          {/* 3-Column Gallery Grid with organic rounded cards */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {organicProjects.map((project, index) => (
+              <div 
+                key={index} 
+                className="group relative overflow-hidden rounded-3xl bg-white/10 backdrop-blur-md border border-white/20 hover:border-emerald-400/50 transition-all duration-500 hover:shadow-[0_20px_50px_-15px_rgba(52,211,153,0.3)]"
+                style={{ animationDelay: `${index * 150}ms` }}
+              >
+                <div className="aspect-[4/3] overflow-hidden rounded-t-3xl">
+                  <img 
+                    src={project.image} 
+                    alt={project.title}
+                    className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                  />
+                  {/* Warm natural gradient overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/90 via-emerald-900/20 to-transparent opacity-60 group-hover:opacity-80 transition-opacity duration-500"></div>
+                </div>
+                
+                {/* Content overlay */}
+                <div className="absolute bottom-0 left-0 right-0 p-6">
+                  <h3 className="text-xl font-bold text-white mb-2 group-hover:text-emerald-300 transition-colors duration-300">
+                    {project.title}
+                  </h3>
+                  <p className="text-white/70 text-sm transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+                    {project.description}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* Contact Section */}
       <section ref={contactSection.ref} className="py-20 relative overflow-hidden">
@@ -197,36 +329,44 @@ const Projects = () => {
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="space-y-2">
                   <label className="text-sm font-medium text-foreground">Full Name</label>
-                  <Input required value={formData.name} onChange={e => setFormData({
-                  ...formData,
-                  name: e.target.value
-                })} placeholder="Your name" className="border-border bg-background" />
+                  <Input 
+                    required 
+                    value={formData.name} 
+                    onChange={e => setFormData({ ...formData, name: e.target.value })} 
+                    placeholder="Your name" 
+                    className="border-border bg-background" 
+                  />
                 </div>
                 
                 <div className="space-y-2">
                   <label className="text-sm font-medium text-foreground">Email</label>
-                  <Input type="email" required value={formData.email} onChange={e => setFormData({
-                  ...formData,
-                  email: e.target.value
-                })} placeholder="your.email@example.com" className="border-border bg-background" />
+                  <Input 
+                    type="email" 
+                    required 
+                    value={formData.email} 
+                    onChange={e => setFormData({ ...formData, email: e.target.value })} 
+                    placeholder="your.email@example.com" 
+                    className="border-border bg-background" 
+                  />
                 </div>
               </div>
 
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="space-y-2">
                   <label className="text-sm font-medium text-foreground">Phone Number</label>
-                  <Input type="tel" required value={formData.phone} onChange={e => setFormData({
-                  ...formData,
-                  phone: e.target.value
-                })} placeholder="+91 98765 43210" className="border-border bg-background" />
+                  <Input 
+                    type="tel" 
+                    required 
+                    value={formData.phone} 
+                    onChange={e => setFormData({ ...formData, phone: e.target.value })} 
+                    placeholder="+91 98765 43210" 
+                    className="border-border bg-background" 
+                  />
                 </div>
                 
                 <div className="space-y-2">
                   <label className="text-sm font-medium text-foreground">Project Type</label>
-                  <Select value={formData.projectType} onValueChange={value => setFormData({
-                  ...formData,
-                  projectType: value
-                })}>
+                  <Select value={formData.projectType} onValueChange={value => setFormData({ ...formData, projectType: value })}>
                     <SelectTrigger className="border-border bg-background">
                       <SelectValue placeholder="Select project type" />
                     </SelectTrigger>
@@ -244,10 +384,14 @@ const Projects = () => {
 
               <div className="space-y-2">
                 <label className="text-sm font-medium text-foreground">Project Details</label>
-                <Textarea required value={formData.message} onChange={e => setFormData({
-                ...formData,
-                message: e.target.value
-              })} placeholder="Tell us about your project requirements..." rows={5} className="border-border bg-background" />
+                <Textarea 
+                  required 
+                  value={formData.message} 
+                  onChange={e => setFormData({ ...formData, message: e.target.value })} 
+                  placeholder="Tell us about your project requirements..." 
+                  rows={5} 
+                  className="border-border bg-background" 
+                />
               </div>
 
               <Button type="submit" size="lg" className="w-full bg-primary hover:bg-primary/90 text-primary-foreground shadow-glow">
@@ -259,6 +403,8 @@ const Projects = () => {
       </section>
 
       <Footer />
-    </div>;
+    </div>
+  );
 };
+
 export default Projects;
