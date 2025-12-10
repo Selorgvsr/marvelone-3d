@@ -330,7 +330,7 @@ const MidRise = () => {
             animationDelay: '0.1s'
           }}>
               <div className="relative h-72 overflow-hidden">
-                <img src={smartInterior} alt="Smart Integration" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                <img alt="Smart Integration" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="/lovable-uploads/bc4f06fd-d5d6-47da-a828-d33dd565eb97.jpg" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
                 <div className="absolute bottom-4 left-4 right-4">
                   <h3 className="text-white font-bold text-2xl mb-2">Intelligent Systems</h3>
