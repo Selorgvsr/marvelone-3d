@@ -196,12 +196,12 @@ const Benefits = () => {
     icon: DollarSign,
     title: "Cost Efficiency",
     description: "Lower rework and material waste",
-    color: "from-yellow-500 to-orange-500"
+    color: "from-amber-500 to-yellow-400"
   }, {
     icon: Zap,
     title: "Continuous Operation",
     description: "24/7 printing and building",
-    color: "from-red-500 to-pink-500"
+    color: "from-orange-500 to-red-500"
   }, {
     icon: Leaf,
     title: "Sustainability",
