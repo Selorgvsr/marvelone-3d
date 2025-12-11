@@ -23,6 +23,11 @@ import midRise from "@/assets/mid-rise.jpg";
 import roboticSlabInstallation from "@/assets/robotic-slab-installation.jpg";
 import livingRoomLuxury from "@/assets/living-room-luxury.jpg";
 
+// Residential Projects images
+import familyHome from "@/assets/family-home.jpg";
+import residentials from "@/assets/residentials.jpg";
+import bedroomComfort from "@/assets/bedroom-comfort.jpg";
+
 // Organic Projects images
 import organicHomes from "@/assets/organic-homes.jpg";
 import organic3DPrintingConstruction from "@/assets/organic-3d-printing-construction.jpg";
@@ -31,6 +36,7 @@ const Projects = () => {
   const heroSection = useScrollAnimation();
   const printedSection = useScrollAnimation();
   const commercialSection = useScrollAnimation();
+  const residentialSection = useScrollAnimation();
   const organicSection = useScrollAnimation();
   const contactSection = useScrollAnimation();
   const {
@@ -86,6 +92,21 @@ const Projects = () => {
     image: livingRoomLuxury,
     title: "Premium Office Interior",
     description: "Completed office space with modern lighting and finishing"
+  }];
+
+  // Residential Projects Gallery
+  const residentialProjects = [{
+    image: familyHome,
+    title: "Modern Family Residence",
+    description: "Contemporary family home with premium architectural design"
+  }, {
+    image: residentials,
+    title: "Residential Community",
+    description: "Thoughtfully planned residential complex with modern amenities"
+  }, {
+    image: bedroomComfort,
+    title: "Luxury Living Spaces",
+    description: "Premium interiors designed for comfort and elegance"
   }];
 
   // Organic Projects Gallery
@@ -213,6 +234,54 @@ const Projects = () => {
                   </p>
                 </div>
               </Card>)}
+          </div>
+        </div>
+      </section>
+
+      {/* Residential Buildings Section */}
+      <section ref={residentialSection.ref} className="py-24 relative overflow-hidden bg-gradient-to-b from-white to-slate-50 dark:from-slate-800 dark:to-slate-900">
+        {/* Geometric grid pattern overlay */}
+        <div className="absolute inset-0 opacity-[0.03]" style={{
+          backgroundImage: `
+            linear-gradient(90deg, hsl(var(--foreground)) 1px, transparent 1px),
+            linear-gradient(hsl(var(--foreground)) 1px, transparent 1px)
+          `,
+          backgroundSize: '60px 60px'
+        }}></div>
+
+        <div className={`container mx-auto px-4 relative z-10 transition-all duration-1000 ${residentialSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
+          {/* Section Header */}
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">Residential Buildings</h2>
+            <div className="w-32 h-1 mx-auto bg-gradient-to-r from-amber-400 via-orange-500 to-amber-400 rounded-full"></div>
+            <p className="text-lg text-muted-foreground mt-6 max-w-2xl mx-auto">
+              Thoughtfully designed residential spaces combining modern architecture with comfortable living
+            </p>
+          </div>
+
+          {/* 3-Column Gallery Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {residentialProjects.map((project, index) => (
+              <Card key={index} className="group overflow-hidden border border-border/50 bg-background/80 backdrop-blur-sm hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500 hover:-translate-y-2" style={{
+                animationDelay: `${index * 150}ms`
+              }}>
+                <div className="aspect-[4/3] overflow-hidden relative">
+                  <img src={project.image} alt={project.title} className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" />
+                  {/* Subtle gradient overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-0 group-hover:opacity-60 transition-opacity duration-500"></div>
+                </div>
+                
+                {/* Content */}
+                <div className="p-6 border-t border-border/30">
+                  <h3 className="text-xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors duration-300">
+                    {project.title}
+                  </h3>
+                  <p className="text-muted-foreground text-sm leading-relaxed">
+                    {project.description}
+                  </p>
+                </div>
+              </Card>
+            ))}
           </div>
         </div>
       </section>
