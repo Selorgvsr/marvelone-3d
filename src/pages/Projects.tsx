@@ -232,7 +232,7 @@ const Projects = () => {
         <div className={`container mx-auto px-4 relative z-10 transition-all duration-1000 ${organicSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
           {/* Section Header */}
           <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Organic H</h2>
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Organic Homes</h2>
             <div className="w-32 h-1 mx-auto bg-gradient-to-r from-emerald-400 via-amber-400 to-emerald-400 rounded-full shadow-[0_0_15px_rgba(52,211,153,0.4)]"></div>
             <p className="text-lg text-white/80 mt-6 max-w-2xl mx-auto">
               Eco-friendly, nature-integrated construction harmonizing sustainable living with innovative design
