@@ -43,12 +43,12 @@ const HighRise = () => {
       </section>
 
       {/* Cutting-Edge Construction Solutions */}
-      <section className="py-24 px-4 bg-gradient-to-b from-muted/30 to-background">
+      <section className="py-24 px-4 bg-gradient-to-b from-muted/30 to-background bg-teal-500">
         <div className="container mx-auto max-w-7xl">
           <div className="text-center mb-12 animate-fade-in">
             <span className="font-semibold uppercase tracking-wider text-red-600">Our Expertise</span>
             <h2 className="text-4xl font-bold mt-2 mb-4">Cutting-Edge Construction Solutions</h2>
-            <p className="text-muted-foreground max-w-3xl mx-auto text-lg">
+            <p className="max-w-3xl mx-auto text-lg text-primary-foreground">
               Leveraging advanced technologies and innovative methodologies to deliver exceptional high-rise structures that redefine urban skylines with precision and sustainability.
             </p>
           </div>
@@ -491,11 +491,11 @@ These systems enable rapid on-site assembly, slashing construction timelines fro
       </section>
 
       {/* LCA Performance Excellence */}
-      <section className="py-24 px-4 bg-muted/30">
+      <section className="py-24 px-4 bg-neutral-950">
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold mb-4">LCA Performance Excellence</h2>
-            <p className="text-muted-foreground text-lg">
+            <h2 className="text-4xl font-bold mb-4 text-primary-foreground">LCA Performance Excellence</h2>
+            <p className="text-lg text-gray-300">
               Life Cycle Assessment metrics demonstrating our commitment to sustainable construction practices.
             </p>
           </div>
