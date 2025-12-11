@@ -841,11 +841,11 @@ These systems enable rapid on-site assembly, slashing construction timelines fro
       </section>
 
       {/* Our Process */}
-      <section className="py-16 px-4 bg-gradient-to-b from-muted/30 to-background">
+      <section className="py-16 px-4 bg-gradient-to-b from-muted/30 to-background bg-destructive">
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4">Our Process</h2>
-            <p className="text-muted-foreground text-lg">
+            <p className="text-lg text-primary-foreground">
               A systematic approach to high-rise excellence.
             </p>
           </div>
