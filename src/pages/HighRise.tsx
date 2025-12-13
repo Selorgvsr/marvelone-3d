@@ -66,14 +66,14 @@ const HighRise = () => {
                   <div className="p-2 bg-gradient-to-br from-primary to-accent rounded-lg">
                     <Zap className="w-5 h-5 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold">Next-Gen Tech</h3>
+                  <h3 className="text-xl font-bold text-primary-foreground">Next-Gen Tech</h3>
                 </div>
-                <p className="text-muted-foreground mb-4 leading-relaxed">
+                <p className="mb-4 leading-relaxed text-gray-300">
                   Implementing AI-driven planning systems, drone surveying technology, and IoT-enabled smart construction management to optimize every phase of high-rise development. Our advanced modeling ensures structural integrity while reducing construction timelines by up to 30%.
                 </p>
                 <div className="space-y-2">
                   <div className="flex items-center justify-between text-sm">
-                    <span className="text-muted-foreground">AI Integration</span>
+                    <span className="text-primary-foreground">AI Integration</span>
                     <span className="font-semibold text-primary">95%</span>
                   </div>
                   <Progress value={95} className="h-2" />
@@ -93,12 +93,12 @@ const HighRise = () => {
                   <div className="p-2 bg-gradient-to-br from-secondary to-primary rounded-lg">
                     <Building2 className="w-5 h-5 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold">​Mivan Technology </h3>
+                  <h3 className="text-xl font-bold text-primary-foreground">​Mivan Technology </h3>
                 </div>
-                <p className="text-muted-foreground mb-4 leading-relaxed">Mivan Technology uses aluminum formwork for rapid monolithic construction, pouring walls and slabs in one go for enhanced strength.​ Reusable up to 250 times, it cuts construction time by 30-50% over timber/steel methods while providing smooth finishes that reduce plastering and labor.​              </p>
+                <p className="mb-4 leading-relaxed text-gray-300">Mivan Technology uses aluminum formwork for rapid monolithic construction, pouring walls and slabs in one go for enhanced strength.​ Reusable up to 250 times, it cuts construction time by 30-50% over timber/steel methods while providing smooth finishes that reduce plastering and labor.​              </p>
                 <div className="space-y-2">
                   <div className="flex items-center justify-between text-sm">
-                    <span className="text-muted-foreground">Efficiency Gain</span>
+                    <span className="text-primary-foreground">Efficiency Gain</span>
                     <span className="font-semibold text-secondary">92%</span>
                   </div>
                   <Progress value={92} className="h-2 bg-secondary/20" />
@@ -118,9 +118,9 @@ const HighRise = () => {
                   <div className="p-2 bg-gradient-to-br from-accent to-primary rounded-lg">
                     <Shield className="w-5 h-5 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold">Smart Materials</h3>
+                  <h3 className="text-xl font-bold text-primary-foreground">Smart Materials</h3>
                 </div>
-                <p className="text-muted-foreground mb-4 leading-relaxed">
+                <p className="mb-4 leading-relaxed text-gray-300">
                   Utilizing high-performance concrete blends, ultra-strong steel alloys, and self-healing materials that adapt to environmental conditions. Our innovative material science ensures structures withstand extreme weather, seismic activities, and time while maintaining aesthetic excellence.
                 </p>
                 <div className="space-y-2">
