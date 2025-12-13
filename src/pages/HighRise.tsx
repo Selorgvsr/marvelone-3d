@@ -61,7 +61,7 @@ const HighRise = () => {
               <div className="aspect-video overflow-hidden">
                 <img alt="High-rise building" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/lovable-uploads/b0b58539-dabc-4547-bcf6-b39cbf8959cb.jpg" />
               </div>
-              <CardContent className="p-6 bg-slate-50">
+              <CardContent className="p-6 bg-accent-foreground">
                 <div className="flex items-center gap-2 mb-3">
                   <div className="p-2 bg-gradient-to-br from-primary to-accent rounded-lg">
                     <Zap className="w-5 h-5 text-white" />
@@ -82,13 +82,13 @@ const HighRise = () => {
             </Card>
 
             {/* Card 2: Modular Systems */}
-            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-secondary/20 hover:border-secondary/50" style={{
+            <Card style={{
             transitionDelay: '100ms'
-          }}>
+          }} className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-secondary/20 hover:border-secondary/50 bg-accent-foreground">
               <div className="aspect-video overflow-hidden">
                 <img src={mivanTechnology} alt="Mivan Technology" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
-              <CardContent className="p-6 bg-slate-50">
+              <CardContent className="p-6 bg-accent-foreground">
                 <div className="flex items-center gap-2 mb-3">
                   <div className="p-2 bg-gradient-to-br from-secondary to-primary rounded-lg">
                     <Building2 className="w-5 h-5 text-white" />
@@ -107,13 +107,13 @@ const HighRise = () => {
             </Card>
 
             {/* Card 3: Smart Materials */}
-            <Card className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-accent/20 hover:border-accent/50" style={{
+            <Card style={{
             transitionDelay: '200ms'
-          }}>
+          }} className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-accent/20 hover:border-accent/50 bg-accent-foreground">
               <div className="aspect-video overflow-hidden">
                 <img alt="Modern materials" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/lovable-uploads/9a7bca3b-304a-4e49-82e1-89985e745922.jpg" />
               </div>
-              <CardContent className="p-6 bg-slate-50">
+              <CardContent className="p-6 bg-accent-foreground">
                 <div className="flex items-center gap-2 mb-3">
                   <div className="p-2 bg-gradient-to-br from-accent to-primary rounded-lg">
                     <Shield className="w-5 h-5 text-white" />
@@ -140,7 +140,7 @@ const HighRise = () => {
               <div className="aspect-video overflow-hidden">
                 <img src={precastPrefabSystem} alt="Precast & Prefab System" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
-              <CardContent className="p-6 bg-slate-50">
+              <CardContent className="p-6 bg-accent-foreground">
                 <div className="flex items-center gap-2 mb-3">
                   <div className="p-2 bg-gradient-to-br from-primary to-secondary rounded-lg">
                     <Award className="w-5 h-5 text-white" />
@@ -164,11 +164,11 @@ These systems enable rapid on-site assembly, slashing construction timelines fro
             {/* Card 5: Glass Façades */}
             <Card style={{
             transitionDelay: '400ms'
-          }} className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-secondary/20 hover:border-secondary/50 bg-slate-50">
+          }} className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-secondary/20 hover:border-secondary/50 bg-accent-foreground">
               <div className="aspect-video overflow-hidden">
                 <img src={glassFacades} alt="Glass Façades" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
-              <CardContent className="p-6 bg-slate-50">
+              <CardContent className="p-6 bg-accent-foreground">
                 <div className="flex items-center gap-2 mb-3">
                   <div className="p-2 bg-gradient-to-br from-secondary to-accent rounded-lg">
                     <TrendingUp className="w-5 h-5 text-white" />
@@ -191,11 +191,11 @@ These systems enable rapid on-site assembly, slashing construction timelines fro
             {/* Card 6: Digital Surveying */}
             <Card style={{
             transitionDelay: '500ms'
-          }} className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-accent/20 hover:border-accent/50 bg-slate-50">
+          }} className="group overflow-hidden hover:shadow-xl transition-all duration-500 border-accent/20 hover:border-accent/50 bg-accent-foreground">
               <div className="aspect-video overflow-hidden">
                 <img src={digitalSurveying} alt="Digital Surveying" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
-              <CardContent className="p-6 bg-slate-50">
+              <CardContent className="p-6 bg-accent-foreground">
                 <div className="flex items-center gap-2 mb-3">
                   <div className="p-2 bg-gradient-to-br from-accent to-secondary rounded-lg">
                     <Clock className="w-5 h-5 text-white" />
