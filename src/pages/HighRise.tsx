@@ -145,15 +145,15 @@ const HighRise = () => {
                   <div className="p-2 bg-gradient-to-br from-primary to-secondary rounded-lg">
                     <Award className="w-5 h-5 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold">Precast &amp; Prefab System</h3>
+                  <h3 className="text-xl font-bold text-primary-foreground">Precast &amp; Prefab System</h3>
                 </div>
-                <p className="text-muted-foreground mb-4 leading-relaxed">
+                <p className="mb-4 leading-relaxed text-gray-300">
                    Systems involve factory-manufactured concrete components, cast in reusable molds and cured in controlled environments for precise quality and durability.​
 These systems enable rapid on-site assembly, slashing construction timelines from weeks to days while minimizing weather delays and labor needs.
                 </p>
                 <div className="space-y-2">
                   <div className="flex items-center justify-between text-sm">
-                    <span className="text-muted-foreground">Structural Safety</span>
+                    <span className="text-primary-foreground">Structural Safety</span>
                     <span className="font-semibold text-primary">99%</span>
                   </div>
                   <Progress value={99} className="h-2" />
@@ -175,12 +175,12 @@ These systems enable rapid on-site assembly, slashing construction timelines fro
                   </div>
                   <h3 className="text-xl font-bold">Glass Façades</h3>
                 </div>
-                <p className="text-muted-foreground mb-4 leading-relaxed">
+                <p className="mb-4 leading-relaxed text-slate-300">
                   Engineering energy-efficient glass curtain walls with triple-glazing technology, solar heat rejection, and dynamic tinting systems. Our façade solutions maximize natural light, reduce energy consumption by 45%, and create stunning architectural statements.
                 </p>
                 <div className="space-y-2">
                   <div className="flex items-center justify-between text-sm">
-                    <span className="text-muted-foreground">Energy Efficiency</span>
+                    <span className="text-primary-foreground">Energy Efficiency</span>
                     <span className="font-semibold text-secondary">94%</span>
                   </div>
                   <Progress value={94} className="h-2 bg-secondary/20" />
@@ -200,14 +200,14 @@ These systems enable rapid on-site assembly, slashing construction timelines fro
                   <div className="p-2 bg-gradient-to-br from-accent to-secondary rounded-lg">
                     <Clock className="w-5 h-5 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold">Digital Surveying</h3>
+                  <h3 className="text-xl font-bold text-primary-foreground">Digital Surveying</h3>
                 </div>
-                <p className="text-muted-foreground mb-4 leading-relaxed">
+                <p className="mb-4 leading-relaxed text-gray-300">
                   Leveraging LiDAR scanning, 3D mapping, and real-time site monitoring through aerial drones and ground-based sensors. Our digital precision ensures millimeter-accurate measurements, clash detection, and seamless coordination across all construction phases.
                 </p>
                 <div className="space-y-2">
                   <div className="flex items-center justify-between text-sm">
-                    <span className="text-muted-foreground">Precision Level</span>
+                    <span className="text-primary-foreground">Precision Level</span>
                     <span className="font-semibold text-accent">97%</span>
                   </div>
                   <Progress value={97} className="h-2 bg-accent/20" />
