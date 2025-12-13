@@ -173,7 +173,7 @@ These systems enable rapid on-site assembly, slashing construction timelines fro
                   <div className="p-2 bg-gradient-to-br from-secondary to-accent rounded-lg">
                     <TrendingUp className="w-5 h-5 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold">Glass Façades</h3>
+                  <h3 className="text-xl font-bold text-primary-foreground">Glass Façades</h3>
                 </div>
                 <p className="mb-4 leading-relaxed text-slate-300">
                   Engineering energy-efficient glass curtain walls with triple-glazing technology, solar heat rejection, and dynamic tinting systems. Our façade solutions maximize natural light, reduce energy consumption by 45%, and create stunning architectural statements.
