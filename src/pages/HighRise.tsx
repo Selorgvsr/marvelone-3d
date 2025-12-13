@@ -851,7 +851,7 @@ These systems enable rapid on-site assembly, slashing construction timelines fro
           </div>
 
           <div className="grid md:grid-cols-4 gap-6">
-            <Card className="text-center hover:shadow-lg transition-all duration-300">
+            <Card className="text-center hover:shadow-lg transition-all duration-300 bg-sidebar-foreground">
               <CardContent className="p-8 bg-zinc-700">
                 <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center bg-red-600">
                   <span className="text-2xl font-bold text-white">1</span>
