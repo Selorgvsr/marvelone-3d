@@ -573,7 +573,7 @@ Time-tested construction method offering excellent thermal properties.
             animationDelay: "0.1s"
           }}>
               <div className="aspect-square overflow-hidden">
-                <img src={residentialHero} alt="Luxury Villa" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+                <img alt="Luxury Villa" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="/lovable-uploads/c22c5483-a202-4287-9ea5-7065dd6c55f7.jpg" />
               </div>
               <CardContent className="p-6">
                 <h4 className="font-bold text-lg mb-2 text-foreground">Modern Living at Its Best</h4>
