@@ -107,7 +107,7 @@ const Contact = () => {
                     </div>
                     <div>
                       <p className="text-sm text-muted-foreground mb-1">Email Us</p>
-                      <p className="font-semibold text-foreground text-lg">​contactmarvelone3d@gmail.com </p>
+                      <p className="font-semibold text-foreground text-lg">​shekar@marvelone3d.com </p>
                       <p className="text-sm text-muted-foreground mt-1">Response within 2 hours</p>
                     </div>
                   </div>
