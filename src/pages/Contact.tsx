@@ -118,7 +118,7 @@ const Contact = () => {
               <div className="bg-card/80 backdrop-blur-xl rounded-3xl shadow-2xl border border-border/50 p-8 lg:p-10 hover:shadow-emerald-500/10 transition-all">
                 <div className="flex items-center gap-3 mb-8">
                   <Calendar className="w-6 h-6 text-emerald-500" />
-                  <h4 className="text-2xl font-bold text-foreground">Schedule Your Free Consultation</h4>
+                  <h4 className="text-2xl font-bold text-foreground">Schedule Your  Consultation</h4>
                 </div>
 
                 <form onSubmit={handleSubmit} className="space-y-6">
