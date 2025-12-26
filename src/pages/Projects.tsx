@@ -19,9 +19,9 @@ import threeDWallPrintingRobot from "@/assets/3d-wall-printing-robot.jpg";
 import smartInterior from "@/assets/smart-interior.jpg";
 
 // Commercial Projects images
-import midRise from "@/assets/mid-rise.jpg";
-import roboticSlabInstallation from "@/assets/robotic-slab-installation.jpg";
-import livingRoomLuxury from "@/assets/living-room-luxury.jpg";
+import commercialBuilding1 from "@/assets/commercial-building-1.jpg";
+import commercialBuilding2 from "@/assets/commercial-building-2.png";
+import commercialBuilding3 from "@/assets/commercial-building-3.jpg";
 
 // Residential Projects images
 import familyHome from "@/assets/family-home.jpg";
@@ -81,17 +81,17 @@ const Projects = () => {
 
   // Commercial Projects Gallery
   const commercialProjects = [{
-    image: midRise,
-    title: "Mid-Rise Commercial Complex",
-    description: "Modern commercial building exterior constructed using robotics"
+    image: commercialBuilding1,
+    title: "High-Rise Construction",
+    description: "Multi-story commercial building with advanced steel framework construction"
   }, {
-    image: roboticSlabInstallation,
-    title: "Robotic Steel Framework",
-    description: "Precision robotic equipment working on structural elements"
+    image: commercialBuilding2,
+    title: "Modern Commercial Complex",
+    description: "Contemporary commercial building with premium architectural design"
   }, {
-    image: livingRoomLuxury,
-    title: "Premium Office Interior",
-    description: "Completed office space with modern lighting and finishing"
+    image: commercialBuilding3,
+    title: "Glass Facade Office Building",
+    description: "Completed commercial structure with modern glass and steel finishing"
   }];
 
   // Residential Projects Gallery
