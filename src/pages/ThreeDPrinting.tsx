@@ -1081,7 +1081,7 @@ const ThreeDPrinting = () => {
       </section>
 
       {/* Section 6: Timeline */}
-      <section className="py-20 bg-gradient-to-b from-background to-primary/5">
+      <section className="py-20 bg-gradient-to-b from-background to-primary/5 bg-sidebar-primary">
         <div className="container mx-auto px-4 bg-slate-700">
           <div className="text-center mb-16 animate-fade-in">
             <h2 className="text-4xl md:text-5xl font-bold mb-6 text-slate-50">
