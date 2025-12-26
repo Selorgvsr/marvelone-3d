@@ -51,7 +51,7 @@ const ThreeDPrinting = () => {
             3D-Printed Homes
           </h2>
           <p className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto animate-fade-in">
-            ​You want a home that looks futuristic, feels premium, and is built in days—not months.            
+            Want a home that looks futuristic, feels premium, and is built in days—not months.            
           </p>
         </div>
       </section>
