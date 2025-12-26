@@ -219,8 +219,8 @@ const PrivacyPolicy = () => {
                 us through the following channels. If preferred:
               </p>
               <div className="bg-secondary/10 p-6 rounded-lg space-y-2 text-muted-foreground">
-                <p><strong className="text-foreground">📧 Email:</strong>📧 Email: shekar@marvelone3d.com</p>
-                <p><strong className="text-foreground">📞 Phone:</strong>📞 Phone:📞 Phone: +91 9444126240 (Monda</p>
+                
+                <p><strong className="text-foreground">📞 Phone:</strong>📞 Phone:📞 Phone: +91 9444126240 </p>
                 <p><strong className="text-foreground">🏢 Mail:</strong>🏢 Mail: shekar@marvelone3d.com</p>
               </div>
               <p className="text-muted-foreground leading-relaxed mt-3">
