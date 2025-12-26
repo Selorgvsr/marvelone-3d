@@ -453,7 +453,7 @@ const AboutUs = () => {
                   </div>
                   <div>
                     <p className="text-sm font-medium">Email Us</p>
-                    <p className="text-sm text-muted-foreground">contactmarvelone3d@gmail.com</p>
+                    <p className="text-sm text-muted-foreground">shekar@marvelone3d.com</p>
                   </div>
                 </div>
               </div>
