@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import logo from "@/assets/marvelone-logo.svg";
 const Header = () => {
-  const navItems = ["3D Printing Home", "Construction Tech", "Residential", "Mid-rise", "High-rise", "Interior", "Organic Homes", "Projects"];
+  const navItems = ["3D Printing Home", "Construction Tech", "Residential", "Mid-rise", "High-rise", "Interior", "Organic Homes", "Project"];
   return <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container mx-auto px-4 bg-slate-50">
         <div className="flex h-16 items-center justify-between">
@@ -59,7 +59,7 @@ const Header = () => {
                     {item}
                   </Link>;
             }
-            if (item === "Projects") {
+            if (item === "Project") {
               return <Link key={item} to="/projects" className="font-medium text-foreground/80 hover:text-foreground transition-colors text-base">
                     {item}
                   </Link>;
