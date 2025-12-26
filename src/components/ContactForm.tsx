@@ -66,7 +66,7 @@ const ContactForm = () => {
                 <label htmlFor="phone" className="block text-sm font-medium text-foreground mb-2">
                   Phone Number
                 </label>
-                <Input id="phone" name="phone" type="tel" value={formData.phone} onChange={handleChange} placeholder="+1 (555) 000-0000" className="bg-background/50 border-border/50 focus:border-primary transition-colors" />
+                <Input id="phone" name="phone" type="tel" value={formData.phone} onChange={handleChange} className="bg-background/50 border-border/50 focus:border-primary transition-colors" placeholder="+91 " />
               </div>
 
               <div>
