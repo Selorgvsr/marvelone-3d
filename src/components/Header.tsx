@@ -25,42 +25,42 @@ const Header = () => {
           <nav className="hidden md:flex items-center gap-6 lg:gap-8">
             {navItems.map(item => {
             if (item === "3D Printing Home") {
-              return <Link key={item} to="/3d-printing-home" className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors">
+              return <Link key={item} to="/3d-printing-home" className="font-medium text-foreground/80 hover:text-foreground transition-colors text-base">
                     {item}
                   </Link>;
             }
             if (item === "Construction Tech") {
-              return <Link key={item} to="/construction-tech" className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors">
+              return <Link key={item} to="/construction-tech" className="font-medium text-foreground/80 hover:text-foreground transition-colors text-base">
                     {item}
                   </Link>;
             }
             if (item === "Residential") {
-              return <Link key={item} to="/residential" className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors">
+              return <Link key={item} to="/residential" className="font-medium text-foreground/80 hover:text-foreground transition-colors text-base">
                     {item}
                   </Link>;
             }
             if (item === "Mid-rise") {
-              return <Link key={item} to="/mid-rise" className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors">
+              return <Link key={item} to="/mid-rise" className="font-medium text-foreground/80 hover:text-foreground transition-colors text-base">
                     {item}
                   </Link>;
             }
             if (item === "High-rise") {
-              return <Link key={item} to="/high-rise" className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors">
+              return <Link key={item} to="/high-rise" className="font-medium text-foreground/80 hover:text-foreground transition-colors text-base">
                     {item}
                   </Link>;
             }
             if (item === "Interior") {
-              return <Link key={item} to="/interior" className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors">
+              return <Link key={item} to="/interior" className="font-medium text-foreground/80 hover:text-foreground transition-colors text-base">
                     {item}
                   </Link>;
             }
             if (item === "Organic Homes") {
-              return <Link key={item} to="/organic-homes" className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors">
+              return <Link key={item} to="/organic-homes" className="font-medium text-foreground/80 hover:text-foreground transition-colors text-base">
                     {item}
                   </Link>;
             }
             if (item === "Projects") {
-              return <Link key={item} to="/projects" className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors">
+              return <Link key={item} to="/projects" className="font-medium text-foreground/80 hover:text-foreground transition-colors text-base">
                     {item}
                   </Link>;
             }
@@ -72,7 +72,7 @@ const Header = () => {
 
           {/* Contact Button */}
           <Link to="/contact">
-            <Button className="text-white font-medium rounded-md px-6 bg-red-600 hover:bg-red-500">
+            <Button className="text-white font-medium rounded-md px-6 bg-red-600 hover:bg-red-500 text-base">
               Contact Us
             </Button>
           </Link>
