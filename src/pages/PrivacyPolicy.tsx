@@ -7,7 +7,7 @@ const PrivacyPolicy = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative py-20 bg-gradient-to-br from-secondary via-background to-secondary/20">
+      <section className="relative py-20 bg-gradient-to-br from-secondary via-background to-secondary/20 bg-cyan-400">
         <div ref={hero.ref} className={`container mx-auto px-4 text-center transition-all duration-1000 ${hero.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
           <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
             Privacy Policy
