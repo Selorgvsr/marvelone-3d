@@ -180,38 +180,31 @@ const Benefits = () => {
   const benefits = [{
     icon: Clock,
     title: "Speed",
-    description: "3-5x faster than human labor",
-    color: "from-blue-500 to-cyan-500"
+    description: "3-5x faster than human labor"
   }, {
     icon: Cpu,
     title: "Precision",
-    description: "±2 mm accuracy in alignment",
-    color: "from-purple-500 to-pink-500"
+    description: "±2 mm accuracy in alignment"
   }, {
     icon: Shield,
     title: "Safety",
-    description: "Minimal human accidents",
-    color: "from-green-500 to-emerald-500"
+    description: "Minimal human accidents"
   }, {
     icon: DollarSign,
     title: "Cost Efficiency",
-    description: "Lower rework and material waste",
-    color: "from-amber-500 to-yellow-400"
+    description: "Lower rework and material waste"
   }, {
     icon: Zap,
     title: "Continuous Operation",
-    description: "24/7 printing and building",
-    color: "from-orange-500 to-red-500"
+    description: "24/7 printing and building"
   }, {
     icon: Leaf,
     title: "Sustainability",
-    description: "Low dust, low energy usage, eco-friendly",
-    color: "from-teal-500 to-green-500"
+    description: "Low dust, low energy usage, eco-friendly"
   }, {
     icon: Database,
     title: "Data-Driven",
-    description: "AI monitors and tracks every operation",
-    color: "from-indigo-500 to-blue-500"
+    description: "AI monitors and tracks every operation"
   }];
   return <section ref={ref} className="py-24 bg-background">
       <div className="container mx-auto px-4 bg-neutral-950">
@@ -226,7 +219,7 @@ const Benefits = () => {
           transitionDelay: `${index * 100}ms`
         }}>
               <CardContent className="p-6 text-center bg-primary-foreground">
-                <div className={`inline-block p-4 bg-gradient-to-br ${benefit.color} rounded-2xl mb-4 shadow-lg group-hover:shadow-glow transition-shadow duration-300`}>
+              <div className="inline-block p-4 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-2xl mb-4 shadow-lg group-hover:shadow-glow transition-shadow duration-300">
                   <benefit.icon className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="text-xl font-bold mb-2 text-foreground">{benefit.title}</h3>
