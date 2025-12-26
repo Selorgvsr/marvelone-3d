@@ -242,12 +242,12 @@ const Projects = () => {
       <section ref={residentialSection.ref} className="py-24 relative overflow-hidden bg-gradient-to-b from-white to-slate-50 dark:from-slate-800 dark:to-slate-900">
         {/* Geometric grid pattern overlay */}
         <div className="absolute inset-0 opacity-[0.03]" style={{
-          backgroundImage: `
+        backgroundImage: `
             linear-gradient(90deg, hsl(var(--foreground)) 1px, transparent 1px),
             linear-gradient(hsl(var(--foreground)) 1px, transparent 1px)
           `,
-          backgroundSize: '60px 60px'
-        }}></div>
+        backgroundSize: '60px 60px'
+      }}></div>
 
         <div className={`container mx-auto px-4 relative z-10 transition-all duration-1000 ${residentialSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
           {/* Section Header */}
@@ -261,10 +261,9 @@ const Projects = () => {
 
           {/* 3-Column Gallery Grid */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {residentialProjects.map((project, index) => (
-              <Card key={index} className="group overflow-hidden border border-border/50 bg-background/80 backdrop-blur-sm hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500 hover:-translate-y-2" style={{
-                animationDelay: `${index * 150}ms`
-              }}>
+            {residentialProjects.map((project, index) => <Card key={index} className="group overflow-hidden border border-border/50 bg-background/80 backdrop-blur-sm hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500 hover:-translate-y-2" style={{
+            animationDelay: `${index * 150}ms`
+          }}>
                 <div className="aspect-[4/3] overflow-hidden relative">
                   <img src={project.image} alt={project.title} className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" />
                   {/* Subtle gradient overlay */}
@@ -280,8 +279,7 @@ const Projects = () => {
                     {project.description}
                   </p>
                 </div>
-              </Card>
-            ))}
+              </Card>)}
           </div>
         </div>
       </section>
@@ -376,7 +374,7 @@ const Projects = () => {
                   <Input type="tel" required value={formData.phone} onChange={e => setFormData({
                   ...formData,
                   phone: e.target.value
-                })} placeholder="+91 98765 43210" className="border-border bg-background" />
+                })} className="border-border bg-background" placeholder="+91 " />
                 </div>
                 
                 <div className="space-y-2">
