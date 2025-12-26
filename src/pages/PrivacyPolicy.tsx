@@ -3,22 +3,21 @@ import Footer from "@/components/Footer";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 const PrivacyPolicy = () => {
   const hero = useScrollAnimation();
-  return <div className="min-h-screen bg-background">
+  return (
+    <div className="min-h-screen bg-background">
       <Header />
-      
+
       {/* Hero Section */}
       <section className="relative py-20 bg-gradient-to-br from-secondary via-background to-secondary/20 bg-cyan-400">
-        <div ref={hero.ref} className={`container mx-auto px-4 text-center transition-all duration-1000 ${hero.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
-            Privacy Policy
-          </h1>
+        <div
+          ref={hero.ref}
+          className={`container mx-auto px-4 text-center transition-all duration-1000 ${hero.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
+        >
+          <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">Privacy Policy</h1>
           <p className="text-muted-foreground text-lg max-w-3xl mx-auto mb-6">
             Your privacy matters. Here's how we collect, use, and protect your personal information.
           </p>
-          <div className="text-sm text-muted-foreground space-y-1">
-            
-            
-          </div>
+          <div className="text-sm text-muted-foreground space-y-1"></div>
         </div>
       </section>
 
@@ -26,20 +25,24 @@ const PrivacyPolicy = () => {
       <section className="py-16">
         <div className="container mx-auto px-4 max-w-4xl">
           <div className="bg-card rounded-lg shadow-sm p-8 md:p-12 space-y-8">
-            
             {/* Section 1 */}
             <div className="space-y-3">
               <h2 className="text-2xl font-bold text-foreground">1. Information We Collect</h2>
               <p className="text-muted-foreground leading-relaxed">
-                We collect information necessary to deliver exceptional construction and smart technology solutions. Our data 
-                collection is transparent, purposeful, and aligned with providing personalized services for your residential, 
-                commercial, or sustainable building projects. This includes:
+                We collect information necessary to deliver exceptional construction and smart technology solutions. Our
+                data collection is transparent, purposeful, and aligned with providing personalized services for your
+                residential, commercial, or sustainable building projects. This includes:
               </p>
               <ul className="list-disc list-inside space-y-2 text-muted-foreground ml-4">
                 <li>Personal information including name, email address, phone number, and contact preferences</li>
                 <li>Project-related data including site details, project requirements, and customization requests</li>
-                <li>Technical information such as IoT device logs, smart system configurations, and performance metrics</li>
-                <li>Smart technology preferences including IoT device selections, automation settings, and integration requirements</li>
+                <li>
+                  Technical information such as IoT device logs, smart system configurations, and performance metrics
+                </li>
+                <li>
+                  Smart technology preferences including IoT device selections, automation settings, and integration
+                  requirements
+                </li>
                 <li>Financial information including invoicing details, project updates, and support interactions</li>
                 <li>Communication records including consultation notes, project updates, and billing information</li>
               </ul>
@@ -49,8 +52,8 @@ const PrivacyPolicy = () => {
             <div className="space-y-3">
               <h2 className="text-2xl font-bold text-foreground">2. How We Use Your Information</h2>
               <p className="text-muted-foreground leading-relaxed">
-                We use your information to customize designs, recommend smart technology solutions, and deliver construction 
-                excellence tailored to your wellness and sustainability goals.
+                We use your information to customize designs, recommend smart technology solutions, and deliver
+                construction excellence tailored to your wellness and sustainability goals.
               </p>
               <ul className="list-disc list-inside space-y-2 text-muted-foreground ml-4">
                 <li>Personalizing design recommendations based on style preference and requirements</li>
@@ -68,8 +71,8 @@ const PrivacyPolicy = () => {
             <div className="space-y-3">
               <h2 className="text-2xl font-bold text-foreground">3. Data Protection and Security</h2>
               <p className="text-muted-foreground leading-relaxed">
-                We employ enterprise-grade security measures to protect your personal information and project data. Our security 
-                infrastructure is designed and updated to maintain the highest standards of data protection.
+                We employ enterprise-grade security measures to protect your personal information and project data. Our
+                security infrastructure is designed and updated to maintain the highest standards of data protection.
               </p>
               <ul className="list-disc list-inside space-y-2 text-muted-foreground ml-4">
                 <li>256-bit SSL encryption for all data transmission and secure communication channels</li>
@@ -87,8 +90,8 @@ const PrivacyPolicy = () => {
             <div className="space-y-3">
               <h2 className="text-2xl font-bold text-foreground">4. Third-Party Services and Partners</h2>
               <p className="text-muted-foreground leading-relaxed">
-                We partner with trusted third-party services to enhance our construction and technology offerings. These 
-                partnerships enable us to provide comprehensive smart home solutions, solar energy systems, and 
+                We partner with trusted third-party services to enhance our construction and technology offerings. These
+                partnerships enable us to provide comprehensive smart home solutions, solar energy systems, and
                 sustainable wellness technologies.
               </p>
               <ul className="list-disc list-inside space-y-2 text-muted-foreground ml-4">
@@ -100,8 +103,8 @@ const PrivacyPolicy = () => {
                 <li>Analytics providers for website performance monitoring and client experience optimization</li>
               </ul>
               <p className="text-muted-foreground leading-relaxed mt-3">
-                All third-party collaborations are vetted for data security compliance according to our privacy standards. We regularly 
-                audit these partnerships to ensure compliance with data protection requirements.
+                All third-party collaborations are vetted for data security compliance according to our privacy
+                standards. We regularly audit these partnerships to ensure compliance with data protection requirements.
               </p>
             </div>
 
@@ -109,7 +112,7 @@ const PrivacyPolicy = () => {
             <div className="space-y-3">
               <h2 className="text-2xl font-bold text-foreground">5. Cookies and Tracking Technologies</h2>
               <p className="text-muted-foreground leading-relaxed">
-                We use cookies and similar tracking technologies to enhance your browsing experience, analyze website 
+                We use cookies and similar tracking technologies to enhance your browsing experience, analyze website
                 performance, and deliver relevant content and personalized recommendations.
               </p>
               <ul className="list-disc list-inside space-y-2 text-muted-foreground ml-4">
@@ -119,9 +122,9 @@ const PrivacyPolicy = () => {
                 <li>Marketing cookies for personalized content and relevant project recommendations</li>
               </ul>
               <p className="text-muted-foreground leading-relaxed mt-3">
-                You can manage your cookie preferences through your browser settings. Please note that 
-                website functionality and personalization features. We provide clear options for cookie consent and 
-                preference management for all visitors.
+                You can manage your cookie preferences through your browser settings. Please note that website
+                functionality and personalization features. We provide clear options for cookie consent and preference
+                management for all visitors.
               </p>
             </div>
 
@@ -129,8 +132,8 @@ const PrivacyPolicy = () => {
             <div className="space-y-3">
               <h2 className="text-2xl font-bold text-foreground">6. Your Privacy Rights</h2>
               <p className="text-muted-foreground leading-relaxed">
-                We respect your fundamental rights regarding your personal data. We are committed to honoring these rights and 
-                providing transparent mechanisms to exercise control over your information.
+                We respect your fundamental rights regarding your personal data. We are committed to honoring these
+                rights and providing transparent mechanisms to exercise control over your information.
               </p>
               <ul className="list-disc list-inside space-y-2 text-muted-foreground ml-4">
                 <li>Access and view all personal data we hold about you and your projects</li>
@@ -148,8 +151,8 @@ const PrivacyPolicy = () => {
             <div className="space-y-3">
               <h2 className="text-2xl font-bold text-foreground">7. Data Retention and Deletion</h2>
               <p className="text-muted-foreground leading-relaxed">
-                We retain your information only as long as necessary to fulfill the purposes for which it was 
-                collected, comply with legal obligations, and resolve disputes.
+                We retain your information only as long as necessary to fulfill the purposes for which it was collected,
+                comply with legal obligations, and resolve disputes.
               </p>
               <ul className="list-disc list-inside space-y-2 text-muted-foreground ml-4">
                 <li>Active project data for the duration of construction and warranty periods</li>
@@ -159,8 +162,8 @@ const PrivacyPolicy = () => {
                 <li>Inactive account data removed after extended periods of non-engagement</li>
               </ul>
               <p className="text-muted-foreground leading-relaxed mt-3">
-                Upon request, we will delete your personal information unless retention is required by law, for legitimate business 
-                purposes, or to protect legal rights.
+                Upon request, we will delete your personal information unless retention is required by law, for
+                legitimate business purposes, or to protect legal rights.
               </p>
             </div>
 
@@ -168,8 +171,8 @@ const PrivacyPolicy = () => {
             <div className="space-y-3">
               <h2 className="text-2xl font-bold text-foreground">8. International Data Transfers</h2>
               <p className="text-muted-foreground leading-relaxed">
-                Your information may be transferred to and processed in countries other than your country of residence. We 
-                ensure appropriate safeguards are in place for international transfers.
+                Your information may be transferred to and processed in countries other than your country of residence.
+                We ensure appropriate safeguards are in place for international transfers.
               </p>
               <ul className="list-disc list-inside space-y-2 text-muted-foreground ml-4">
                 <li>Standard contractual clauses approved by data protection authorities</li>
@@ -184,13 +187,13 @@ const PrivacyPolicy = () => {
             <div className="space-y-3">
               <h2 className="text-2xl font-bold text-foreground">9. Children's Privacy</h2>
               <p className="text-muted-foreground leading-relaxed">
-                Our services are designed for adults and businesses. We do not knowingly collect personal information from 
-                children under the age of 18 without verifiable parental consent.
+                Our services are designed for adults and businesses. We do not knowingly collect personal information
+                from children under the age of 18 without verifiable parental consent.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                If we become aware that we have collected personal information from a child under 18, we will take immediate 
-                steps to delete such information. Parents or guardians who believe that their child has provided personal information 
-                should contact us immediately.
+                If we become aware that we have collected personal information from a child under 18, we will take
+                immediate steps to delete such information. Parents or guardians who believe that their child has
+                provided personal information should contact us immediately.
               </p>
             </div>
 
@@ -198,9 +201,9 @@ const PrivacyPolicy = () => {
             <div className="space-y-3">
               <h2 className="text-2xl font-bold text-foreground">10. Updates to This Policy</h2>
               <p className="text-muted-foreground leading-relaxed">
-                We periodically review and update this Privacy Policy to reflect changes in our services, technology capabilities, 
-                regulatory requirements, or industry practices. We are committed to maintaining transparency about how we handle your personal 
-                information through clear and accessible documentation.
+                We periodically review and update this Privacy Policy to reflect changes in our services, technology
+                capabilities, regulatory requirements, or industry practices. We are committed to maintaining
+                transparency about how we handle your personal information through clear and accessible documentation.
               </p>
               <ul className="list-disc list-inside space-y-2 text-muted-foreground ml-4">
                 <li>Material changes require thirty-day advance notice via email and website notifications</li>
@@ -215,17 +218,20 @@ const PrivacyPolicy = () => {
             <div className="space-y-3">
               <h2 className="text-2xl font-bold text-foreground">11. Contact Information</h2>
               <p className="text-muted-foreground leading-relaxed">
-                For privacy-related questions, data requests, or concerns about how we handle your information, please contact 
-                us through the following channels. If preferred:
+                For privacy-related questions, data requests, or concerns about how we handle your information, please
+                contact us through the following channels. If preferred:
               </p>
               <div className="bg-secondary/10 p-6 rounded-lg space-y-2 text-muted-foreground">
-                
-                <p><strong className="text-foreground">📞 Phone:</strong>📞 Phone: +91 9444126240 </p>
-                <p><strong className="text-foreground">🏢 Mail:</strong>🏢 Mail:🏢  shekar@marvelone3d.com</p>
+                <p>
+                  <strong className="text-foreground">📞 Phone:</strong> +91 9444126240 
+                </p>
+                <p>
+                  <strong className="text-foreground">🏢 Mail:</strong>  shekar@marvelone3d.com
+                </p>
               </div>
               <p className="text-muted-foreground leading-relaxed mt-3">
-                We respond to all privacy requests within 30 days and may require identity verification for security purposes. 
-                For urgent privacy concerns, please use both phone and email for immediate assistance.
+                We respond to all privacy requests within 30 days and may require identity verification for security
+                purposes. For urgent privacy concerns, please use both phone and email for immediate assistance.
               </p>
             </div>
 
@@ -233,19 +239,19 @@ const PrivacyPolicy = () => {
             <div className="space-y-3">
               <h2 className="text-2xl font-bold text-foreground">12. Acceptance and Compliance</h2>
               <p className="text-muted-foreground leading-relaxed">
-                By using our website or engaging our services, you acknowledge that you have read, understood, and agree to 
-                this Privacy Policy. Your continued use of our services following any changes constitutes acceptance of those 
-                changes. If you have concerns in conjunction with our Terms and Conditions and other legal agreements. If you do 
-                not agree with any aspect of this Privacy Policy, please discontinue use of our services and contact us to discuss your 
-                options.
+                By using our website or engaging our services, you acknowledge that you have read, understood, and agree
+                to this Privacy Policy. Your continued use of our services following any changes constitutes acceptance
+                of those changes. If you have concerns in conjunction with our Terms and Conditions and other legal
+                agreements. If you do not agree with any aspect of this Privacy Policy, please discontinue use of our
+                services and contact us to discuss your options.
               </p>
             </div>
-
           </div>
         </div>
       </section>
 
       <Footer />
-    </div>;
+    </div>
+  );
 };
 export default PrivacyPolicy;
