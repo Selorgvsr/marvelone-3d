@@ -24,9 +24,9 @@ import commercialBuilding2 from "@/assets/commercial-building-2.png";
 import commercialBuilding3 from "@/assets/commercial-building-3.jpg";
 
 // Residential Projects images
-import familyHome from "@/assets/family-home.jpg";
-import residentials from "@/assets/residentials.jpg";
-import bedroomComfort from "@/assets/bedroom-comfort.jpg";
+import residential1 from "@/assets/residential-1.png";
+import residential2 from "@/assets/residential-2.jpg";
+import residential3 from "@/assets/residential-3.png";
 
 // Organic Projects images
 import organicHomes from "@/assets/organic-homes.jpg";
@@ -96,17 +96,17 @@ const Projects = () => {
 
   // Residential Projects Gallery
   const residentialProjects = [{
-    image: familyHome,
-    title: "Modern Family Residence",
-    description: "Contemporary family home with premium architectural design"
+    image: residential1,
+    title: "Modern Glass Facade Residence",
+    description: "Contemporary multi-story building with sleek glass facade design"
   }, {
-    image: residentials,
-    title: "Residential Community",
-    description: "Thoughtfully planned residential complex with modern amenities"
+    image: residential2,
+    title: "High-Rise Construction",
+    description: "Large-scale residential tower with advanced construction systems"
   }, {
-    image: bedroomComfort,
-    title: "Luxury Living Spaces",
-    description: "Premium interiors designed for comfort and elegance"
+    image: residential3,
+    title: "Premium Commercial Residence",
+    description: "Modern building with panoramic glass windows and elegant finishing"
   }];
 
   // Organic Projects Gallery
