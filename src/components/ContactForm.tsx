@@ -41,7 +41,7 @@ const ContactForm = () => {
               Get Started Today
             </h2>
             <p className="text-primary-foreground/80">
-              ​Ready to build your next project? Book a free engineering consultation now.          
+              ​Ready to build your next project? Book a engineering consultation now.          
             </p>
           </div>
 
