@@ -29,9 +29,9 @@ import residential2 from "@/assets/residential-2.jpg";
 import residential3 from "@/assets/residential-3.png";
 
 // Organic Projects images
-import organicHomes from "@/assets/organic-homes.jpg";
-import organic3DPrintingConstruction from "@/assets/organic-3d-printing-construction.jpg";
-import organicInterior from "@/assets/organic-interior.jpg";
+import organic1 from "@/assets/organic-1.png";
+import organic2 from "@/assets/organic-2.png";
+import organic3 from "@/assets/organic-3.jpg";
 const Projects = () => {
   const heroSection = useScrollAnimation();
   const printedSection = useScrollAnimation();
@@ -111,17 +111,17 @@ const Projects = () => {
 
   // Organic Projects Gallery
   const organicProjects = [{
-    image: organicHomes,
-    title: "Eco-Friendly Residence",
-    description: "Organic eco-home constructed with sustainable natural materials"
+    image: organic1,
+    title: "Organic Cave Interior",
+    description: "Sculptural organic interior with curved walls and natural light openings"
   }, {
-    image: organic3DPrintingConstruction,
-    title: "Sustainable 3D Printing",
-    description: "3D printing machine using eco-friendly organic material mix"
+    image: organic2,
+    title: "Flowing Garden Pavilion",
+    description: "Organic architecture with curved roof design and integrated landscaping"
   }, {
-    image: organicInterior,
+    image: organic3,
     title: "Nature-Integrated Living",
-    description: "Interior blending plants, wood textures, and natural light"
+    description: "Warm living space with natural materials, plants, and earthy textures"
   }];
   return <div className="min-h-screen bg-background">
       <Header />
