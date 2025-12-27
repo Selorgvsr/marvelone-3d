@@ -12,6 +12,11 @@ import midRise from "@/assets/mid-rise.jpg";
 import highRise from "@/assets/high-rise.jpg";
 import smartInteriors from "@/assets/smart-interiors.jpg";
 import organicHomes from "@/assets/organic-homes.jpg";
+import featured1 from "@/assets/featured-1.png";
+import featured2 from "@/assets/featured-2.png";
+import featured3 from "@/assets/featured-3.jpg";
+import featured4 from "@/assets/featured-4.png";
+import featured5 from "@/assets/featured-5.jpg";
 const Index = () => {
   const services = [{
     title: "3D Printing Homes 🏠",
@@ -39,25 +44,25 @@ const Index = () => {
     image: organicHomes
   }];
   const featuredProjects = [{
-    image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
-    title: "Skyline Residences",
-    location: "Downtown Metro"
+    image: featured1,
+    title: "Forest Sanctuary",
+    location: "Nature Reserve"
   }, {
-    image: "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800&q=80",
-    title: "Heritage Plaza",
-    location: "Historic District"
+    image: featured2,
+    title: "Urban Glass Tower",
+    location: "City Center"
   }, {
-    image: "https://images.unsplash.com/photo-1600607686501-9b50f3e5d5e6?w=800&q=80",
-    title: "Green Valley Complex",
-    location: "Suburban Heights"
-  }, {
-    image: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&q=80",
-    title: "Modern Towers",
+    image: featured3,
+    title: "Commercial Complex",
     location: "Business District"
   }, {
-    image: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80",
-    title: "Coastal Villas",
-    location: "Seaside"
+    image: featured4,
+    title: "Organic Living Space",
+    location: "Garden Valley"
+  }, {
+    image: featured5,
+    title: "Skyward Construction",
+    location: "Metro Heights"
   }];
   const projectGallery = ["https://images.unsplash.com/photo-1600607687644-aac4c119fe4b?w=600&q=80", "https://images.unsplash.com/photo-1600566753151-384129cf4e3e?w=600&q=80", "https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?w=600&q=80", "https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=600&q=80", "https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=600&q=80", "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80", "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&q=80", "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600&q=80", "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=600&q=80"];
   return <div className="min-h-screen">
