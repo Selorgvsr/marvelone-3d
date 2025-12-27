@@ -14,9 +14,9 @@ import projectsHero from "@/assets/projects-hero.jpg";
 import cityscapeBlur from "@/assets/cityscape-blur.jpg";
 
 // 3D Printed Projects images
-import threeDPrintingHomes from "@/assets/3d-printing-homes.jpg";
-import threeDWallPrintingRobot from "@/assets/3d-wall-printing-robot.jpg";
-import smartInterior from "@/assets/smart-interior.jpg";
+import threeDPrinted1 from "@/assets/3d-printed-1.png";
+import threeDPrinted2 from "@/assets/3d-printed-2.png";
+import threeDPrinted3 from "@/assets/3d-printed-3.png";
 
 // Commercial Projects images
 import commercialBuilding1 from "@/assets/commercial-building-1.jpg";
@@ -66,17 +66,17 @@ const Projects = () => {
 
   // 3D Printed Projects Gallery
   const printedProjects = [{
-    image: threeDPrintingHomes,
-    title: "Curved Wall Residence",
-    description: "3D printed home exterior with curved walls and clean modern design"
+    image: threeDPrinted1,
+    title: "Garden Pod Residence",
+    description: "Organic 3D printed home with curved layered walls in a lush garden setting"
   }, {
-    image: threeDWallPrintingRobot,
-    title: "Robotic Wall Printing",
-    description: "Advanced robotic 3D printer creating wall layers on-site"
+    image: threeDPrinted2,
+    title: "Robotic Construction",
+    description: "Advanced robotic arm printing sculptural home with flowing organic forms"
   }, {
-    image: smartInterior,
-    title: "Printed Interior Design",
-    description: "Completed 3D printed interior with unique textures and smart elements"
+    image: threeDPrinted3,
+    title: "Forest Sanctuary",
+    description: "Multi-pod 3D printed structure integrated with natural forest landscape"
   }];
 
   // Commercial Projects Gallery
