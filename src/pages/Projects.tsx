@@ -112,12 +112,12 @@ const Projects = () => {
   // Organic Projects Gallery
   const organicProjects = [{
     image: organic1,
-    title: "Organic Cave Interior",
-    description: "Sculptural organic interior with curved walls and natural light openings"
+    title: "Modern Forest Retreat",
+    description: "Contemporary multi-level residence with glass facades nestled among mature trees"
   }, {
     image: organic2,
-    title: "Flowing Garden Pavilion",
-    description: "Organic architecture with curved roof design and integrated landscaping"
+    title: "Brick Garden Villa",
+    description: "Warm brick architecture with decorative screen and lush garden courtyard"
   }, {
     image: organic3,
     title: "Nature-Integrated Living",
