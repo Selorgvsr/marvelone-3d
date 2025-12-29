@@ -371,7 +371,7 @@ const ThreeDPrinting = () => {
                       <benefit.icon className={`w-7 h-7 ${benefit.textColor}`} />
                     </div>
                     <h4 className="text-lg font-bold mb-2 transition-colors text-slate-50">{benefit.title}</h4>
-                    <p className="text-sm leading-relaxed text-slate-500">{benefit.desc}</p>
+                    <p className="text-sm leading-relaxed text-muted">{benefit.desc}</p>
                   </div>
                 </div>)}
             </div>
