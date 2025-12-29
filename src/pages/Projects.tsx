@@ -67,16 +67,16 @@ const Projects = () => {
   // 3D Printed Projects Gallery
   const printedProjects = [{
     image: threeDPrinted1,
-    title: "Garden Pod Residence",
-    description: "Organic 3D printed home with curved layered walls in a lush garden setting"
+    title: "Modern 3D Printed Villa",
+    description: "Two-story 3D printed home with curved architectural elements and elegant finishes"
   }, {
     image: threeDPrinted2,
-    title: "Robotic Construction",
-    description: "Advanced robotic arm printing sculptural home with flowing organic forms"
+    title: "Organic Sculptural Home",
+    description: "Futuristic 3D printed structure with flowing organic towers and warm interior lighting"
   }, {
     image: threeDPrinted3,
-    title: "Forest Sanctuary",
-    description: "Multi-pod 3D printed structure integrated with natural forest landscape"
+    title: "Contemporary Smart Home",
+    description: "Modern 3D printed residence with layered facade and integrated smart features"
   }];
 
   // Commercial Projects Gallery
