@@ -1,8 +1,17 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
+import { Menu, X } from "lucide-react";
+import { useState } from "react";
 import logo from "@/assets/marvelone-logo.svg";
+import {
+  Sheet,
+  SheetContent,
+  SheetTrigger,
+  SheetClose,
+} from "@/components/ui/sheet";
+
 const Header = () => {
-  const navItems = ["3D Printing Home", "Construction Tech", "Residential", "Mid-rise", "High-rise", "Interior", "Organic Homes", "Project"];
+  const navItems = ["3D Printing Home", "Construction Tech", "Interior", "Organic Homes", "Project"];
   return <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container mx-auto px-4 bg-slate-50">
         <div className="flex h-16 items-center justify-between">
@@ -21,61 +30,81 @@ const Header = () => {
             </Link>
           </div>
 
-          {/* Navigation Links */}
-          <nav className="hidden md:flex items-center gap-6 lg:gap-8">
+          {/* Navigation Links - Desktop */}
+          <nav className="hidden lg:flex items-center gap-6 xl:gap-8">
             {navItems.map(item => {
-            if (item === "3D Printing Home") {
-              return <Link key={item} to="/3d-printing-home" className="font-medium text-foreground/80 hover:text-foreground transition-colors text-base">
-                    {item}
-                  </Link>;
-            }
-            if (item === "Construction Tech") {
-              return <Link key={item} to="/construction-tech" className="font-medium text-foreground/80 hover:text-foreground transition-colors text-base">
-                    {item}
-                  </Link>;
-            }
-            if (item === "Residential") {
-              return <Link key={item} to="/residential" className="font-medium text-foreground/80 hover:text-foreground transition-colors text-base">
-                    {item}
-                  </Link>;
-            }
-            if (item === "Mid-rise") {
-              return <Link key={item} to="/mid-rise" className="font-medium text-foreground/80 hover:text-foreground transition-colors text-base">
-                    {item}
-                  </Link>;
-            }
-            if (item === "High-rise") {
-              return <Link key={item} to="/high-rise" className="font-medium text-foreground/80 hover:text-foreground transition-colors text-base">
-                    {item}
-                  </Link>;
-            }
-            if (item === "Interior") {
-              return <Link key={item} to="/interior" className="font-medium text-foreground/80 hover:text-foreground transition-colors text-base">
-                    {item}
-                  </Link>;
-            }
-            if (item === "Organic Homes") {
-              return <Link key={item} to="/organic-homes" className="font-medium text-foreground/80 hover:text-foreground transition-colors text-base">
-                    {item}
-                  </Link>;
-            }
-            if (item === "Project") {
-              return <Link key={item} to="/projects" className="font-medium text-foreground/80 hover:text-foreground transition-colors text-base">
-                    {item}
-                  </Link>;
-            }
-            return <a key={item} href={`#${item.toLowerCase().replace(/\s+/g, '-')}`} className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors">
+              const getPath = (name: string) => {
+                switch (name) {
+                  case "3D Printing Home": return "/3d-printing-home";
+                  case "Construction Tech": return "/construction-tech";
+                  case "Interior": return "/interior";
+                  case "Organic Homes": return "/organic-homes";
+                  case "Project": return "/projects";
+                  default: return "/";
+                }
+              };
+              return (
+                <Link 
+                  key={item} 
+                  to={getPath(item)} 
+                  className="font-medium text-foreground/80 hover:text-foreground transition-colors text-base"
+                >
                   {item}
-                </a>;
-          })}
+                </Link>
+              );
+            })}
           </nav>
 
-          {/* Contact Button */}
-          <Link to="/contact">
-            <Button className="text-white font-medium rounded-md px-6 bg-red-600 hover:bg-red-500 text-base">
-              Contact Us
-            </Button>
-          </Link>
+          <div className="flex items-center gap-4">
+            {/* Contact Button - Desktop */}
+            <Link to="/contact" className="hidden sm:block">
+              <Button className="text-white font-medium rounded-md px-6 bg-red-600 hover:bg-red-500 text-base">
+                Contact Us
+              </Button>
+            </Link>
+
+            {/* Mobile Menu */}
+            <Sheet>
+              <SheetTrigger asChild className="lg:hidden">
+                <Button variant="ghost" size="icon">
+                  <Menu className="h-6 w-6" />
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="right" className="w-[300px] sm:w-[350px]">
+                <nav className="flex flex-col gap-4 mt-8">
+                  {navItems.map(item => {
+                    const getPath = (name: string) => {
+                      switch (name) {
+                        case "3D Printing Home": return "/3d-printing-home";
+                        case "Construction Tech": return "/construction-tech";
+                        case "Interior": return "/interior";
+                        case "Organic Homes": return "/organic-homes";
+                        case "Project": return "/projects";
+                        default: return "/";
+                      }
+                    };
+                    return (
+                      <SheetClose asChild key={item}>
+                        <Link 
+                          to={getPath(item)} 
+                          className="font-medium text-foreground/80 hover:text-foreground transition-colors text-lg py-2 border-b border-border"
+                        >
+                          {item}
+                        </Link>
+                      </SheetClose>
+                    );
+                  })}
+                  <SheetClose asChild>
+                    <Link to="/contact" className="mt-4">
+                      <Button className="w-full text-white font-medium rounded-md px-6 bg-red-600 hover:bg-red-500 text-base">
+                        Contact Us
+                      </Button>
+                    </Link>
+                  </SheetClose>
+                </nav>
+              </SheetContent>
+            </Sheet>
+          </div>
         </div>
       </div>
     </header>;
