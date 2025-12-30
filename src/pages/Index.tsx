@@ -14,9 +14,9 @@ import smartInteriors from "@/assets/smart-interiors.jpg";
 import organicHomes from "@/assets/organic-homes.jpg";
 import featured1 from "@/assets/featured-1.png";
 import featured2 from "@/assets/featured-2.png";
-import featured3 from "@/assets/featured-3.jpg";
-import featured4 from "@/assets/featured-4.png";
-import featured5 from "@/assets/featured-5.jpg";
+import featured3 from "@/assets/featured-3.png";
+import featured4 from "@/assets/featured-4.jpg";
+import featured5 from "@/assets/featured-5.png";
 const Index = () => {
   const services = [{
     title: "3D Printing Homes 🏠",
