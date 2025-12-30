@@ -25,7 +25,7 @@ import commercialBuilding3 from "@/assets/commercial-building-3.jpg";
 
 // Residential Projects images
 import residential1 from "@/assets/residential-1.png";
-import residential2 from "@/assets/residential-2.jpg";
+import residential2 from "@/assets/residential-2.png";
 import residential3 from "@/assets/residential-3.png";
 
 // Organic Projects images
@@ -97,16 +97,16 @@ const Projects = () => {
   // Residential Projects Gallery
   const residentialProjects = [{
     image: residential1,
-    title: "Modern Glass Facade Residence",
-    description: "Contemporary multi-story building with sleek glass facade design"
+    title: "Classic Balcony Apartments",
+    description: "Elegant multi-story residential with distinctive curved balconies and warm terracotta facade"
   }, {
     image: residential2,
-    title: "High-Rise Construction",
-    description: "Large-scale residential tower with advanced construction systems"
+    title: "Modern High-Rise Tower",
+    description: "Contemporary twin-tower design with colorful facade and landscaped grounds"
   }, {
     image: residential3,
-    title: "Premium Commercial Residence",
-    description: "Modern building with panoramic glass windows and elegant finishing"
+    title: "Golden Heritage Residence",
+    description: "Charming mid-rise building with traditional design elements and warm yellow exterior"
   }];
 
   // Organic Projects Gallery
