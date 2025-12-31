@@ -30,6 +30,8 @@ import natureIntegratedHome from "@/assets/nature-integrated-home.jpg";
 import sustainableConstructionSite from "@/assets/sustainable-construction-site.jpg";
 import organicSmartHomeExterior from "@/assets/organic-smart-home-exterior.jpg";
 import printedOrganicHome from "@/assets/printed-organic-home.jpg";
+import rooftopSolar from "@/assets/rooftop-solar.jpg";
+import robotElectricalPlumbing from "@/assets/robot-electrical-plumbing.jpg";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 const ThreeDPrinting = () => {
@@ -556,23 +558,30 @@ const ThreeDPrinting = () => {
             icon: Home,
             title: "Roof Installation",
             desc: "Precast or printed roof panels with integrated insulation and waterproofing systems",
-            image: "🏗️",
+            image: rooftopSolar,
             color: "from-blue-500/20 to-cyan-500/20"
           }, {
             icon: Droplet,
             title: "Electrical & Plumbing",
             desc: "Embedded conduits allow for minimal cutting. Quick installation of water and power systems",
-            image: "⚡",
+            image: robotElectricalPlumbing,
             color: "from-yellow-500/20 to-orange-500/20"
           }, {
             icon: Layers,
             title: "Finishing Works",
             desc: "Organic textures, polished concrete, vibrant eco-paints, and sustainable interior finishes",
-            image: "🎨",
+            image: smartFinishing,
             color: "from-purple-500/20 to-violet-500/20"
           }].map((item, idx) => <div key={idx} className={`group bg-gradient-to-br ${item.color} backdrop-blur-sm border border-border/50 rounded-3xl p-8 hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 animate-fade-in`} style={{
             animationDelay: `${idx * 0.1}s`
           }}>
+                <div className="rounded-2xl overflow-hidden mb-6">
+                  <img 
+                    src={item.image} 
+                    alt={item.title}
+                    className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                </div>
                 <div className="bg-background/50 w-14 h-14 rounded-xl flex items-center justify-center mx-auto mb-6">
                   <item.icon className="w-7 h-7 text-primary" />
                 </div>
