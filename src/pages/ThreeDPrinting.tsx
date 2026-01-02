@@ -7,7 +7,7 @@ import heroBg from "@/assets/3d-printing-hero.jpg";
 import printerWall from "@/assets/3d-printer-wall.jpg";
 import sitePrep from "@/assets/site-preparation.jpg";
 import printingProcess from "@/assets/printing-process.jpg";
-import smartFinishing from "@/assets/smart-finishing.jpg";
+import smartFinishing from "@/assets/smart-finishing.png";
 import community from "@/assets/3d-community.jpg";
 import communityNew from "@/assets/3d-community-new.jpg";
 import smartInterior from "@/assets/smart-interior.jpg";
