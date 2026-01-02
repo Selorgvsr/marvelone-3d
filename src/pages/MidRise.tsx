@@ -29,7 +29,7 @@ const MidRise = () => {
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-teal-300">
             Urban Landscapes
           </h2>
-          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto animate-fade-in">Want mid‑rise projects that sell out fast, hand over on time, and perform like institutional‑grade assets.</p>
+          <p className="text-lg text-white/90 max-w-3xl mx-auto animate-fade-in md:text-2xl">Want mid‑rise projects that sell out fast, hand over on time, and perform like institutional‑grade assets.</p>
         </div>
       </section>
 
