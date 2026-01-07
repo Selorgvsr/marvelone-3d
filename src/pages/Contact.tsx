@@ -219,9 +219,7 @@ const Contact = () => {
                     <p className="text-sm font-medium text-red-500">
                       We'll contact you within 2 hours to schedule your consultation.
                     </p>
-                    <p className="text-sm mt-1 text-red-500">
-                      100% Free • No Obligation
-                    </p>
+                    
                   </div>
                 </form>
               </div>
