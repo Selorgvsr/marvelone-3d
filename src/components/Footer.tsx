@@ -32,7 +32,7 @@ const Footer = ({
           </div>
 
           {/* Company Links */}
-          <div>
+          <div className="md:pl-8">
             <h4 className="font-semibold text-lg mb-4 text-foreground">Company</h4>
             <ul className="space-y-3">
               <li><a href="/about" className="text-muted-foreground hover:text-primary transition-colors text-sm">About Us</a></li>
