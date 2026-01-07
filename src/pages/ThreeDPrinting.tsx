@@ -4,6 +4,9 @@ import ContactForm from "@/components/ContactForm";
 import { Button } from "@/components/ui/button";
 import { Clock, DollarSign, Leaf, Zap, Home, Brain, Building, Target, Shield, Layers, Ruler, Printer, Droplet, CheckCircle, Wifi, Sun, Wind, Database, Activity, Award, Gauge, ThermometerSun, Camera, FileCheck, Bot, TrendingDown, Sparkles } from "lucide-react";
 import heroBg from "@/assets/3d-printing-hero.jpg";
+import excavationGrading from "@/assets/excavation-grading.jpg";
+import foundationConcrete from "@/assets/foundation-concrete.jpg";
+import wallPrintingRobot from "@/assets/3d-wall-printing-robot.jpg";
 import printerWall from "@/assets/3d-printer-wall.jpg";
 import sitePrep from "@/assets/site-preparation.jpg";
 import printingProcess from "@/assets/printing-process.jpg";
@@ -457,27 +460,35 @@ const ThreeDPrinting = () => {
             icon: Ruler,
             title: "Land Leveling",
             desc: "GPS and laser technology ensure perfect foundation alignment",
-            color: "from-green-500 to-emerald-500"
+            color: "from-green-500 to-emerald-500",
+            image: excavationGrading
           }, {
             icon: Layers,
             title: "Foundation Building",
             desc: "Advanced curing techniques and modular grid systems",
-            color: "from-blue-500 to-cyan-500"
+            color: "from-blue-500 to-cyan-500",
+            image: foundationConcrete
           }, {
             icon: Building,
             title: "Printer Setup",
             desc: "Gantry, Robotic Arm, or Mobile printer types configured on-site",
-            color: "from-purple-500 to-violet-500"
+            color: "from-purple-500 to-violet-500",
+            image: wallPrintingRobot
           }].map((item, idx) => <div key={idx} style={{
             animationDelay: `${idx * 0.1}s`
-          }} className="group bg-gradient-to-br from-muted/80 to-background border border-border/50 rounded-2xl p-8 hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 animate-fade-in bg-rose-800">
-                <div className={`bg-gradient-to-br ${item.color} w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
-                  <item.icon className="w-8 h-8 text-white" />
+          }} className="group bg-gradient-to-br from-muted/80 to-background border border-border/50 rounded-2xl overflow-hidden hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 animate-fade-in">
+                <div className="h-48 overflow-hidden">
+                  <img src={item.image} alt={item.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
                 </div>
-                <h4 className="text-xl font-bold mb-3 text-foreground group-hover:text-primary transition-colors">
-                  {item.title}
-                </h4>
-                <p className="text-foreground/70 leading-relaxed">{item.desc}</p>
+                <div className="p-8">
+                  <div className={`bg-gradient-to-br ${item.color} w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
+                    <item.icon className="w-8 h-8 text-white" />
+                  </div>
+                  <h4 className="text-xl font-bold mb-3 text-foreground group-hover:text-primary transition-colors">
+                    {item.title}
+                  </h4>
+                  <p className="text-foreground/70 leading-relaxed">{item.desc}</p>
+                </div>
               </div>)}
           </div>
         </div>
