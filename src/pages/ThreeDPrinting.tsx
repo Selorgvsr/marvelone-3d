@@ -213,75 +213,84 @@ const ThreeDPrinting = () => {
       {/* Section 4: Finishing Touches */}
 
       {/* Section 5: Why 3D Printing is the Future */}
-      <section className="py-20 bg-gradient-to-b from-background via-primary/5 to-background bg-neutral-400">
-        <div className="container mx-auto px-4 bg-gray-100">
-          <div className="text-center mb-16 animate-fade-in">
-            <h2 className="text-4xl md:text-5xl font-bold mb-6">
-              Transforming How the World <span className="text-red-600">Builds</span>
+      <section className="py-24 relative overflow-hidden">
+        {/* Animated background */}
+        <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-red-950/30 to-slate-900" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-red-600/20 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,_var(--tw-gradient-stops))] from-orange-600/15 via-transparent to-transparent" />
+        
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="text-center mb-20 animate-fade-in">
+            <span className="inline-block px-4 py-2 rounded-full bg-red-600/20 text-red-400 text-sm font-semibold mb-6 border border-red-500/30">
+              THE FUTURE IS HERE
+            </span>
+            <h2 className="text-4xl md:text-6xl font-bold mb-8 text-white">
+              Transforming How the World <br />
+              <span className="bg-gradient-to-r from-red-500 via-orange-500 to-amber-500 bg-clip-text text-transparent">Builds</span>
             </h2>
-            <p className="text-xl text-foreground/80 max-w-3xl mx-auto leading-relaxed">
+            <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
               3D printing isn't just a method — it's a movement toward smarter, faster, and greener construction. Homes
               are designed for resilience, reduced carbon impact, and ultimate comfort.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
             {[{
             icon: Leaf,
             title: "Sustainability & Green Materials",
-            gradient: "from-green-500/20 via-emerald-500/20 to-teal-500/20",
-            iconBg: "bg-green-500/20",
-            iconColor: "text-green-400",
-            glowColor: "group-hover:shadow-green-500/50"
+            gradient: "from-emerald-600 to-teal-600",
+            bgGradient: "from-emerald-500/10 to-teal-500/10",
+            borderColor: "border-emerald-500/30 hover:border-emerald-400/60"
           }, {
             icon: Clock,
             title: "10x Faster Build Time",
-            gradient: "from-blue-500/20 via-cyan-500/20 to-sky-500/20",
-            iconBg: "bg-blue-500/20",
-            iconColor: "text-blue-400",
-            glowColor: "group-hover:shadow-blue-500/50"
+            gradient: "from-blue-600 to-cyan-600",
+            bgGradient: "from-blue-500/10 to-cyan-500/10",
+            borderColor: "border-blue-500/30 hover:border-blue-400/60"
           }, {
             icon: DollarSign,
             title: "50% Cost Savings",
-            gradient: "from-emerald-500/20 via-green-500/20 to-lime-500/20",
-            iconBg: "bg-emerald-500/20",
-            iconColor: "text-emerald-400",
-            glowColor: "group-hover:shadow-emerald-500/50"
+            gradient: "from-amber-600 to-yellow-600",
+            bgGradient: "from-amber-500/10 to-yellow-500/10",
+            borderColor: "border-amber-500/30 hover:border-amber-400/60"
           }, {
             icon: Brain,
             title: "AI-Driven Precision",
-            gradient: "from-purple-500/20 via-violet-500/20 to-fuchsia-500/20",
-            iconBg: "bg-purple-500/20",
-            iconColor: "text-purple-400",
-            glowColor: "group-hover:shadow-purple-500/50"
+            gradient: "from-purple-600 to-pink-600",
+            bgGradient: "from-purple-500/10 to-pink-500/10",
+            borderColor: "border-purple-500/30 hover:border-purple-400/60"
           }, {
             icon: Building,
             title: "Customizable Architecture",
-            gradient: "from-orange-500/20 via-amber-500/20 to-yellow-500/20",
-            iconBg: "bg-orange-500/20",
-            iconColor: "text-orange-400",
-            glowColor: "group-hover:shadow-orange-500/50"
+            gradient: "from-red-600 to-orange-600",
+            bgGradient: "from-red-500/10 to-orange-500/10",
+            borderColor: "border-red-500/30 hover:border-red-400/60"
           }, {
             icon: Home,
             title: "Future-Ready Living",
-            gradient: "from-cyan-500/20 via-teal-500/20 to-blue-500/20",
-            iconBg: "bg-cyan-500/20",
-            iconColor: "text-cyan-400",
-            glowColor: "group-hover:shadow-cyan-500/50"
-          }].map((feature, idx) => <div key={idx} className={`group relative overflow-hidden rounded-3xl p-8 text-center transition-all duration-500 hover:-translate-y-3 animate-fade-in backdrop-blur-sm border border-border/50 bg-gradient-to-br ${feature.gradient} hover:border-primary/30 ${feature.glowColor} hover:shadow-2xl`} style={{
-            animationDelay: `${idx * 0.1}s`
-          }}>
-                <div className="absolute inset-0 bg-gradient-to-br from-background/80 via-background/60 to-background/80 backdrop-blur-xl bg-slate-950" />
+            gradient: "from-cyan-600 to-sky-600",
+            bgGradient: "from-cyan-500/10 to-sky-500/10",
+            borderColor: "border-cyan-500/30 hover:border-cyan-400/60"
+          }].map((feature, idx) => (
+            <div 
+              key={idx} 
+              className={`group relative overflow-hidden rounded-2xl p-8 text-center transition-all duration-500 hover:-translate-y-2 hover:scale-[1.02] animate-fade-in backdrop-blur-md border ${feature.borderColor} bg-gradient-to-br ${feature.bgGradient} bg-slate-900/50 hover:shadow-2xl hover:shadow-red-500/10`} 
+              style={{ animationDelay: `${idx * 0.1}s` }}
+            >
+                {/* Glow effect on hover */}
+                <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-gradient-to-br from-white/5 to-transparent" />
+                
                 <div className="relative z-10">
-                  <div className={`${feature.iconBg} w-24 h-24 rounded-2xl flex items-center justify-center mx-auto mb-6 transform group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg`}>
-                    <feature.icon className={`w-12 h-12 ${feature.iconColor} transition-transform duration-500 group-hover:scale-110`} />
+                  <div className={`bg-gradient-to-br ${feature.gradient} w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-6 transform group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 shadow-lg shadow-black/30`}>
+                    <feature.icon className="w-10 h-10 text-white transition-transform duration-500" />
                   </div>
-                  <h3 className="text-xl font-bold text-foreground group-hover:text-primary transition-colors duration-300">
+                  <h3 className="text-xl font-bold text-white group-hover:text-red-400 transition-colors duration-300">
                     {feature.title}
                   </h3>
                   <div className="mt-4 h-1 w-16 bg-gradient-to-r from-transparent via-primary to-transparent mx-auto opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 </div>
-              </div>)}
+              </div>
+            ))}
           </div>
 
           <div className="rounded-3xl overflow-hidden shadow-2xl animate-fade-in">
