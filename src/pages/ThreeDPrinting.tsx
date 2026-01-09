@@ -592,7 +592,7 @@ const ThreeDPrinting = () => {
             animationDelay: `${idx * 0.1}s`
           }}>
                 <div className="rounded-2xl overflow-hidden mb-6">
-                  <img src={item.image} alt={item.title} className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500" />
+                  <img src={item.image} alt={item.title} className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500 bg-card-foreground" />
                 </div>
                 <div className="bg-background/50 w-14 h-14 rounded-xl flex items-center justify-center mx-auto mb-6">
                   <item.icon className="w-7 h-7 text-primary" />
@@ -608,7 +608,7 @@ const ThreeDPrinting = () => {
 
       {/* PHASE 6: SMART & SUSTAINABLE INTEGRATION */}
       <section className="py-20 bg-gradient-to-b from-primary/5 via-background to-accent/5 relative overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_30%,rgba(34,197,94,0.15),transparent_40%),radial-gradient(circle_at_80%_70%,rgba(59,130,246,0.15),transparent_40%)] bg-emerald-200" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_30%,rgba(34,197,94,0.15),transparent_40%),radial-gradient(circle_at_80%_70%,rgba(59,130,246,0.15),transparent_40%)] bg-emerald-700" />
 
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-12 animate-fade-in">
