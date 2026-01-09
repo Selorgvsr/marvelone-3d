@@ -1102,13 +1102,13 @@ const ThreeDPrinting = () => {
       </section>
 
       {/* Section 6: Timeline */}
-      <section className="py-20 bg-gradient-to-b from-background to-primary/5 bg-sidebar-primary">
-        <div className="container mx-auto px-4 bg-slate-600">
+      <section className="py-20 bg-gradient-to-b from-background to-primary/5 bg-primary-foreground">
+        <div className="container mx-auto px-4 bg-secondary-foreground">
           <div className="text-center mb-16 animate-fade-in">
-            <h2 className="text-4xl md:text-5xl font-bold mb-6 text-slate-50">
+            <h2 className="text-4xl md:text-5xl font-bold mb-6 text-card-foreground">
               From Blueprint to <span className="text-emerald-500">Reality</span>
             </h2>
-            <p className="text-xl max-w-3xl mx-auto text-sidebar-border">Four Stages of Smart Construction</p>
+            <p className="text-xl max-w-3xl mx-auto text-card-foreground">Four Stages of Smart Construction</p>
           </div>
 
           <div className="max-w-5xl mx-auto">
