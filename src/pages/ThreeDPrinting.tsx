@@ -1053,34 +1053,6 @@ const ThreeDPrinting = () => {
           })]} className="w-full">
               <CarouselContent>
                 {[{
-                image: organic3dPrintingConstruction,
-                title: "3D Printing Organic Construction",
-                desc: "Advanced robotic systems building with natural materials"
-              }, {
-                image: organicNaturalMaterials,
-                title: "Natural Building Materials",
-                desc: "Eco-friendly and sustainable construction resources"
-              }, {
-                image: organicArchitectureDesign,
-                title: "Organic Architecture",
-                desc: "Nature-inspired flowing design forms"
-              }, {
-                image: natureIntegratedHome,
-                title: "Nature-Integrated Living",
-                desc: "Homes harmoniously blended with natural surroundings"
-              }, {
-                image: sustainableConstructionSite,
-                title: "Sustainable Construction",
-                desc: "Green building practices and eco-technologies"
-              }, {
-                image: organicSmartHomeExterior,
-                title: "Smart Organic Homes",
-                desc: "Technology meets natural living"
-              }, {
-                image: printedOrganicHome,
-                title: "3D Printed Natural Homes",
-                desc: "Precision construction with organic materials"
-              }, {
                 image: organicGardenCottage,
                 title: "Garden Cottage Living",
                 desc: "Traditional charm with organic landscaping"
