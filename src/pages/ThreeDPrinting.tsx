@@ -34,6 +34,12 @@ import sustainableConstructionSite from "@/assets/sustainable-construction-site.
 import organicSmartHomeExterior from "@/assets/organic-smart-home-exterior.jpg";
 import printedOrganicHome from "@/assets/printed-organic-home.jpg";
 import rooftopSolar from "@/assets/rooftop-solar.jpg";
+import organicGardenCottage from "@/assets/organic-garden-cottage.jpg";
+import woodenTimberHouse from "@/assets/wooden-timber-house.jpg";
+import woodenInteriorLiving from "@/assets/wooden-interior-living.jpg";
+import jungleBrickHome from "@/assets/jungle-brick-home.jpg";
+import modernNatureHome from "@/assets/modern-nature-home.png";
+import timberDeckHouse from "@/assets/timber-deck-house.jpg";
 import robotElectricalPlumbing from "@/assets/robot-electrical-plumbing.jpg";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
@@ -1074,6 +1080,30 @@ const ThreeDPrinting = () => {
                 image: printedOrganicHome,
                 title: "3D Printed Natural Homes",
                 desc: "Precision construction with organic materials"
+              }, {
+                image: organicGardenCottage,
+                title: "Garden Cottage Living",
+                desc: "Traditional charm with organic landscaping"
+              }, {
+                image: woodenTimberHouse,
+                title: "Timber Frame Home",
+                desc: "Sustainable wood construction with modern design"
+              }, {
+                image: woodenInteriorLiving,
+                title: "Natural Interior Warmth",
+                desc: "Wooden interiors filled with natural light"
+              }, {
+                image: jungleBrickHome,
+                title: "Jungle Retreat",
+                desc: "Brick and nature in perfect harmony"
+              }, {
+                image: modernNatureHome,
+                title: "Modern Nature Living",
+                desc: "Contemporary design embracing natural surroundings"
+              }, {
+                image: timberDeckHouse,
+                title: "Timber Deck Home",
+                desc: "Outdoor living with sustainable materials"
               }].map((slide, idx) => <CarouselItem key={idx} className="md:basis-1/2 lg:basis-1/3">
                     <div className="group relative overflow-hidden rounded-3xl shadow-2xl hover:shadow-emerald-500/20 transition-all duration-500 hover:scale-[1.02] border border-emerald-500/10">
                       <div className="aspect-video overflow-hidden">
