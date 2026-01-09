@@ -271,12 +271,9 @@ const ThreeDPrinting = () => {
             gradient: "from-cyan-600 to-sky-600",
             bgGradient: "from-cyan-500/10 to-sky-500/10",
             borderColor: "border-cyan-500/30 hover:border-cyan-400/60"
-          }].map((feature, idx) => (
-            <div 
-              key={idx} 
-              className={`group relative overflow-hidden rounded-2xl p-8 text-center transition-all duration-500 hover:-translate-y-2 hover:scale-[1.02] animate-fade-in backdrop-blur-md border ${feature.borderColor} bg-gradient-to-br ${feature.bgGradient} bg-slate-900/50 hover:shadow-2xl hover:shadow-red-500/10`} 
-              style={{ animationDelay: `${idx * 0.1}s` }}
-            >
+          }].map((feature, idx) => <div key={idx} className={`group relative overflow-hidden rounded-2xl p-8 text-center transition-all duration-500 hover:-translate-y-2 hover:scale-[1.02] animate-fade-in backdrop-blur-md border ${feature.borderColor} bg-gradient-to-br ${feature.bgGradient} bg-slate-900/50 hover:shadow-2xl hover:shadow-red-500/10`} style={{
+            animationDelay: `${idx * 0.1}s`
+          }}>
                 {/* Glow effect on hover */}
                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-gradient-to-br from-white/5 to-transparent" />
                 
@@ -289,8 +286,7 @@ const ThreeDPrinting = () => {
                   </h3>
                   <div className="mt-4 h-1 w-16 bg-gradient-to-r from-transparent via-primary to-transparent mx-auto opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 </div>
-              </div>
-            ))}
+              </div>)}
           </div>
 
           <div className="rounded-3xl overflow-hidden shadow-2xl animate-fade-in">
@@ -489,14 +485,14 @@ const ThreeDPrinting = () => {
                 <div className="h-48 overflow-hidden">
                   <img src={item.image} alt={item.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
                 </div>
-                <div className="p-8">
+                <div className="p-8 bg-popover-foreground">
                   <div className={`bg-gradient-to-br ${item.color} w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
                     <item.icon className="w-8 h-8 text-white" />
                   </div>
-                  <h4 className="text-xl font-bold mb-3 text-foreground group-hover:text-primary transition-colors">
+                  <h4 className="text-xl font-bold mb-3 transition-colors text-secondary-foreground">
                     {item.title}
                   </h4>
-                  <p className="text-foreground/70 leading-relaxed">{item.desc}</p>
+                  <p className="leading-relaxed text-primary-foreground">{item.desc}</p>
                 </div>
               </div>)}
           </div>
@@ -596,11 +592,7 @@ const ThreeDPrinting = () => {
             animationDelay: `${idx * 0.1}s`
           }}>
                 <div className="rounded-2xl overflow-hidden mb-6">
-                  <img 
-                    src={item.image} 
-                    alt={item.title}
-                    className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
+                  <img src={item.image} alt={item.title} className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="bg-background/50 w-14 h-14 rounded-xl flex items-center justify-center mx-auto mb-6">
                   <item.icon className="w-7 h-7 text-primary" />
