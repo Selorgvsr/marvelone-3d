@@ -915,7 +915,7 @@ const ThreeDPrinting = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-12 animate-fade-in">
             <h3 className="text-4xl md:text-5xl font-bold mb-4">
-              Quality Control & <span className="text-emerald-500">Completion</span>
+              Quality Control & <span className="text-secondary">Completion</span>
             </h3>
             <p className="text-xl text-foreground/70 max-w-3xl mx-auto">
               Final testing, certification, and digital twin creation
@@ -938,7 +938,7 @@ const ThreeDPrinting = () => {
               desc: "Green building certification and energy efficiency ratings"
             }].map((test, idx) => <div key={idx} style={{
               animationDelay: `${idx * 0.1}s`
-            }} className="bg-gradient-to-br from-green-500/10 via-background to-emerald-500/10 border border-green-500/20 rounded-2xl p-8 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 animate-fade-in bg-emerald-500">
+            }} className="bg-gradient-to-br from-green-500/10 via-background to-emerald-500/10 border border-green-500/20 rounded-2xl p-8 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 animate-fade-in bg-secondary">
                   <div className="bg-green-500/20 w-14 h-14 rounded-xl flex items-center justify-center mb-6 mx-auto">
                     <test.icon className="w-7 h-7 text-green-400" />
                   </div>
