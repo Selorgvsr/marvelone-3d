@@ -39,6 +39,7 @@ import woodenTimberHouse from "@/assets/wooden-timber-house.jpg";
 import woodenInteriorLiving from "@/assets/wooden-interior-living.jpg";
 import jungleBrickHome from "@/assets/jungle-brick-home.jpg";
 import modernNatureHome from "@/assets/modern-nature-home.png";
+import mediterraneanTerraceHome from "@/assets/mediterranean-terrace-home.jpg";
 import timberDeckHouse from "@/assets/timber-deck-house.jpg";
 import robotElectricalPlumbing from "@/assets/robot-electrical-plumbing.jpg";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
@@ -1057,9 +1058,9 @@ const ThreeDPrinting = () => {
                 title: "Garden Cottage Living",
                 desc: "Traditional charm with organic landscaping"
               }, {
-                image: woodenTimberHouse,
-                title: "Timber Frame Home",
-                desc: "Sustainable wood construction with modern design"
+                image: mediterraneanTerraceHome,
+                title: "Mediterranean Terrace",
+                desc: "Classic terracotta style with lush greenery"
               }, {
                 image: woodenInteriorLiving,
                 title: "Natural Interior Warmth",
