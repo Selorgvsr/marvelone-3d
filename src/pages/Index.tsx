@@ -75,8 +75,8 @@ const Index = () => {
         <div className="absolute top-0 left-0 w-80 h-80 bg-primary/5 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2" />
         <div className="absolute bottom-0 right-0 w-96 h-96 bg-accent/5 rounded-full blur-3xl translate-x-1/2 translate-y-1/2" />
         
-        <div className="container mx-auto px-4 relative z-10 max-w-full">
-          <div className="w-full">
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-5xl mx-auto">
             {/* Section Header */}
             <div className="text-center mb-12 animate-fade-in">
               <div className="flex items-center justify-center gap-3 mb-6">
@@ -126,7 +126,7 @@ const Index = () => {
 
                 {/* Mission Statement */}
                 <div className="relative bg-gradient-to-r from-primary/10 via-accent/10 to-primary/10 rounded-xl p-6 border border-primary/20">
-                  <p className="text-center font-medium italic text-primary-foreground">
+                  <p className="text-center italic text-primary-foreground font-semibold">
                     "Modernizing the construction industry through innovation, efficiency, and a commitment to long-term ecological value."
                   </p>
                 </div>
