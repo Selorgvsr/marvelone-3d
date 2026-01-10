@@ -75,8 +75,8 @@ const Index = () => {
         <div className="absolute top-0 left-0 w-80 h-80 bg-primary/5 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2" />
         <div className="absolute bottom-0 right-0 w-96 h-96 bg-accent/5 rounded-full blur-3xl translate-x-1/2 translate-y-1/2" />
         
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-5xl mx-auto">
+        <div className="container mx-auto px-4 relative z-10 max-w-full">
+          <div className="w-full">
             {/* Section Header */}
             <div className="text-center mb-12 animate-fade-in">
               <div className="flex items-center justify-center gap-3 mb-6">
