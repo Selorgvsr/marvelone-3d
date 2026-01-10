@@ -131,7 +131,7 @@ const Projects = () => {
         <div className="absolute inset-0 bg-cover bg-center" style={{
         backgroundImage: `url(${projectsHero})`
       }}>
-          <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/30 to-background"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/10 to-background"></div>
         </div>
         <div className="relative z-10 container mx-auto px-4 text-center">
           <h1 className={`text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 transition-all duration-1000 ${heroSection.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
