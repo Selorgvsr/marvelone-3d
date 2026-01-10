@@ -97,22 +97,27 @@ const Index = () => {
               <div className="relative bg-card/80 backdrop-blur-sm border border-border/50 rounded-2xl p-8 md:p-12 shadow-lg">
                 {/* Icon Row */}
                 <div className="flex flex-wrap justify-center gap-6 mb-8">
-                  {[
-                    { icon: "🏗️", label: "Sustainable Building" },
-                    { icon: "🤖", label: "Automated Tech" },
-                    { icon: "🌿", label: "Eco-Friendly" },
-                    { icon: "🏠", label: "Smart Living" },
-                  ].map((item, index) => (
-                    <div key={index} className="flex items-center gap-2 px-4 py-2 bg-muted/50 rounded-full border border-border/30">
+                  {[{
+                  icon: "🏗️",
+                  label: "Sustainable Building"
+                }, {
+                  icon: "🤖",
+                  label: "Automated Tech"
+                }, {
+                  icon: "🌿",
+                  label: "Eco-Friendly"
+                }, {
+                  icon: "🏠",
+                  label: "Smart Living"
+                }].map((item, index) => <div key={index} className="flex items-center gap-2 px-4 py-2 bg-muted/50 rounded-full border border-border/30">
                       <span className="text-xl">{item.icon}</span>
                       <span className="text-sm font-medium text-muted-foreground">{item.label}</span>
-                    </div>
-                  ))}
+                    </div>)}
                 </div>
 
                 {/* Main Description */}
                 <p className="text-lg md:text-xl text-center leading-relaxed text-foreground/90 mb-8">
-                  <span className="font-semibold text-primary">Marvelone 3D</span> is a forward-thinking construction and architectural firm that specializes in sustainable building practices and automated technology. The company provides a diverse range of services, including the development of <span className="font-medium text-accent">3D-printed residences</span>, <span className="font-medium text-accent">high-rise skyscrapers</span>, and <span className="font-medium text-accent">organic homes</span> that emphasize environmental harmony.
+                  <span className="font-semibold text-teal-500">Marvelone 3D</span> is a forward-thinking construction and architectural firm that specializes in sustainable building practices and automated technology. The company provides a diverse range of services, including the development of <span className="font-medium text-accent">3D-printed residences</span>, <span className="font-medium text-accent">high-rise skyscrapers</span>, and <span className="font-medium text-accent">organic homes</span> that emphasize environmental harmony.
                 </p>
 
                 <p className="text-base md:text-lg text-center leading-relaxed text-muted-foreground mb-8">
@@ -128,17 +133,22 @@ const Index = () => {
 
                 {/* Bottom Stats */}
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-10">
-                  {[
-                    { value: "100+", label: "Projects Delivered" },
-                    { value: "50%", label: "Less Waste" },
-                    { value: "3x", label: "Faster Building" },
-                    { value: "100%", label: "Eco-Certified" },
-                  ].map((stat, index) => (
-                    <div key={index} className="text-center p-4">
+                  {[{
+                  value: "100+",
+                  label: "Projects Delivered"
+                }, {
+                  value: "50%",
+                  label: "Less Waste"
+                }, {
+                  value: "3x",
+                  label: "Faster Building"
+                }, {
+                  value: "100%",
+                  label: "Eco-Certified"
+                }].map((stat, index) => <div key={index} className="text-center p-4">
                       <div className="text-2xl md:text-3xl font-bold text-primary mb-1">{stat.value}</div>
                       <div className="text-sm text-muted-foreground">{stat.label}</div>
-                    </div>
-                  ))}
+                    </div>)}
                 </div>
               </div>
             </div>
