@@ -32,7 +32,7 @@ const ConstructionTech = () => {
         <div className="absolute inset-0 bg-cover bg-center" style={{
         backgroundImage: `url(${constructionTechHero})`
       }}>
-          <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/25 to-background"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/10 to-background"></div>
         </div>
         <div className="relative z-10 container mx-auto px-4 text-center">
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
