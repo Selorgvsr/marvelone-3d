@@ -94,7 +94,7 @@ const Index = () => {
             {/* Content Card */}
             <div className="relative group">
               <div className="absolute -inset-1 bg-gradient-to-r from-primary via-accent to-primary rounded-2xl blur-sm opacity-20 group-hover:opacity-30 transition-opacity duration-500" />
-              <div className="relative backdrop-blur-sm border border-border/50 rounded-2xl p-8 md:p-12 shadow-lg bg-popover-foreground">
+              <div className="relative backdrop-blur-sm border border-border/50 rounded-2xl p-8 md:p-16 shadow-lg bg-popover-foreground w-full">
                 {/* Icon Row */}
                 <div className="flex flex-wrap justify-center gap-6 mb-8">
                   {[{
