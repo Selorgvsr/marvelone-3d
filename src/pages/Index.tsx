@@ -132,11 +132,8 @@ const Index = () => {
                 </div>
 
                 {/* Bottom Stats */}
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-10">
+                <div className="grid grid-cols-3 gap-4 mt-10">
                   {[{
-                  value: "100+",
-                  label: "Projects Delivered"
-                }, {
                   value: "50%",
                   label: "Less Waste"
                 }, {
