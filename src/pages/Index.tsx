@@ -94,7 +94,7 @@ const Index = () => {
             {/* Content Card */}
             <div className="relative group">
               <div className="absolute -inset-1 bg-gradient-to-r from-primary via-accent to-primary rounded-2xl blur-sm opacity-20 group-hover:opacity-30 transition-opacity duration-500" />
-              <div className="relative bg-card/80 backdrop-blur-sm border border-border/50 rounded-2xl p-8 md:p-12 shadow-lg">
+              <div className="relative backdrop-blur-sm border border-border/50 rounded-2xl p-8 md:p-12 shadow-lg bg-popover-foreground">
                 {/* Icon Row */}
                 <div className="flex flex-wrap justify-center gap-6 mb-8">
                   {[{
@@ -111,22 +111,22 @@ const Index = () => {
                   label: "Smart Living"
                 }].map((item, index) => <div key={index} className="flex items-center gap-2 px-4 py-2 bg-muted/50 rounded-full border border-border/30">
                       <span className="text-xl">{item.icon}</span>
-                      <span className="text-sm font-medium text-muted-foreground">{item.label}</span>
+                      <span className="text-sm font-medium text-stone-50">{item.label}</span>
                     </div>)}
                 </div>
 
                 {/* Main Description */}
-                <p className="text-lg md:text-xl text-center leading-relaxed text-foreground/90 mb-8">
+                <p className="text-lg md:text-xl text-center leading-relaxed mb-8 text-primary-foreground">
                   <span className="font-semibold text-teal-500">Marvelone 3D</span> is a forward-thinking construction and architectural firm that specializes in sustainable building practices and automated technology. The company provides a diverse range of services, including the development of <span className="font-medium text-accent">3D-printed residences</span>, <span className="font-medium text-accent">high-rise skyscrapers</span>, and <span className="font-medium text-accent">organic homes</span> that emphasize environmental harmony.
                 </p>
 
-                <p className="text-base md:text-lg text-center leading-relaxed mb-8 text-popover-foreground">
+                <p className="text-base md:text-lg text-center leading-relaxed mb-8 text-primary-foreground">
                   Our approach integrates smart interior automation with eco-friendly materials to create living spaces that are both functional and wellness-oriented. By utilizing robotic construction systems and streamlined project management, we deliver high-precision structures with minimal waste.
                 </p>
 
                 {/* Mission Statement */}
                 <div className="relative bg-gradient-to-r from-primary/10 via-accent/10 to-primary/10 rounded-xl p-6 border border-primary/20">
-                  <p className="text-center text-foreground font-medium italic">
+                  <p className="text-center font-medium italic text-primary-foreground">
                     "Modernizing the construction industry through innovation, efficiency, and a commitment to long-term ecological value."
                   </p>
                 </div>
@@ -144,7 +144,7 @@ const Index = () => {
                   label: "Eco-Certified"
                 }].map((stat, index) => <div key={index} className="text-center p-4">
                       <div className="text-2xl md:text-3xl font-bold text-primary mb-1">{stat.value}</div>
-                      <div className="text-sm text-muted-foreground">{stat.label}</div>
+                      <div className="text-sm text-destructive-foreground">{stat.label}</div>
                     </div>)}
                 </div>
               </div>
