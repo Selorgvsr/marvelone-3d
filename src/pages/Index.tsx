@@ -201,13 +201,13 @@ const Index = () => {
 
       {/* Featured Projects */}
       <section className="py-20 bg-background">
-        <div className="container mx-auto px-4 bg-slate-600">
+        <div className="container mx-auto px-4 bg-secondary-foreground">
           <div className="text-center mb-16">
             <div className="w-24 h-1 bg-gradient-primary mx-auto mb-6 rounded-full" />
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
               Featured Projects
             </h2>
-            <p className="max-w-2xl mx-auto text-slate-300">
+            <p className="max-w-2xl mx-auto text-accent-foreground">
               Showcasing our excellence in delivering transformative spaces
             </p>
           </div>
