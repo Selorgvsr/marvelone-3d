@@ -57,7 +57,7 @@ const ConstructionTech = () => {
       <Benefits />
 
       {/* Section 3: Phase 1 */}
-      <PhaseOne className="bg-yellow-100" />
+      <PhaseOne className="bg-gray-400" />
 
       {/* Section 4: Phase 2 */}
       <PhaseTwo className="bg-emerald-100" />
