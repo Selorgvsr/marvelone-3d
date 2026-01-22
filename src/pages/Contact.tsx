@@ -212,7 +212,7 @@ const Contact = () => {
 
                   <Button type="submit" className="w-full h-14 text-lg font-semibold bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white shadow-lg shadow-emerald-500/30 hover:shadow-emerald-500/50 transition-all bg-red-600 hover:bg-red-500">
                     <Calendar className="w-5 h-5 mr-2" />
-                    Schedule Free Consultation
+                    Schedule Consultation
                   </Button>
 
                   <div className="text-center pt-4 border-t border-border/30">
