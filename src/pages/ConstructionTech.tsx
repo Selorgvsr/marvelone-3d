@@ -57,7 +57,7 @@ const ConstructionTech = () => {
       <Benefits />
 
       {/* Section 3: Phase 1 */}
-      <PhaseOne className="bg-gray-400" />
+      <PhaseOne className="bg-destructive-foreground" />
 
       {/* Section 4: Phase 2 */}
       <PhaseTwo className="bg-emerald-100" />
@@ -207,9 +207,9 @@ const Benefits = () => {
     description: "AI monitors and tracks every operation"
   }];
   return <section ref={ref} className="py-24 bg-background">
-      <div className="container mx-auto px-4 bg-neutral-950">
+      <div className="container mx-auto px-4 bg-primary-foreground">
         <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-slate-50">
+          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-popover-foreground">
             Benefits of <span className="text-emerald-500">Robotic Construction</span>
           </h2>
         </div>
