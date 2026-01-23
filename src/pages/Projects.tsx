@@ -321,14 +321,16 @@ const Projects = () => {
             </p>
           </div>
 
-          <Button 
-            onClick={() => navigate("/contact")}
-            variant="hero"
-            size="lg"
-            className="px-12 bg-teal-600 hover:bg-teal-500"
-          >
-            Contact Us
-          </Button>
+          <div className="flex justify-center">
+            <Button 
+              onClick={() => navigate("/contact")}
+              variant="hero"
+              size="lg"
+              className="px-12 bg-teal-600 hover:bg-teal-500"
+            >
+              Contact Us
+            </Button>
+          </div>
         </div>
       </section>
 
