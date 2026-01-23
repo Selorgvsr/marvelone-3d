@@ -1,10 +1,7 @@
-import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Card } from "@/components/ui/card";
 import { CheckCircle2, Phone, Mail } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
@@ -12,23 +9,13 @@ import aboutHero from "@/assets/about-hero.jpg";
 import futureLiving from "@/assets/future-living.jpg";
 import innovationExpertise from "@/assets/innovation-expertise.jpg";
 const AboutUs = () => {
+  const navigate = useNavigate();
   const heroAnimation = useScrollAnimation();
   const buildingAnimation = useScrollAnimation();
   const revolutionAnimation = useScrollAnimation();
   const industryAnimation = useScrollAnimation();
   const visionAnimation = useScrollAnimation();
   const contactAnimation = useScrollAnimation();
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    city: "",
-    projectType: "",
-    message: ""
-  });
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    console.log("Form submitted:", formData);
-  };
   return <div className="min-h-screen bg-background">
       <Header />
       
@@ -376,68 +363,17 @@ const AboutUs = () => {
               </p>
             </div>
 
-            <Card className="p-8 bg-emerald-100">
-              <form onSubmit={handleSubmit} className="space-y-6 bg-zinc-50">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  <div>
-                    <label className="block text-sm font-medium mb-2">Full Name</label>
-                    <Input placeholder="Enter your name" value={formData.name} onChange={e => setFormData({
-                    ...formData,
-                    name: e.target.value
-                  })} required />
-                  </div>
-                  <div>
-                    <label className="block text-sm font-medium mb-2">Email</label>
-                    <Input type="email" placeholder="your@email.com" value={formData.email} onChange={e => setFormData({
-                    ...formData,
-                    email: e.target.value
-                  })} required />
-                  </div>
-                </div>
+            <div className="flex flex-col items-center gap-8">
+              <Button 
+                onClick={() => navigate("/contact")}
+                variant="hero"
+                size="lg"
+                className="px-12 bg-teal-600 hover:bg-teal-500"
+              >
+                Contact Us
+              </Button>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  <div>
-                    <label className="block text-sm font-medium mb-2">City</label>
-                    <Input placeholder="Your city" value={formData.city} onChange={e => setFormData({
-                    ...formData,
-                    city: e.target.value
-                  })} required />
-                  </div>
-                  <div>
-                    <label className="block text-sm font-medium mb-2">Project Type</label>
-                    <Select value={formData.projectType} onValueChange={value => setFormData({
-                    ...formData,
-                    projectType: value
-                  })}>
-                      <SelectTrigger>
-                        <SelectValue placeholder="Select project type" />
-                      </SelectTrigger>
-                      <SelectContent>
-                        <SelectItem value="residential">Residential</SelectItem>
-                        <SelectItem value="commercial">Commercial</SelectItem>
-                        <SelectItem value="mid-rise">Mid-Rise</SelectItem>
-                        <SelectItem value="high-rise">High-Rise</SelectItem>
-                        <SelectItem value="organic">Organic Homes</SelectItem>
-                        <SelectItem value="interior">Interior Design</SelectItem>
-                      </SelectContent>
-                    </Select>
-                  </div>
-                </div>
-
-                <div>
-                  <label className="block text-sm font-medium mb-2">Project Details</label>
-                  <Textarea placeholder="Tell us about your project vision, requirements, and timeline..." rows={5} value={formData.message} onChange={e => setFormData({
-                  ...formData,
-                  message: e.target.value
-                })} required />
-                </div>
-
-                <Button type="submit" className="w-full bg-[#10b981] hover:bg-[#059669] text-white py-6 text-lg">
-                  Submit Your Inquiry →
-                </Button>
-              </form>
-
-              <div className="mt-8 pt-8 border-t grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 bg-[#10b981]/10 rounded-lg flex items-center justify-center">
                     <Phone className="w-5 h-5 text-[#10b981]" />
@@ -457,7 +393,7 @@ const AboutUs = () => {
                   </div>
                 </div>
               </div>
-            </Card>
+            </div>
           </div>
         </div>
       </section>
