@@ -404,9 +404,7 @@ const PhaseTwo = ({
           </Carousel>
 
           {/* Dot Indicators */}
-          <div className="flex justify-center gap-2 mt-8">
-            {workflowSteps.map((_, index) => <button key={index} className={`h-2.5 rounded-full transition-all duration-300 ${index === currentSlide ? 'w-8 bg-emerald-500' : 'w-2.5 bg-slate-300 hover:bg-slate-400'}`} onClick={() => setCurrentSlide(index)} aria-label={`Go to slide ${index + 1}`} />)}
-          </div>
+          
         </div>
       </div>
     </section>;
