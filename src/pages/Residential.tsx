@@ -609,7 +609,7 @@ Time-tested construction method offering excellent thermal properties.
       </section>
 
       {/* Contact Form */}
-      <ContactForm />
+      
 
       {/* Footer */}
       <Footer />
