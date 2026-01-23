@@ -28,8 +28,8 @@ const ContactForm = () => {
                   <Phone className="w-6 h-6 text-primary-foreground" />
                 </div>
                 <div>
-                  <p className="text-sm text-muted-foreground">Call us</p>
-                  <p className="font-semibold text-foreground">+91 9444126240</p>
+                  <p className="text-sm text-muted">Call us</p>
+                  <p className="font-semibold text-secondary-foreground">+91 9444126240</p>
                 </div>
               </div>
               <div className="flex items-center gap-4">
@@ -37,8 +37,8 @@ const ContactForm = () => {
                   <Mail className="w-6 h-6 text-primary-foreground" />
                 </div>
                 <div>
-                  <p className="text-sm text-muted-foreground">Email us</p>
-                  <p className="font-semibold text-foreground">shekar@marvelone3d.com</p>
+                  <p className="text-sm text-muted">Email us</p>
+                  <p className="font-semibold text-secondary-foreground">shekar@marvelone3d.com</p>
                 </div>
               </div>
             </div>
