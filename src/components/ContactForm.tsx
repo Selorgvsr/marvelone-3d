@@ -1,12 +1,9 @@
 import { Button } from "@/components/ui/button";
 import { Mail, Phone } from "lucide-react";
 import { useNavigate } from "react-router-dom";
-
 const ContactForm = () => {
   const navigate = useNavigate();
-
-  return (
-    <section className="py-20 bg-gradient-to-b from-[#0c1e47] to-[#1e3a8a]">
+  return <section className="py-20 bg-gradient-to-b from-[#0c1e47] to-[#1e3a8a]">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
@@ -20,12 +17,7 @@ const ContactForm = () => {
 
           <div className="bg-card/95 backdrop-blur-sm rounded-2xl shadow-2xl p-8 border border-border/30">
             <div className="text-center">
-              <Button
-                onClick={() => navigate("/contact")}
-                variant="hero"
-                size="lg"
-                className="px-12 bg-teal-600 hover:bg-teal-500"
-              >
+              <Button onClick={() => navigate("/contact")} variant="hero" size="lg" className="px-12 bg-red-500 hover:bg-red-400">
                 Contact Us
               </Button>
             </div>
@@ -53,8 +45,6 @@ const ContactForm = () => {
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default ContactForm;
