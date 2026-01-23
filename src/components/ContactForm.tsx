@@ -15,7 +15,7 @@ const ContactForm = () => {
             </p>
           </div>
 
-          <div className="bg-card/95 backdrop-blur-sm rounded-2xl shadow-2xl p-8 border border-border/30">
+          <div className="p-8">
             <div className="text-center">
               <Button onClick={() => navigate("/contact")} variant="hero" size="lg" className="px-12 bg-red-500 hover:bg-red-400">
                 Contact Us
