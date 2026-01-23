@@ -1,13 +1,9 @@
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
+import { useNavigate } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Card } from "@/components/ui/card";
-import { useToast } from "@/hooks/use-toast";
-import { useState } from "react";
 
 // Import images
 import projectsHero from "@/assets/projects-hero.jpg";
@@ -33,36 +29,13 @@ import organic1 from "@/assets/organic-1.png";
 import organic2 from "@/assets/organic-2.png";
 import organic3 from "@/assets/organic-3.jpg";
 const Projects = () => {
+  const navigate = useNavigate();
   const heroSection = useScrollAnimation();
   const printedSection = useScrollAnimation();
   const commercialSection = useScrollAnimation();
   const residentialSection = useScrollAnimation();
   const organicSection = useScrollAnimation();
   const contactSection = useScrollAnimation();
-  const {
-    toast
-  } = useToast();
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    phone: "",
-    projectType: "",
-    message: ""
-  });
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    toast({
-      title: "Message Sent!",
-      description: "We'll get back to you within 24 hours."
-    });
-    setFormData({
-      name: "",
-      email: "",
-      phone: "",
-      projectType: "",
-      message: ""
-    });
-  };
 
   // 3D Printed Projects Gallery
   const printedProjects = [{
@@ -348,69 +321,14 @@ const Projects = () => {
             </p>
           </div>
 
-          <Card className="max-w-3xl mx-auto p-8 bg-background/95 backdrop-blur-sm shadow-glow">
-            <form onSubmit={handleSubmit} className="space-y-6">
-              <div className="grid md:grid-cols-2 gap-6">
-                <div className="space-y-2">
-                  <label className="text-sm font-medium text-foreground">Full Name</label>
-                  <Input required value={formData.name} onChange={e => setFormData({
-                  ...formData,
-                  name: e.target.value
-                })} placeholder="Your name" className="border-border bg-background" />
-                </div>
-                
-                <div className="space-y-2">
-                  <label className="text-sm font-medium text-foreground">Email</label>
-                  <Input type="email" required value={formData.email} onChange={e => setFormData({
-                  ...formData,
-                  email: e.target.value
-                })} placeholder="your.email@example.com" className="border-border bg-background" />
-                </div>
-              </div>
-
-              <div className="grid md:grid-cols-2 gap-6">
-                <div className="space-y-2">
-                  <label className="text-sm font-medium text-foreground">Phone Number</label>
-                  <Input type="tel" required value={formData.phone} onChange={e => setFormData({
-                  ...formData,
-                  phone: e.target.value
-                })} className="border-border bg-background" placeholder="+91 " />
-                </div>
-                
-                <div className="space-y-2">
-                  <label className="text-sm font-medium text-foreground">Project Type</label>
-                  <Select value={formData.projectType} onValueChange={value => setFormData({
-                  ...formData,
-                  projectType: value
-                })}>
-                    <SelectTrigger className="border-border bg-background">
-                      <SelectValue placeholder="Select project type" />
-                    </SelectTrigger>
-                    <SelectContent>
-                      <SelectItem value="3d-printing">3D Printing Home</SelectItem>
-                      <SelectItem value="residential">Residential</SelectItem>
-                      <SelectItem value="mid-rise">Mid-Rise</SelectItem>
-                      <SelectItem value="high-rise">High-Rise</SelectItem>
-                      <SelectItem value="interior">Interior Design</SelectItem>
-                      <SelectItem value="organic">Organic Homes</SelectItem>
-                    </SelectContent>
-                  </Select>
-                </div>
-              </div>
-
-              <div className="space-y-2">
-                <label className="text-sm font-medium text-foreground">Project Details</label>
-                <Textarea required value={formData.message} onChange={e => setFormData({
-                ...formData,
-                message: e.target.value
-              })} placeholder="Tell us about your project requirements..." rows={5} className="border-border bg-background" />
-              </div>
-
-              <Button type="submit" size="lg" className="w-full bg-primary hover:bg-primary/90 text-primary-foreground shadow-glow">
-                Schedule a Consultation
-              </Button>
-            </form>
-          </Card>
+          <Button 
+            onClick={() => navigate("/contact")}
+            variant="hero"
+            size="lg"
+            className="px-12 bg-teal-600 hover:bg-teal-500"
+          >
+            Contact Us
+          </Button>
         </div>
       </section>
 
