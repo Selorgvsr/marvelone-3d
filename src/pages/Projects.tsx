@@ -322,12 +322,7 @@ const Projects = () => {
           </div>
 
           <div className="flex justify-center">
-            <Button 
-              onClick={() => navigate("/contact")}
-              variant="hero"
-              size="lg"
-              className="px-12 bg-teal-600 hover:bg-teal-500"
-            >
+            <Button onClick={() => navigate("/contact")} variant="hero" size="lg" className="px-12 bg-red-500 hover:bg-red-400">
               Contact Us
             </Button>
           </div>
