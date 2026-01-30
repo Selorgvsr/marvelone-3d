@@ -368,26 +368,7 @@ const AboutUs = () => {
                 Contact Us
               </Button>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 bg-[#10b981]/10 rounded-lg flex items-center justify-center">
-                    <Phone className="w-5 h-5 text-[#10b981]" />
-                  </div>
-                  <div>
-                    <p className="text-sm font-medium">Call Us</p>
-                    <p className="text-sm text-muted-foreground">+91 9444126240  </p>
-                  </div>
-                </div>
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 bg-[#3b82f6]/10 rounded-lg flex items-center justify-center">
-                    <Mail className="w-5 h-5 text-[#3b82f6]" />
-                  </div>
-                  <div>
-                    <p className="text-sm font-medium">Email Us</p>
-                    <p className="text-sm text-muted-foreground">shekar@marvelone3d.com</p>
-                  </div>
-                </div>
-              </div>
+              
             </div>
           </div>
         </div>
