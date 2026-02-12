@@ -6,6 +6,7 @@ import ProcessTimeline from "@/components/ProcessTimeline";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import ContactForm from "@/components/ContactForm";
 import Footer from "@/components/Footer";
+import marveloneLogo from "@/assets/marvelone-logo.svg";
 import printing3d from "@/assets/3d-printing-homes.jpg";
 import residentials from "@/assets/residentials.jpg";
 import midRise from "@/assets/mid-rise.jpg";
@@ -70,85 +71,107 @@ const Index = () => {
       <Hero />
 
       {/* About Marvelone 3D Section */}
-      <section className="py-20 bg-gradient-to-br from-muted/50 via-background to-accent/5 relative overflow-hidden">
-        {/* Decorative Background Elements */}
-        <div className="absolute top-0 left-0 w-80 h-80 bg-primary/5 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2" />
-        <div className="absolute bottom-0 right-0 w-96 h-96 bg-accent/5 rounded-full blur-3xl translate-x-1/2 translate-y-1/2" />
-        
+      <section className="py-24 relative overflow-hidden bg-gradient-to-b from-foreground via-[hsl(210,24%,14%)] to-foreground">
+        {/* Animated Background Pattern */}
+        <div className="absolute inset-0">
+          <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-primary/10 rounded-full blur-[120px] animate-pulse" />
+          <div className="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-accent/10 rounded-full blur-[100px] animate-pulse" style={{ animationDelay: '1s' }} />
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-secondary/5 rounded-full blur-[150px]" />
+        </div>
+
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-5xl mx-auto">
-            {/* Section Header */}
-            <div className="text-center mb-12 animate-fade-in">
-              <div className="flex items-center justify-center gap-3 mb-6">
-                <div className="h-[2px] w-16 bg-gradient-to-r from-transparent to-primary rounded-full" />
-                <span className="text-primary font-semibold text-sm uppercase tracking-widest">Who We Are</span>
-                <div className="h-[2px] w-16 bg-gradient-to-l from-transparent to-primary rounded-full" />
-              </div>
-              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
-                <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
-                  Building Tomorrow's Vision
-                </span>
-              </h2>
-            </div>
-
-            {/* Content Card */}
+          {/* Logo Showcase Row */}
+          <div className="flex items-center justify-center gap-8 mb-16 animate-fade-in">
+            <div className="h-[1px] w-20 bg-gradient-to-r from-transparent to-primary/50" />
             <div className="relative group">
-              <div className="absolute -inset-1 bg-gradient-to-r from-primary via-accent to-primary rounded-2xl blur-sm opacity-20 group-hover:opacity-30 transition-opacity duration-500" />
-              <div className="relative backdrop-blur-sm border border-border/50 rounded-2xl p-8 md:p-16 shadow-lg bg-popover-foreground w-full">
-                {/* Icon Row */}
-                <div className="flex flex-wrap justify-center gap-6 mb-8">
-                  {[{
-                  icon: "🏗️",
-                  label: "Sustainable Building"
-                }, {
-                  icon: "🤖",
-                  label: "Automated Tech"
-                }, {
-                  icon: "🌿",
-                  label: "Eco-Friendly"
-                }, {
-                  icon: "🏠",
-                  label: "Smart Living"
-                }].map((item, index) => <div key={index} className="flex items-center gap-2 px-4 py-2 bg-muted/50 rounded-full border border-border/30">
-                      <span className="text-xl">{item.icon}</span>
-                      <span className="text-sm font-medium text-stone-50">{item.label}</span>
-                    </div>)}
-                </div>
+              <div className="absolute -inset-4 bg-primary/20 rounded-full blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
+              <img src={marveloneLogo} alt="Marvelone 3D" className="h-20 md:h-28 w-auto relative drop-shadow-[0_0_30px_hsla(178,68%,38%,0.3)]" />
+            </div>
+            <div className="h-[1px] w-20 bg-gradient-to-l from-transparent to-primary/50" />
+          </div>
 
-                {/* Main Description */}
-                <p className="text-lg md:text-xl text-center leading-relaxed mb-8 text-primary-foreground">
-                  <span className="font-semibold text-teal-500">Marvelone 3D</span> is a forward-thinking construction and architectural firm that specializes in sustainable building practices and automated technology. The company provides a diverse range of services, including the development of <span className="font-medium text-accent">3D-printed residences</span>, <span className="font-medium text-accent">high-rise skyscrapers</span>, and <span className="font-medium text-accent">organic homes</span> that emphasize environmental harmony.
+          {/* Title */}
+          <div className="text-center mb-16">
+            <span className="text-primary font-semibold text-xs uppercase tracking-[0.3em] mb-4 block">Who We Are</span>
+            <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground mb-3">
+              Building Tomorrow's
+            </h2>
+            <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-secondary bg-clip-text text-transparent">
+              Vision Today
+            </h2>
+          </div>
+
+          {/* Main Content Grid */}
+          <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+            {/* Left - Description with Logo watermark */}
+            <div className="relative">
+              <div className="absolute -top-8 -left-8 opacity-[0.03]">
+                <img src={marveloneLogo} alt="" className="w-64 h-64 object-contain" />
+              </div>
+              <div className="relative space-y-6">
+                <p className="text-lg leading-relaxed text-primary-foreground/80">
+                  <span className="font-bold text-primary text-xl">Marvelone 3D</span> is a forward-thinking construction and architectural firm that specializes in sustainable building practices and automated technology.
                 </p>
-
-                <p className="text-base md:text-lg text-center leading-relaxed mb-8 text-primary-foreground">
-                  Our approach integrates smart interior automation with eco-friendly materials to create living spaces that are both functional and wellness-oriented. By utilizing robotic construction systems and streamlined project management, we deliver high-precision structures with minimal waste.
+                <p className="text-base leading-relaxed text-primary-foreground/70">
+                  We provide a diverse range of services, including the development of <span className="text-accent font-medium">3D-printed residences</span>, <span className="text-accent font-medium">high-rise skyscrapers</span>, and <span className="text-accent font-medium">organic homes</span> that emphasize environmental harmony.
                 </p>
-
-                {/* Mission Statement */}
-                <div className="relative bg-gradient-to-r from-primary/10 via-accent/10 to-primary/10 rounded-xl p-6 border border-primary/20">
-                  <p className="text-center italic text-primary-foreground font-semibold">
-                    "Modernizing the construction industry through innovation, efficiency, and a commitment to long-term ecological value."
-                  </p>
-                </div>
-
-                {/* Bottom Stats */}
-                <div className="grid grid-cols-3 gap-4 mt-10">
-                  {[{
-                  value: "50%",
-                  label: "Less Waste"
-                }, {
-                  value: "3x",
-                  label: "Faster Building"
-                }, {
-                  value: "100%",
-                  label: "Eco-Certified"
-                }].map((stat, index) => <div key={index} className="text-center p-4">
-                      <div className="text-2xl md:text-3xl font-bold text-primary mb-1">{stat.value}</div>
-                      <div className="text-sm text-destructive-foreground">{stat.label}</div>
-                    </div>)}
-                </div>
+                <p className="text-base leading-relaxed text-primary-foreground/70">
+                  Our approach integrates smart interior automation with eco-friendly materials to create living spaces that are both functional and wellness-oriented.
+                </p>
               </div>
             </div>
+
+            {/* Right - Feature Cards */}
+            <div className="grid grid-cols-2 gap-4">
+              {[
+                { icon: "🏗️", label: "Sustainable Building", desc: "Eco-conscious methods" },
+                { icon: "🤖", label: "Automated Tech", desc: "Robotic precision" },
+                { icon: "🌿", label: "Eco-Friendly", desc: "Green materials" },
+                { icon: "🏠", label: "Smart Living", desc: "IoT integrated" },
+              ].map((item, index) => (
+                <div
+                  key={index}
+                  className="group relative rounded-2xl border border-primary/10 bg-primary-foreground/5 backdrop-blur-sm p-6 hover:border-primary/30 hover:bg-primary-foreground/10 transition-all duration-500 cursor-default"
+                >
+                  <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                  <div className="relative">
+                    <div className="text-3xl mb-3">{item.icon}</div>
+                    <h4 className="font-bold text-primary-foreground text-sm mb-1">{item.label}</h4>
+                    <p className="text-primary-foreground/50 text-xs">{item.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Quote Section with Logo */}
+          <div className="max-w-4xl mx-auto mb-16">
+            <div className="relative rounded-2xl border border-primary/20 bg-primary/5 backdrop-blur-sm p-8 md:p-12">
+              <div className="absolute top-4 right-4 opacity-10">
+                <img src={marveloneLogo} alt="" className="w-16 h-16 object-contain" />
+              </div>
+              <div className="text-5xl text-primary/30 mb-4">"</div>
+              <p className="text-xl md:text-2xl italic text-primary-foreground/90 font-light leading-relaxed">
+                Modernizing the construction industry through innovation, efficiency, and a commitment to long-term ecological value.
+              </p>
+            </div>
+          </div>
+
+          {/* Stats Row */}
+          <div className="max-w-4xl mx-auto grid grid-cols-3 gap-6">
+            {[
+              { value: "50%", label: "Less Waste", icon: "♻️" },
+              { value: "3x", label: "Faster Building", icon: "⚡" },
+              { value: "100%", label: "Eco-Certified", icon: "🌱" },
+            ].map((stat, index) => (
+              <div key={index} className="text-center group">
+                <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-primary/10 border border-primary/20 mb-4 group-hover:scale-110 transition-transform duration-300">
+                  <span className="text-lg">{stat.icon}</span>
+                </div>
+                <div className="text-3xl md:text-4xl font-bold text-primary mb-1">{stat.value}</div>
+                <div className="text-sm text-primary-foreground/50 uppercase tracking-wider">{stat.label}</div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
