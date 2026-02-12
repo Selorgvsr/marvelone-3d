@@ -8,21 +8,21 @@ import {
   Sheet,
   SheetContent,
   SheetTrigger,
-  SheetClose,
-} from "@/components/ui/sheet";
+  SheetClose } from
+"@/components/ui/sheet";
 
 const Header = () => {
   const location = useLocation();
   const navItems = ["3D Printing Home", "Construction Tech", "Interior", "Organic Homes", "Project"];
-  
+
   const getPath = (name: string) => {
     switch (name) {
-      case "3D Printing Home": return "/3d-printing-home";
-      case "Construction Tech": return "/construction-tech";
-      case "Interior": return "/interior";
-      case "Organic Homes": return "/organic-homes";
-      case "Project": return "/projects";
-      default: return "/";
+      case "3D Printing Home":return "/3d-printing-home";
+      case "Construction Tech":return "/construction-tech";
+      case "Interior":return "/interior";
+      case "Organic Homes":return "/organic-homes";
+      case "Project":return "/projects";
+      default:return "/";
     }
   };
 
@@ -48,24 +48,24 @@ const Header = () => {
 
           {/* Navigation Links - Desktop */}
           <nav className="hidden lg:flex items-center gap-2 xl:gap-3">
-            {navItems.map(item => {
-              const path = getPath(item);
-              const active = isActive(path);
-              return (
-                <Link 
-                  key={item} 
-                  to={path} 
-                  className={cn(
-                    "font-medium transition-all text-base px-4 py-2 rounded-md",
-                    active 
-                      ? "bg-primary text-primary-foreground" 
-                      : "text-foreground/80 hover:text-foreground hover:bg-accent"
-                  )}
-                >
+            {navItems.map((item) => {
+            const path = getPath(item);
+            const active = isActive(path);
+            return (
+              <Link
+                key={item}
+                to={path}
+                className={cn("transition-all text-base px-4 py-2 rounded-md font-semibold",
+
+                active ?
+                "bg-primary text-primary-foreground" :
+                "text-foreground/80 hover:text-foreground hover:bg-accent"
+                )}>
+
                   {item}
-                </Link>
-              );
-            })}
+                </Link>);
+
+          })}
           </nav>
 
           <div className="flex items-center gap-4">
@@ -85,25 +85,25 @@ const Header = () => {
               </SheetTrigger>
               <SheetContent side="right" className="w-[300px] sm:w-[350px]">
                 <nav className="flex flex-col gap-4 mt-8">
-                  {navItems.map(item => {
-                    const path = getPath(item);
-                    const active = isActive(path);
-                    return (
-                      <SheetClose asChild key={item}>
-                        <Link 
-                          to={path} 
-                          className={cn(
-                            "font-medium transition-all text-lg py-2 px-3 rounded-md border-b border-border",
-                            active 
-                              ? "bg-primary text-primary-foreground" 
-                              : "text-foreground/80 hover:text-foreground hover:bg-accent"
-                          )}
-                        >
+                  {navItems.map((item) => {
+                  const path = getPath(item);
+                  const active = isActive(path);
+                  return (
+                    <SheetClose asChild key={item}>
+                        <Link
+                        to={path}
+                        className={cn(
+                          "font-medium transition-all text-lg py-2 px-3 rounded-md border-b border-border",
+                          active ?
+                          "bg-primary text-primary-foreground" :
+                          "text-foreground/80 hover:text-foreground hover:bg-accent"
+                        )}>
+
                           {item}
                         </Link>
-                      </SheetClose>
-                    );
-                  })}
+                      </SheetClose>);
+
+                })}
                   <SheetClose asChild>
                     <Link to="/contact" className="mt-4">
                       <Button className="w-full text-primary-foreground font-medium rounded-md px-6 bg-destructive hover:bg-destructive/90 text-base">
