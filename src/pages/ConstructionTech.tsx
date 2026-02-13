@@ -206,26 +206,130 @@ const Benefits = () => {
     title: "Data-Driven",
     description: "AI monitors and tracks every operation"
   }];
-  return <section ref={ref} className="py-24 bg-background">
-      <div className="container mx-auto px-4 bg-primary-foreground">
+  return <section ref={ref} className="py-28 relative overflow-hidden bg-[#030712]">
+      {/* Animated background elements */}
+      <div className="absolute inset-0">
+        <div className="absolute top-0 left-1/4 w-96 h-96 bg-emerald-500/10 rounded-full blur-[120px] animate-float" />
+        <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-cyan-500/10 rounded-full blur-[100px] animate-float" style={{ animationDelay: '1.5s' }} />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-teal-500/5 rounded-full blur-[150px]" />
+        {/* Grid pattern */}
+        <div className="absolute inset-0 opacity-[0.03]" style={{ backgroundImage: 'linear-gradient(rgba(255,255,255,.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.1) 1px, transparent 1px)', backgroundSize: '60px 60px' }} />
+      </div>
+
+      <div className="container mx-auto px-4 relative z-10">
         <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-popover-foreground">
-            Benefits of <span className="text-emerald-500">Robotic Construction</span>
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 mb-6">
+            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+            <span className="text-emerald-400 text-sm font-semibold tracking-wider uppercase">Why Robotic Construction</span>
+          </div>
+          <h2 className="text-4xl md:text-6xl font-bold text-white mb-4">
+            Benefits of <span className="bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400 bg-clip-text text-transparent">Robotic Construction</span>
           </h2>
+          <p className="text-white/50 max-w-2xl mx-auto text-lg">Transforming the construction industry with precision, speed, and sustainability</p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-          {benefits.map((benefit, index) => <Card key={index} className={`group hover:scale-105 transition-all duration-500 border-secondary/20 bg-card/50 backdrop-blur-sm hover:shadow-glow hover:border-secondary/50 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{
-          transitionDelay: `${index * 100}ms`
-        }}>
-              <CardContent className="p-6 text-center bg-primary-foreground">
-              <div className="inline-block p-4 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-2xl mb-4 shadow-lg group-hover:shadow-glow transition-shadow duration-300">
-                  <benefit.icon className="w-8 h-8 text-white" />
+        {/* Bento Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 max-w-7xl mx-auto">
+          {/* Large featured card - Speed */}
+          <div className={`lg:col-span-2 lg:row-span-2 group relative rounded-3xl border border-white/10 bg-white/[0.03] backdrop-blur-sm p-8 overflow-hidden hover:border-emerald-500/40 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: '100ms' }}>
+            <div className="absolute top-0 right-0 w-64 h-64 bg-gradient-to-bl from-emerald-500/20 to-transparent rounded-full blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
+            <div className="relative z-10 h-full flex flex-col justify-between">
+              <div>
+                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center mb-6 shadow-lg shadow-emerald-500/30 group-hover:scale-110 transition-transform duration-500">
+                  <Clock className="w-8 h-8 text-white" />
                 </div>
-                <h3 className="text-xl font-bold mb-2 text-foreground">{benefit.title}</h3>
-                <p className="text-muted-foreground">{benefit.description}</p>
-              </CardContent>
-            </Card>)}
+                <h3 className="text-3xl font-bold text-white mb-3">{benefits[0].title}</h3>
+                <p className="text-white/60 text-lg leading-relaxed">{benefits[0].description}</p>
+              </div>
+              <div className="mt-8 flex items-end gap-4">
+                <span className="text-7xl font-black bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent">3-5×</span>
+                <span className="text-white/40 text-lg pb-3">Faster Build</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Precision */}
+          <div className={`group relative rounded-3xl border border-white/10 bg-white/[0.03] backdrop-blur-sm p-6 overflow-hidden hover:border-cyan-500/40 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: '200ms' }}>
+            <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+            <div className="relative z-10">
+              <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center mb-4 shadow-lg shadow-cyan-500/20 group-hover:scale-110 transition-transform duration-500">
+                <Cpu className="w-6 h-6 text-white" />
+              </div>
+              <h3 className="text-xl font-bold text-white mb-2">{benefits[1].title}</h3>
+              <p className="text-white/50 text-sm">{benefits[1].description}</p>
+              <div className="mt-4 text-3xl font-black text-cyan-400">±2mm</div>
+            </div>
+          </div>
+
+          {/* Safety */}
+          <div className={`group relative rounded-3xl border border-white/10 bg-white/[0.03] backdrop-blur-sm p-6 overflow-hidden hover:border-amber-500/40 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: '300ms' }}>
+            <div className="absolute inset-0 bg-gradient-to-br from-amber-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+            <div className="relative z-10">
+              <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-500 to-orange-600 flex items-center justify-center mb-4 shadow-lg shadow-amber-500/20 group-hover:scale-110 transition-transform duration-500">
+                <Shield className="w-6 h-6 text-white" />
+              </div>
+              <h3 className="text-xl font-bold text-white mb-2">{benefits[2].title}</h3>
+              <p className="text-white/50 text-sm">{benefits[2].description}</p>
+            </div>
+          </div>
+
+          {/* Cost Efficiency - wide */}
+          <div className={`lg:col-span-2 group relative rounded-3xl border border-white/10 bg-white/[0.03] backdrop-blur-sm p-6 overflow-hidden hover:border-violet-500/40 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: '400ms' }}>
+            <div className="absolute inset-0 bg-gradient-to-r from-violet-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+            <div className="relative z-10 flex items-center gap-6">
+              <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-violet-500 to-purple-600 flex items-center justify-center shadow-lg shadow-violet-500/20 group-hover:scale-110 transition-transform duration-500 shrink-0">
+                <DollarSign className="w-7 h-7 text-white" />
+              </div>
+              <div>
+                <h3 className="text-xl font-bold text-white mb-1">{benefits[3].title}</h3>
+                <p className="text-white/50 text-sm">{benefits[3].description}</p>
+              </div>
+              <div className="ml-auto text-4xl font-black bg-gradient-to-r from-violet-400 to-purple-400 bg-clip-text text-transparent shrink-0 hidden md:block">40%</div>
+            </div>
+          </div>
+
+          {/* Continuous Operation */}
+          <div className={`group relative rounded-3xl border border-white/10 bg-gradient-to-br from-emerald-500/20 to-teal-600/10 backdrop-blur-sm p-6 overflow-hidden hover:border-emerald-400/50 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: '500ms' }}>
+            <div className="relative z-10">
+              <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-emerald-400 to-green-600 flex items-center justify-center mb-4 shadow-lg shadow-emerald-500/20 group-hover:scale-110 group-hover:rotate-12 transition-all duration-500">
+                <Zap className="w-6 h-6 text-white" />
+              </div>
+              <h3 className="text-xl font-bold text-white mb-2">{benefits[4].title}</h3>
+              <p className="text-white/50 text-sm">{benefits[4].description}</p>
+              <div className="mt-3 text-2xl font-black text-emerald-400">24/7</div>
+            </div>
+          </div>
+
+          {/* Sustainability */}
+          <div className={`group relative rounded-3xl border border-white/10 bg-white/[0.03] backdrop-blur-sm p-6 overflow-hidden hover:border-green-500/40 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: '600ms' }}>
+            <div className="absolute inset-0 bg-gradient-to-br from-green-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+            <div className="relative z-10">
+              <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-green-500 to-emerald-600 flex items-center justify-center mb-4 shadow-lg shadow-green-500/20 group-hover:scale-110 transition-transform duration-500">
+                <Leaf className="w-6 h-6 text-white" />
+              </div>
+              <h3 className="text-xl font-bold text-white mb-2">{benefits[5].title}</h3>
+              <p className="text-white/50 text-sm">{benefits[5].description}</p>
+            </div>
+          </div>
+
+          {/* Data-Driven - wide */}
+          <div className={`lg:col-span-2 group relative rounded-3xl border border-white/10 bg-white/[0.03] backdrop-blur-sm p-6 overflow-hidden hover:border-blue-500/40 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: '700ms' }}>
+            <div className="absolute inset-0 bg-gradient-to-r from-blue-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+            <div className="relative z-10 flex items-center gap-6">
+              <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-blue-500/20 group-hover:scale-110 transition-transform duration-500 shrink-0">
+                <Database className="w-7 h-7 text-white" />
+              </div>
+              <div>
+                <h3 className="text-xl font-bold text-white mb-1">{benefits[6].title}</h3>
+                <p className="text-white/50 text-sm">{benefits[6].description}</p>
+              </div>
+              <div className="ml-auto hidden md:flex items-center gap-1">
+                {[...Array(5)].map((_, i) => (
+                  <div key={i} className="w-2 rounded-full bg-gradient-to-t from-blue-500 to-cyan-400" style={{ height: `${20 + i * 10}px` }} />
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>;
