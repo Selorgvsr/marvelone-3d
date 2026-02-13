@@ -305,92 +305,141 @@ const ThreeDPrinting = () => {
       {/* NEW COMPREHENSIVE SECTION: 3D PRINTING CONSTRUCTION */}
 
       {/* Title Section */}
-      <section className="py-20 bg-gradient-to-b from-background via-primary/10 to-accent/5 relative overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,rgba(59,130,246,0.1),transparent_50%),radial-gradient(circle_at_70%_50%,rgba(16,185,129,0.1),transparent_50%)]" />
-        <div className="container mx-auto px-4 relative z-10 bg-slate-950">
+      <section className="py-24 relative overflow-hidden bg-[#030712]">
+        {/* Animated background elements */}
+        <div className="absolute inset-0">
+          <div className="absolute top-20 left-10 w-72 h-72 bg-blue-500/10 rounded-full blur-[120px] animate-float" />
+          <div className="absolute bottom-20 right-10 w-96 h-96 bg-emerald-500/10 rounded-full blur-[150px] animate-float" style={{ animationDelay: '1.5s' }} />
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-cyan-500/5 rounded-full blur-[200px]" />
+          <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:60px_60px]" />
+        </div>
+
+        <div className="container mx-auto px-4 relative z-10">
+          {/* Header */}
           <div className="text-center mb-20 animate-fade-in">
-            <h2 className="text-5xl md:text-6xl font-bold mb-6">
-              <span className="bg-gradient-to-r from-blue-500 via-teal-500 to-cyan-500 bg-clip-text text-transparent">
-                Revolutionizing Construction
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-cyan-500/30 bg-cyan-500/10 mb-6">
+              <Zap className="w-4 h-4 text-cyan-400" />
+              <span className="text-cyan-300 text-sm font-medium tracking-wide uppercase">Next-Gen Technology</span>
+            </div>
+            <h2 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+              <span className="text-white">Revolutionizing</span>
+              <br />
+              <span className="bg-gradient-to-r from-cyan-400 via-blue-400 to-emerald-400 bg-clip-text text-transparent">
+                Construction
               </span>
             </h2>
-            <p className="text-2xl font-medium text-slate-200">The 3D Printing Advantage</p>
+            <p className="text-xl text-slate-400 max-w-2xl mx-auto">Discover the game-changing advantages of 3D-printed homes</p>
           </div>
 
-          {/* BENEFITS OF 3D-PRINTED HOMES */}
-          <div id="benefits" className="mb-20 bg-gray-900">
-            <h3 className="text-4xl font-bold text-center mb-12 animate-fade-in text-slate-50">
-              <span className="text-emerald-500">Benefits</span> of 3D-Printed Homes
-            </h3>
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-              {[{
-              icon: Clock,
-              title: "Speed",
-              desc: "3–5x faster than traditional construction",
-              color: "from-blue-500 to-cyan-500",
-              iconBg: "bg-blue-500/20",
-              textColor: "text-blue-400"
-            }, {
-              icon: DollarSign,
-              title: "Cost Savings",
-              desc: "30–40% less labor and material waste",
-              color: "from-green-500 to-emerald-500",
-              iconBg: "bg-green-500/20",
-              textColor: "text-green-400"
-            }, {
-              icon: Shield,
-              title: "Strength",
-              desc: "Monolithic structure with fewer joints",
-              color: "from-purple-500 to-violet-500",
-              iconBg: "bg-purple-500/20",
-              textColor: "text-purple-400"
-            }, {
-              icon: Layers,
-              title: "Design Freedom",
-              desc: "Complex curves and custom shapes easily built",
-              color: "from-orange-500 to-amber-500",
-              iconBg: "bg-orange-500/20",
-              textColor: "text-orange-400"
-            }, {
-              icon: Leaf,
-              title: "Eco-Friendly",
-              desc: "Lower carbon footprint, less cement and water",
-              color: "from-teal-500 to-green-500",
-              iconBg: "bg-teal-500/20",
-              textColor: "text-teal-400"
-            }, {
-              icon: Target,
-              title: "Precision",
-              desc: "±2 mm print accuracy",
-              color: "from-red-500 to-rose-500",
-              iconBg: "bg-red-500/20",
-              textColor: "text-red-400"
-            }, {
-              icon: Award,
-              title: "Durability",
-              desc: "80–100 years lifespan",
-              color: "from-yellow-500 to-orange-500",
-              iconBg: "bg-yellow-500/20",
-              textColor: "text-yellow-400"
-            }, {
-              icon: Gauge,
-              title: "Quality",
-              desc: "Consistent, precision-controlled results",
-              color: "from-cyan-500 to-blue-500",
-              iconBg: "bg-cyan-500/20",
-              textColor: "text-cyan-400"
-            }].map((benefit, idx) => <div key={idx} className="group relative overflow-hidden rounded-2xl p-6 bg-gradient-to-br from-muted/90 to-muted/70 border border-border/50 hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 animate-fade-in" style={{
-              animationDelay: `${idx * 0.1}s`
-            }}>
-                  <div className={`absolute inset-0 bg-gradient-to-br ${benefit.color} opacity-0 group-hover:opacity-10 transition-opacity duration-500`} />
-                  <div className="relative z-10 bg-gray-950">
-                    <div className={`${benefit.iconBg} w-14 h-14 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300`}>
-                      <benefit.icon className={`w-7 h-7 ${benefit.textColor}`} />
+          {/* Bento Grid Benefits */}
+          <div id="benefits" className="mb-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 auto-rows-fr">
+              {/* Large featured card - Speed */}
+              <div className="group md:col-span-2 md:row-span-2 relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-blue-950/80 via-[#0a1628] to-cyan-950/50 p-8 hover:border-cyan-500/40 transition-all duration-700 hover:shadow-[0_0_60px_-12px_rgba(6,182,212,0.3)]">
+                <div className="absolute top-0 right-0 w-64 h-64 bg-gradient-to-bl from-cyan-500/20 to-transparent rounded-full blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
+                <div className="relative z-10 h-full flex flex-col justify-between">
+                  <div>
+                    <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center mb-6 shadow-lg shadow-cyan-500/25 group-hover:scale-110 group-hover:rotate-3 transition-all duration-500">
+                      <Clock className="w-8 h-8 text-white" />
                     </div>
-                    <h4 className="text-lg font-bold mb-2 transition-colors text-slate-50">{benefit.title}</h4>
-                    <p className="text-sm leading-relaxed text-muted">{benefit.desc}</p>
+                    <h3 className="text-3xl font-bold text-white mb-3">Speed</h3>
+                    <p className="text-slate-300 text-lg leading-relaxed">3–5x faster than traditional construction methods, reducing project timelines dramatically.</p>
                   </div>
-                </div>)}
+                  <div className="mt-6 flex items-end gap-3">
+                    <span className="text-6xl font-black bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">5×</span>
+                    <span className="text-slate-400 text-sm pb-2">Faster Build</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Cost Savings */}
+              <div className="group relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-emerald-950/80 to-[#0a1628] p-6 hover:border-emerald-500/40 transition-all duration-500 hover:shadow-[0_0_40px_-12px_rgba(16,185,129,0.3)]">
+                <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                <div className="relative z-10">
+                  <div className="w-12 h-12 rounded-xl bg-emerald-500/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                    <DollarSign className="w-6 h-6 text-emerald-400" />
+                  </div>
+                  <h4 className="text-xl font-bold text-white mb-2">Cost Savings</h4>
+                  <p className="text-slate-400 text-sm">30–40% less labor and material waste</p>
+                  <div className="mt-3 text-3xl font-black text-emerald-400">40%</div>
+                </div>
+              </div>
+
+              {/* Strength */}
+              <div className="group relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-violet-950/80 to-[#0a1628] p-6 hover:border-violet-500/40 transition-all duration-500 hover:shadow-[0_0_40px_-12px_rgba(139,92,246,0.3)]">
+                <div className="absolute inset-0 bg-gradient-to-br from-violet-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                <div className="relative z-10">
+                  <div className="w-12 h-12 rounded-xl bg-violet-500/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                    <Shield className="w-6 h-6 text-violet-400" />
+                  </div>
+                  <h4 className="text-xl font-bold text-white mb-2">Strength</h4>
+                  <p className="text-slate-400 text-sm">Monolithic structure with fewer joints</p>
+                </div>
+              </div>
+
+              {/* Design Freedom */}
+              <div className="group relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-amber-950/80 to-[#0a1628] p-6 hover:border-amber-500/40 transition-all duration-500 hover:shadow-[0_0_40px_-12px_rgba(245,158,11,0.3)]">
+                <div className="absolute inset-0 bg-gradient-to-br from-amber-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                <div className="relative z-10">
+                  <div className="w-12 h-12 rounded-xl bg-amber-500/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                    <Layers className="w-6 h-6 text-amber-400" />
+                  </div>
+                  <h4 className="text-xl font-bold text-white mb-2">Design Freedom</h4>
+                  <p className="text-slate-400 text-sm">Complex curves and custom shapes easily built</p>
+                </div>
+              </div>
+
+              {/* Eco-Friendly */}
+              <div className="group relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-teal-950/80 to-[#0a1628] p-6 hover:border-teal-500/40 transition-all duration-500 hover:shadow-[0_0_40px_-12px_rgba(20,184,166,0.3)]">
+                <div className="absolute inset-0 bg-gradient-to-br from-teal-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                <div className="relative z-10">
+                  <div className="w-12 h-12 rounded-xl bg-teal-500/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                    <Leaf className="w-6 h-6 text-teal-400" />
+                  </div>
+                  <h4 className="text-xl font-bold text-white mb-2">Eco-Friendly</h4>
+                  <p className="text-slate-400 text-sm">Lower carbon footprint, less cement and water</p>
+                </div>
+              </div>
+
+              {/* Precision - wide card */}
+              <div className="group md:col-span-2 relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-r from-rose-950/60 via-[#0a1628] to-pink-950/60 p-6 hover:border-rose-500/40 transition-all duration-500 hover:shadow-[0_0_40px_-12px_rgba(244,63,94,0.3)]">
+                <div className="absolute inset-0 bg-gradient-to-r from-rose-500/10 via-transparent to-pink-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                <div className="relative z-10 flex items-center gap-6">
+                  <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-rose-500 to-pink-600 flex items-center justify-center shrink-0 shadow-lg shadow-rose-500/20 group-hover:scale-110 transition-transform duration-300">
+                    <Target className="w-7 h-7 text-white" />
+                  </div>
+                  <div className="flex-1">
+                    <h4 className="text-xl font-bold text-white mb-1">Precision</h4>
+                    <p className="text-slate-400 text-sm">±2 mm print accuracy for flawless construction</p>
+                  </div>
+                  <span className="text-4xl font-black text-rose-400 hidden sm:block">±2mm</span>
+                </div>
+              </div>
+
+              {/* Durability */}
+              <div className="group relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-yellow-950/80 to-[#0a1628] p-6 hover:border-yellow-500/40 transition-all duration-500 hover:shadow-[0_0_40px_-12px_rgba(234,179,8,0.3)]">
+                <div className="absolute inset-0 bg-gradient-to-br from-yellow-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                <div className="relative z-10">
+                  <div className="w-12 h-12 rounded-xl bg-yellow-500/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                    <Award className="w-6 h-6 text-yellow-400" />
+                  </div>
+                  <h4 className="text-xl font-bold text-white mb-2">Durability</h4>
+                  <p className="text-slate-400 text-sm">80–100 years lifespan</p>
+                  <div className="mt-2 text-2xl font-black text-yellow-400">100yr</div>
+                </div>
+              </div>
+
+              {/* Quality */}
+              <div className="group relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-sky-950/80 to-[#0a1628] p-6 hover:border-sky-500/40 transition-all duration-500 hover:shadow-[0_0_40px_-12px_rgba(14,165,233,0.3)]">
+                <div className="absolute inset-0 bg-gradient-to-br from-sky-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                <div className="relative z-10">
+                  <div className="w-12 h-12 rounded-xl bg-sky-500/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                    <Gauge className="w-6 h-6 text-sky-400" />
+                  </div>
+                  <h4 className="text-xl font-bold text-white mb-2">Quality</h4>
+                  <p className="text-slate-400 text-sm">Consistent, precision-controlled results</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
