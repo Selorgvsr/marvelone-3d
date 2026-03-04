@@ -49,7 +49,7 @@ const ThreeDPrinting = () => {
       <Header />
 
       {/* Hero Section - Video Background */}
-      <section className="relative h-[90vh] min-h-[600px] flex items-center justify-center overflow-hidden">
+      <section className="relative h-[90vh] min-h-[600px] flex items-center overflow-hidden">
         {/* Video Background */}
         <div className="absolute inset-0">
           <video
@@ -61,53 +61,73 @@ const ThreeDPrinting = () => {
           >
             <source src={heroVideo} type="video/mp4" />
           </video>
-          {/* Multi-layer overlay for depth */}
-          <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/30 to-[#030712]"></div>
-          <div className="absolute inset-0 bg-gradient-to-r from-primary/10 via-transparent to-accent/10"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#030712]"></div>
         </div>
 
         {/* Animated decorative elements */}
         <div className="absolute inset-0 pointer-events-none overflow-hidden">
-          <div className="absolute top-1/4 left-10 w-72 h-72 bg-primary/20 rounded-full blur-[100px] animate-pulse"></div>
-          <div className="absolute bottom-1/4 right-10 w-96 h-96 bg-accent/15 rounded-full blur-[120px] animate-pulse" style={{ animationDelay: "1.5s" }}></div>
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-secondary/10 rounded-full blur-[150px] animate-pulse" style={{ animationDelay: "3s" }}></div>
+          <div className="absolute top-1/4 right-20 w-72 h-72 bg-primary/15 rounded-full blur-[120px] animate-pulse"></div>
+          <div className="absolute bottom-1/3 right-1/3 w-96 h-96 bg-accent/10 rounded-full blur-[150px] animate-pulse" style={{ animationDelay: "2s" }}></div>
         </div>
 
-        {/* Content */}
-        <div className="relative z-10 container mx-auto px-4 text-center">
-          {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 mb-8 animate-fade-in">
-            <Printer className="w-4 h-4 text-primary" />
-            <span className="text-sm font-medium text-white/90 tracking-wider uppercase">Next-Gen Construction</span>
-          </div>
+        {/* Content - Right aligned with slide-in animation */}
+        <div className="relative z-10 container mx-auto px-4 md:px-8 lg:px-16">
+          <div className="flex flex-col items-end text-right max-w-2xl ml-auto"
+            style={{
+              animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) forwards",
+            }}
+          >
+            {/* Badge */}
+            <div 
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 mb-8"
+              style={{ animation: "slideInRight 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s both" }}
+            >
+              <Printer className="w-4 h-4 text-primary" />
+              <span className="text-sm font-medium text-white/90 tracking-[0.2em] uppercase">Next-Gen Construction</span>
+            </div>
 
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 animate-fade-in leading-tight">
-            The Future of
-            <span className="block bg-gradient-to-r from-primary via-accent to-emerald-400 bg-clip-text text-transparent">
-              Home Building
-            </span>
-          </h1>
+            <h1 
+              className="text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 leading-[0.95]"
+              style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 0.4s both" }}
+            >
+              The Future of
+              <span className="block bg-gradient-to-r from-primary via-accent to-emerald-400 bg-clip-text text-transparent mt-2">
+                Home Building
+              </span>
+            </h1>
 
-          <p className="text-lg md:text-2xl text-white/80 max-w-3xl mx-auto mb-10 animate-fade-in leading-relaxed">
-            Homes that look futuristic, feel premium, and are built in
-            <span className="text-primary font-semibold"> days</span>—not months.
-          </p>
+            <p 
+              className="text-lg md:text-xl text-white/75 max-w-xl mb-10 leading-relaxed"
+              style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 0.6s both" }}
+            >
+              Homes that look futuristic, feel premium, and are built in
+              <span className="text-primary font-semibold"> days</span>—not months.
+            </p>
 
-          {/* Stats bar */}
-          <div className="flex flex-wrap justify-center gap-6 md:gap-10 animate-fade-in">
-            {[
-              { value: "5×", label: "Faster" },
-              { value: "40%", label: "Cost Savings" },
-              { value: "Zero", label: "Waste" },
-              { value: "24hr", label: "Print Cycle" },
-            ].map((stat, i) => (
-              <div key={i} className="text-center px-4 py-3 rounded-xl bg-white/5 backdrop-blur-sm border border-white/10">
-                <div className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-                  {stat.value}
+            {/* Stats bar */}
+            <div 
+              className="flex flex-wrap justify-end gap-4 md:gap-6"
+              style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 0.8s both" }}
+            >
+              {[
+                { value: "5×", label: "Faster" },
+                { value: "40%", label: "Cost Savings" },
+                { value: "Zero", label: "Waste" },
+                { value: "24hr", label: "Print Cycle" },
+              ].map((stat, i) => (
+                <div 
+                  key={i} 
+                  className="text-center px-5 py-3 rounded-xl bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-all duration-300"
+                  style={{ animation: `slideInRight 0.8s cubic-bezier(0.16, 1, 0.3, 1) ${1 + i * 0.15}s both` }}
+                >
+                  <div className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+                    {stat.value}
+                  </div>
+                  <div className="text-xs md:text-sm text-white/60 mt-1">{stat.label}</div>
                 </div>
-                <div className="text-xs md:text-sm text-white/60 mt-1">{stat.label}</div>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
         </div>
 
@@ -117,6 +137,20 @@ const ThreeDPrinting = () => {
             <div className="w-1 h-3 bg-primary rounded-full"></div>
           </div>
         </div>
+
+        {/* Slide-in keyframes */}
+        <style>{`
+          @keyframes slideInRight {
+            from {
+              opacity: 0;
+              transform: translateX(80px);
+            }
+            to {
+              opacity: 1;
+              transform: translateX(0);
+            }
+          }
+        `}</style>
       </section>
 
       {/* What We Do Section */}
