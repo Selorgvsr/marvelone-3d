@@ -97,17 +97,9 @@ const ThreeDPrinting = () => {
               </span>
             </h1>
 
-            <p
-            className="text-lg md:text-xl text-white/75 max-w-xl mb-10 leading-relaxed"
-            style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 0.6s both" }}>
-            
-              Homes that look futuristic, feel premium, and are built in
-              <span className="text-primary font-semibold"> days</span>—not months.
-            </p>
-
             {/* Stats bar */}
             <div
-            className="flex flex-wrap justify-end gap-4 md:gap-6"
+            className="flex flex-wrap justify-end gap-4 md:gap-6 mb-6"
             style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 0.8s both" }}>
             
               {[
