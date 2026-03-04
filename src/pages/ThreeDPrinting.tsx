@@ -97,42 +97,43 @@ const ThreeDPrinting = () => {
               </span>
             </h1>
 
-            <p
-            className="text-lg md:text-xl text-white/75 max-w-xl mb-10 leading-relaxed"
-            style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 0.6s both" }}>
-            
-              Homes that look futuristic, feel premium, and are built in
-              <span className="text-primary font-semibold"> days</span>—not months.
-            </p>
-
             {/* Stats bar */}
             <div
-            className="flex flex-wrap justify-end gap-4 md:gap-6"
+            className="flex flex-wrap justify-end gap-4 md:gap-6 mb-6"
             style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 0.8s both" }}>
             
               {[
             { value: "5×", label: "Faster" },
             { value: "40%", label: "Cost Savings" },
             { value: "Zero", label: "Waste" },
-            { value: "24hr", label: "Print Cycle" }].
-            map((stat, i) => {}
+            { value: "24hr", label: "Print Cycle" }].map((stat, i) => (
+                <div key={i} className="text-center px-4 py-3 rounded-xl bg-white/5 backdrop-blur-sm border border-white/10 min-w-[90px]">
+                  <div className="text-2xl md:text-3xl font-bold text-primary">{stat.value}</div>
+                  <div className="text-xs text-white/60 uppercase tracking-wider mt-1">{stat.label}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
 
-
-
-
-
-
-
-
-
-
-            )}
+        {/* Bottom full-width description banner */}
+        <div className="absolute bottom-0 left-0 right-0 z-10"
+          style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 1s both" }}>
+          <div className="bg-gradient-to-r from-primary/20 via-accent/15 to-primary/20 backdrop-blur-xl border-t border-white/10">
+            <div className="container mx-auto px-4 md:px-8 lg:px-16 py-5">
+              <p className="text-base md:text-lg lg:text-xl font-bold text-white tracking-wide text-center leading-relaxed">
+                We Build Our Dream Home In Just Months With{" "}
+                <span className="bg-gradient-to-r from-primary via-accent to-emerald-400 bg-clip-text text-transparent">Stunning Interior Aesthetics</span>,{" "}
+                Beautiful Exterior Design, And Modern Architectural Curves That Bring{" "}
+                <span className="bg-gradient-to-r from-accent via-primary to-emerald-400 bg-clip-text text-transparent">Elegance And Cost Savings</span>{" "}
+                Together.
+              </p>
             </div>
           </div>
         </div>
 
         {/* Bottom scroll indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 animate-bounce">
+        <div className="absolute bottom-20 left-1/2 -translate-x-1/2 z-10 animate-bounce">
           <div className="w-6 h-10 rounded-full border-2 border-white/30 flex justify-center pt-2">
             <div className="w-1 h-3 bg-primary rounded-full"></div>
           </div>
