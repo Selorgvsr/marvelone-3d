@@ -53,12 +53,12 @@ const ThreeDPrinting = () => {
         {/* Video Background */}
         <div className="absolute inset-0">
           <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            className="w-full h-full object-cover"
-          >
+          autoPlay
+          muted
+          loop
+          playsInline
+          className="w-full h-full object-cover">
+          
             <source src={heroVideo} type="video/mp4" />
           </video>
           <div className="absolute inset-0 bg-gradient-to-r from-black/20 via-black/10 to-transparent"></div>
@@ -74,59 +74,59 @@ const ThreeDPrinting = () => {
         {/* Content - Right aligned with slide-in animation */}
         <div className="relative z-10 container mx-auto px-4 md:px-8 lg:px-16">
           <div className="flex flex-col items-end text-right max-w-2xl ml-auto"
-            style={{
-              animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) forwards",
-            }}
-          >
+        style={{
+          animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) forwards"
+        }}>
+          
             {/* Badge */}
-            <div 
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 mb-8"
-              style={{ animation: "slideInRight 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s both" }}
-            >
+            <div
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 mb-8"
+            style={{ animation: "slideInRight 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s both" }}>
+            
               <Printer className="w-4 h-4 text-primary" />
               <span className="text-sm font-medium text-white/90 tracking-[0.2em] uppercase">Next-Gen Construction</span>
             </div>
 
-            <h1 
-              className="text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 leading-[0.95]"
-              style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 0.4s both" }}
-            >
+            <h1
+            className="text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 leading-[0.95]"
+            style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 0.4s both" }}>
+            
               The Future of
               <span className="block bg-gradient-to-r from-primary via-accent to-emerald-400 bg-clip-text text-transparent mt-2">
                 Home Building
               </span>
             </h1>
 
-            <p 
-              className="text-lg md:text-xl text-white/75 max-w-xl mb-10 leading-relaxed"
-              style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 0.6s both" }}
-            >
+            <p
+            className="text-lg md:text-xl text-white/75 max-w-xl mb-10 leading-relaxed"
+            style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 0.6s both" }}>
+            
               Homes that look futuristic, feel premium, and are built in
               <span className="text-primary font-semibold"> days</span>—not months.
             </p>
 
             {/* Stats bar */}
-            <div 
-              className="flex flex-wrap justify-end gap-4 md:gap-6"
-              style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 0.8s both" }}
-            >
+            <div
+            className="flex flex-wrap justify-end gap-4 md:gap-6"
+            style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 0.8s both" }}>
+            
               {[
-                { value: "5×", label: "Faster" },
-                { value: "40%", label: "Cost Savings" },
-                { value: "Zero", label: "Waste" },
-                { value: "24hr", label: "Print Cycle" },
-              ].map((stat, i) => (
-                <div 
-                  key={i} 
-                  className="text-center px-5 py-3 rounded-xl bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-all duration-300"
-                  style={{ animation: `slideInRight 0.8s cubic-bezier(0.16, 1, 0.3, 1) ${1 + i * 0.15}s both` }}
-                >
-                  <div className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-                    {stat.value}
-                  </div>
-                  <div className="text-xs md:text-sm text-white/60 mt-1">{stat.label}</div>
-                </div>
-              ))}
+            { value: "5×", label: "Faster" },
+            { value: "40%", label: "Cost Savings" },
+            { value: "Zero", label: "Waste" },
+            { value: "24hr", label: "Print Cycle" }].
+            map((stat, i) => {}
+
+
+
+
+
+
+
+
+
+
+            )}
             </div>
           </div>
         </div>
