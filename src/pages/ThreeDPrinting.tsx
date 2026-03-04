@@ -98,27 +98,27 @@ const ThreeDPrinting = () => {
             </h1>
 
             {/* Stats bar */}
-            <div
-            className="flex flex-wrap justify-end gap-4 md:gap-6 mb-6"
-            style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 0.8s both" }}>
             
-              {[
-            { value: "5×", label: "Faster" },
-            { value: "40%", label: "Cost Savings" },
-            { value: "Zero", label: "Waste" },
-            { value: "24hr", label: "Print Cycle" }].map((stat, i) => (
-                <div key={i} className="text-center px-4 py-3 rounded-xl bg-white/5 backdrop-blur-sm border border-white/10 min-w-[90px]">
-                  <div className="text-2xl md:text-3xl font-bold text-primary">{stat.value}</div>
-                  <div className="text-xs text-white/60 uppercase tracking-wider mt-1">{stat.label}</div>
-                </div>
-              ))}
-            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+          
           </div>
         </div>
 
         {/* Bottom full-width description banner */}
         <div className="absolute bottom-0 left-0 right-0 z-10"
-          style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 1s both" }}>
+      style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 1s both" }}>
           <div className="bg-gradient-to-r from-primary/20 via-accent/15 to-primary/20 backdrop-blur-xl border-t border-white/10">
             <div className="container mx-auto px-4 md:px-8 lg:px-16 py-5">
               <p className="text-base md:text-lg lg:text-xl font-bold text-white tracking-wide text-center leading-relaxed">
