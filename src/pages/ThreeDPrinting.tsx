@@ -120,7 +120,7 @@ const ThreeDPrinting = () => {
       style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 1s both" }}>
           <div className="bg-gradient-to-r from-primary/20 via-accent/15 to-primary/20 backdrop-blur-xl border-t border-white/10">
             <div className="container mx-auto px-4 md:px-8 lg:px-16 py-5">
-              <p className="text-base lg:text-xl font-bold text-white tracking-wide text-center leading-relaxed md:text-2xl">
+              <p className="text-base font-bold text-white tracking-wide text-center leading-relaxed md:text-2xl lg:text-3xl">
                 We Build Our Dream Home In Just Months With{" "}
                 <span className="bg-gradient-to-r from-primary via-accent to-emerald-400 bg-clip-text text-transparent">Stunning Interior Aesthetics</span>,{" "}
                 Beautiful Exterior Design, And Modern Architectural Curves That Bring{" "}
