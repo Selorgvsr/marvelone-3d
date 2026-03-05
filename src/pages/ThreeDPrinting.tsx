@@ -91,7 +91,7 @@ const ThreeDPrinting = () => {
             className="text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 leading-[0.95]"
             style={{ animation: "slideInRight 1s cubic-bezier(0.16, 1, 0.3, 1) 0.4s both" }}>
             
-              <span className="bg-gradient-to-r from-primary via-accent to-emerald-400 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-primary via-accent to-emerald-400 bg-clip-text text-primary-foreground">
                 3D Printing Home
               </span>
             </h1>
