@@ -38,15 +38,11 @@ import organicGardenCottage from "@/assets/organic-garden-cottage.jpg";
 import woodenTimberHouse from "@/assets/wooden-timber-house.jpg";
 import woodenInteriorLiving from "@/assets/wooden-interior-living.jpg";
 import jungleBrickHome from "@/assets/jungle-brick-home.jpg";
-import concreteMixing from "@/assets/3d-concrete-mixing.jpg";
-import designCalibrate from "@/assets/3d-design-calibrate.jpg";
-import layerPrinting from "@/assets/3d-layer-printing.jpg";
-import realtimeMonitoring from "@/assets/3d-realtime-monitoring.jpg";
 import modernNatureHome from "@/assets/modern-nature-home.png";
 import mediterraneanTerraceHome from "@/assets/mediterranean-terrace-home.jpg";
 import timberDeckHouse from "@/assets/timber-deck-house.jpg";
 import robotElectricalPlumbing from "@/assets/robot-electrical-plumbing.jpg";
-import roboticPrintingImg from "@/assets/3d-gantry-printer-site.jpg";
+import roboticPrintingImg from "@/assets/3d-robotic-printing.jpg";
 import fastConstructionImg from "@/assets/3d-fast-construction.jpg";
 import curvedWallsImg from "@/assets/3d-curved-walls.jpg";
 import ecoMaterialsImg from "@/assets/3d-eco-materials.jpg";
@@ -580,15 +576,12 @@ const ThreeDPrinting = () => {
       <section className="py-20 bg-gradient-to-b from-accent/5 via-background to-primary/5 bg-slate-400">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12 animate-fade-in">
-            <h3 className="text-5xl md:text-7xl font-black mb-3 tracking-tight">
-              Design — <span className="bg-gradient-to-r from-emerald-400 via-cyan-400 to-blue-500 bg-clip-text text-transparent">Reality</span>
+            <h3 className="text-4xl md:text-5xl font-bold mb-4">
+              Design & <span className="text-emerald-500">3D Model Creation</span>
             </h3>
-            <p className="text-lg md:text-2xl font-semibold tracking-[0.2em] uppercase text-foreground/60">
-              Modern Tech Robotics Construction
-            </p>
           </div>
 
-          <div className="grid lg:grid-cols-2 gap-8 mb-8">
+          <div className="grid lg:grid-cols-2 gap-8 mb-8 text-primary">
             <div className="bg-gradient-to-br from-blue-500/10 via-background to-cyan-500/10 border border-blue-500/20 rounded-3xl p-8 hover:shadow-2xl transition-all duration-500 animate-fade-in bg-zinc-950">
               <div className="flex items-start gap-4 mb-4">
                 <div className="bg-blue-500/20 p-3 rounded-xl">
@@ -701,54 +694,43 @@ const ThreeDPrinting = () => {
             </h3>
           </div>
 
-          <div className="max-w-6xl mx-auto space-y-8 mb-8">
+          <div className="max-w-4xl mx-auto space-y-6 mb-8">
             {[{
-              icon: Droplet,
-              title: "Prepare Special Concrete Mix",
-              desc: "Cement, fly ash, and high-performance admixtures for optimal strength",
-              step: "01",
-              image: concreteMixing
-            }, {
-              icon: FileCheck,
-              title: "Load Design & Calibrate",
-              desc: "Digital blueprint loaded into printer with precision calibration",
-              step: "02",
-              image: designCalibrate
-            }, {
-              icon: Layers,
-              title: "Layer-by-Layer Printing",
-              desc: "Print with embedded conduits for electrical and plumbing systems",
-              step: "03",
-              image: layerPrinting
-            }, {
-              icon: Camera,
-              title: "Real-Time Monitoring",
-              desc: "Sensors and drones provide continuous quality oversight",
-              step: "04",
-              image: realtimeMonitoring
-            }].map((step, idx) => (
-              <div key={idx} className={`group flex flex-col ${idx % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'} items-stretch rounded-2xl overflow-hidden border border-border/50 hover:border-primary/50 hover:shadow-2xl transition-all duration-500 animate-fade-in bg-muted/10`} style={{ animationDelay: `${idx * 0.15}s` }}>
-                <div className="flex-1 flex items-center p-8 md:p-10">
-                  <div className="flex items-start gap-6">
-                    <div className="flex-shrink-0">
-                      <div className="text-5xl font-black text-primary/20 mb-2">{step.step}</div>
-                      <div className="w-14 h-14 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 bg-primary/10">
-                        <step.icon className="w-7 h-7 text-primary" />
-                      </div>
-                    </div>
-                    <div>
-                      <h4 className="text-2xl font-bold mb-3 text-white group-hover:text-primary transition-colors">
-                        {step.title}
-                      </h4>
-                      <p className="text-white/80 leading-relaxed text-lg">{step.desc}</p>
-                    </div>
+            icon: Droplet,
+            title: "Prepare Special Concrete Mix",
+            desc: "Cement, fly ash, and high-performance admixtures for optimal strength",
+            step: "01"
+          }, {
+            icon: FileCheck,
+            title: "Load Design & Calibrate",
+            desc: "Digital blueprint loaded into printer with precision calibration",
+            step: "02"
+          }, {
+            icon: Layers,
+            title: "Layer-by-Layer Printing",
+            desc: "Print with embedded conduits for electrical and plumbing systems",
+            step: "03"
+          }, {
+            icon: Camera,
+            title: "Real-Time Monitoring",
+            desc: "Sensors and drones provide continuous quality oversight",
+            step: "04"
+          }].map((step, idx) => <div key={idx} style={{
+            animationDelay: `${idx * 0.1}s`
+          }} className="group flex items-start gap-6 bg-gradient-to-r from-muted/50 to-background border border-border/50 rounded-2xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-500 hover:-translate-x-2 animate-fade-in bg-red-500">
+                <div className="flex-shrink-0">
+                  <div className="text-4xl font-bold text-primary/30 mb-2 bg-red-300">{step.step}</div>
+                  <div className="w-14 h-14 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 bg-neutral-950">
+                    <step.icon className="w-7 h-7 text-primary" />
                   </div>
                 </div>
-                <div className="w-full md:w-[45%] flex-shrink-0 overflow-hidden">
-                  <img src={step.image} alt={step.title} className="w-full h-56 md:h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                <div>
+                  <h4 className="text-xl font-bold mb-2 text-foreground group-hover:text-primary transition-colors">
+                    {step.title}
+                  </h4>
+                  <p className="text-foreground/70 leading-relaxed">{step.desc}</p>
                 </div>
-              </div>
-            ))}
+              </div>)}
           </div>
 
           <div style={{
@@ -775,7 +757,7 @@ const ThreeDPrinting = () => {
             icon: Home,
             title: "Roof Installation",
             desc: "Precast or printed roof panels with integrated insulation and waterproofing systems",
-            image: "/lovable-uploads/cd3a5d5f-1cdf-40ec-a4af-68e5a1fc49f6.jpg",
+            image: rooftopSolar,
             color: "from-blue-500/20 to-cyan-500/20"
           }, {
             icon: Droplet,
@@ -787,7 +769,7 @@ const ThreeDPrinting = () => {
             icon: Layers,
             title: "Finishing Works",
             desc: "Organic textures, polished concrete, vibrant eco-paints, and sustainable interior finishes",
-            image: "/lovable-uploads/583404f7-0890-48e8-a640-5d723a42fd58.jpg",
+            image: smartFinishing,
             color: "from-purple-500/20 to-violet-500/20"
           }].map((item, idx) => <div key={idx} className={`group bg-gradient-to-br ${item.color} backdrop-blur-sm border border-border/50 rounded-3xl p-8 hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 animate-fade-in`} style={{
             animationDelay: `${idx * 0.1}s`
