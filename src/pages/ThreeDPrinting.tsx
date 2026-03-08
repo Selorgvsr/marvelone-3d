@@ -757,7 +757,7 @@ const ThreeDPrinting = () => {
             icon: Home,
             title: "Roof Installation",
             desc: "Precast or printed roof panels with integrated insulation and waterproofing systems",
-            image: rooftopSolar,
+            image: "/lovable-uploads/cd3a5d5f-1cdf-40ec-a4af-68e5a1fc49f6.jpg",
             color: "from-blue-500/20 to-cyan-500/20"
           }, {
             icon: Droplet,
@@ -769,7 +769,7 @@ const ThreeDPrinting = () => {
             icon: Layers,
             title: "Finishing Works",
             desc: "Organic textures, polished concrete, vibrant eco-paints, and sustainable interior finishes",
-            image: smartFinishing,
+            image: "/lovable-uploads/583404f7-0890-48e8-a640-5d723a42fd58.jpg",
             color: "from-purple-500/20 to-violet-500/20"
           }].map((item, idx) => <div key={idx} className={`group bg-gradient-to-br ${item.color} backdrop-blur-sm border border-border/50 rounded-3xl p-8 hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 animate-fade-in`} style={{
             animationDelay: `${idx * 0.1}s`
