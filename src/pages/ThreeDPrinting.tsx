@@ -4,6 +4,10 @@ import ContactForm from "@/components/ContactForm";
 import { Button } from "@/components/ui/button";
 import { Clock, DollarSign, Leaf, Zap, Home, Brain, Building, Target, Shield, Layers, Ruler, Printer, Droplet, CheckCircle, Wifi, Sun, Wind, Database, Activity, Award, Gauge, ThermometerSun, Camera, FileCheck, Bot, TrendingDown, Sparkles } from "lucide-react";
 import heroVideo from "@/assets/3d-printing-hero-video.mp4";
+import concreteMixingImg from "@/assets/3d-concrete-mixing.jpg";
+import designCalibrateImg from "@/assets/3d-design-calibrate.jpg";
+import layerPrintingImg from "@/assets/3d-layer-printing.jpg";
+import realtimeMonitoringImg from "@/assets/3d-realtime-monitoring.jpg";
 import excavationGrading from "@/assets/excavation-grading.jpg";
 import foundationConcrete from "@/assets/foundation-concrete.jpg";
 import wallPrintingRobot from "@/assets/3d-wall-printing-robot.jpg";
@@ -695,43 +699,53 @@ const ThreeDPrinting = () => {
             </h3>
           </div>
 
-          <div className="max-w-4xl mx-auto space-y-6 mb-8">
+          <div className="max-w-6xl mx-auto space-y-8 mb-8">
             {[{
-            icon: Droplet,
-            title: "Prepare Special Concrete Mix",
-            desc: "Cement, fly ash, and high-performance admixtures for optimal strength",
-            step: "01"
-          }, {
-            icon: FileCheck,
-            title: "Load Design & Calibrate",
-            desc: "Digital blueprint loaded into printer with precision calibration",
-            step: "02"
-          }, {
-            icon: Layers,
-            title: "Layer-by-Layer Printing",
-            desc: "Print with embedded conduits for electrical and plumbing systems",
-            step: "03"
-          }, {
-            icon: Camera,
-            title: "Real-Time Monitoring",
-            desc: "Sensors and drones provide continuous quality oversight",
-            step: "04"
-          }].map((step, idx) => <div key={idx} style={{
-            animationDelay: `${idx * 0.1}s`
-          }} className="group flex items-start gap-6 bg-gradient-to-r from-muted/50 to-background border border-border/50 rounded-2xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-500 hover:-translate-x-2 animate-fade-in bg-red-500">
-                <div className="flex-shrink-0">
-                  <div className="text-4xl font-bold text-primary/30 mb-2 bg-red-300">{step.step}</div>
-                  <div className="w-14 h-14 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 bg-neutral-950">
-                    <step.icon className="w-7 h-7 text-primary" />
+              icon: Droplet,
+              title: "Prepare Special Concrete Mix",
+              desc: "Cement, fly ash, and high-performance admixtures for optimal strength",
+              step: "01",
+              image: concreteMixingImg
+            }, {
+              icon: FileCheck,
+              title: "Load Design & Calibrate",
+              desc: "Digital blueprint loaded into printer with precision calibration",
+              step: "02",
+              image: designCalibrateImg
+            }, {
+              icon: Layers,
+              title: "Layer-by-Layer Printing",
+              desc: "Print with embedded conduits for electrical and plumbing systems",
+              step: "03",
+              image: layerPrintingImg
+            }, {
+              icon: Camera,
+              title: "Real-Time Monitoring",
+              desc: "Sensors and drones provide continuous quality oversight",
+              step: "04",
+              image: realtimeMonitoringImg
+            }].map((step, idx) => (
+              <div key={idx} style={{ animationDelay: `${idx * 0.1}s` }}
+                className="group grid md:grid-cols-2 gap-6 bg-gradient-to-r from-muted/50 to-background border border-border/50 rounded-2xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-500 animate-fade-in">
+                <div className="flex items-start gap-6">
+                  <div className="flex-shrink-0">
+                    <div className="text-4xl font-bold text-primary/30 mb-2">{step.step}</div>
+                    <div className="w-14 h-14 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 bg-neutral-950">
+                      <step.icon className="w-7 h-7 text-primary" />
+                    </div>
+                  </div>
+                  <div className="flex flex-col justify-center">
+                    <h4 className="text-xl font-bold mb-2 text-foreground group-hover:text-primary transition-colors">
+                      {step.title}
+                    </h4>
+                    <p className="text-foreground/70 leading-relaxed">{step.desc}</p>
                   </div>
                 </div>
-                <div>
-                  <h4 className="text-xl font-bold mb-2 text-foreground group-hover:text-primary transition-colors">
-                    {step.title}
-                  </h4>
-                  <p className="text-foreground/70 leading-relaxed">{step.desc}</p>
+                <div className="rounded-2xl overflow-hidden">
+                  <img src={step.image} alt={step.title} className="w-full h-48 md:h-full object-cover rounded-2xl group-hover:scale-105 transition-transform duration-500" />
                 </div>
-              </div>)}
+              </div>
+            ))}
           </div>
 
           <div style={{
