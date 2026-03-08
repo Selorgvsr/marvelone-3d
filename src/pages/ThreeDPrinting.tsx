@@ -42,6 +42,16 @@ import modernNatureHome from "@/assets/modern-nature-home.png";
 import mediterraneanTerraceHome from "@/assets/mediterranean-terrace-home.jpg";
 import timberDeckHouse from "@/assets/timber-deck-house.jpg";
 import robotElectricalPlumbing from "@/assets/robot-electrical-plumbing.jpg";
+import roboticPrintingImg from "@/assets/3d-robotic-printing.jpg";
+import fastConstructionImg from "@/assets/3d-fast-construction.jpg";
+import curvedWallsImg from "@/assets/3d-curved-walls.jpg";
+import ecoMaterialsImg from "@/assets/3d-eco-materials.jpg";
+import smartUtilitiesImg from "@/assets/3d-smart-utilities.jpg";
+import precisionBuildImg from "@/assets/3d-precision-build.jpg";
+import monolithicBuildingImg from "@/assets/3d-monolithic-building.jpg";
+import futuristicInteriorImg from "@/assets/3d-futuristic-interior.jpg";
+import smartHomeImg from "@/assets/3d-smart-home.jpg";
+import digitalToRealImg from "@/assets/3d-digital-to-real.jpg";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 const ThreeDPrinting = () => {
