@@ -734,10 +734,10 @@ const ThreeDPrinting = () => {
                       </div>
                     </div>
                     <div>
-                      <h4 className="text-2xl font-bold mb-3 text-foreground group-hover:text-primary transition-colors">
+                      <h4 className="text-2xl font-bold mb-3 text-white group-hover:text-primary transition-colors">
                         {step.title}
                       </h4>
-                      <p className="text-foreground/70 leading-relaxed text-lg">{step.desc}</p>
+                      <p className="text-white/80 leading-relaxed text-lg">{step.desc}</p>
                     </div>
                   </div>
                 </div>
