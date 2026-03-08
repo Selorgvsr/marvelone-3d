@@ -1039,54 +1039,54 @@ const ThreeDPrinting = () => {
           </div>
 
           {/* E. Customizable Interior Themes */}
-          <div className="mb-12 animate-fade-in">
-            <div className="flex items-center gap-4 mb-8">
-              <div className="bg-gradient-to-br from-pink-500 to-rose-500 w-12 h-12 rounded-xl flex items-center justify-center shadow-lg">
-                <Brain className="w-6 h-6 text-white" />
-              </div>
-              <h4 className="text-3xl font-bold text-slate-50">Customizable Interior Themes</h4>
-            </div>
+          
 
-            <div className="grid md:grid-cols-3 gap-8">
-              {[{
-              title: "Futuristic Minimal",
-              image: smartInterior,
-              features: ["Smooth white curved surfaces", "Concealed lighting systems", "Minimalist aesthetics", "High-tech integration"],
-              gradient: "from-blue-500 to-cyan-500",
-              icon: Zap
-            }, {
-              title: "Earthy Natural",
-              image: organicInterior,
-              features: ["Warm organic textures", "Natural material tones", "Biophilic design", "Sustainable finishes"],
-              gradient: "from-green-500 to-emerald-500",
-              icon: Leaf
-            }, {
-              title: "Luxury Modern",
-              image: livingRoomLuxury,
-              features: ["Polished premium finishes", "Sophisticated color palette", "Designer accents", "High-end materials"],
-              gradient: "from-purple-500 to-pink-500",
-              icon: Award
-            }].map((theme, idx) => <div key={idx} className="group bg-gradient-to-br from-muted/40 to-background/90 backdrop-blur-md border border-border/30 rounded-3xl overflow-hidden hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 bg-emerald-500">
-                  <div className="relative h-64 overflow-hidden">
-                    <img src={theme.image} alt={theme.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
-                    <div className={`absolute top-4 right-4 bg-gradient-to-br ${theme.gradient} w-14 h-14 rounded-2xl flex items-center justify-center shadow-xl group-hover:rotate-12 transition-transform duration-300`}>
-                      <theme.icon className="w-7 h-7 text-white" />
-                    </div>
-                  </div>
 
-                  <div className="p-8 bg-emerald-200">
-                    <h5 className="text-2xl font-bold mb-6 text-foreground">{theme.title}</h5>
-                    <ul className="space-y-3">
-                      {theme.features.map((feature, fIdx) => <li key={fIdx} className="flex items-start gap-3">
-                          <CheckCircle className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
-                          <span className="text-foreground/80">{feature}</span>
-                        </li>)}
-                    </ul>
-                  </div>
-                </div>)}
-            </div>
-          </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
 
           {/* Call to Action */}
           <div className="text-center animate-fade-in"></div>
