@@ -618,14 +618,12 @@ const ThreeDPrinting = () => {
           <div className="bg-gradient-to-r from-amber-500/10 via-orange-500/10 to-yellow-500/10 border-l-4 border-amber-500 rounded-xl p-6 animate-fade-in" style={{
           animationDelay: "0.2s"
         }}>
-            <div className="flex items-start gap-3">
+            <div className="flex flex-col items-center text-center gap-2">
               <span className="text-3xl">💡</span>
-              <div>
-                <p className="font-bold text-lg mb-1">Pro Tip:</p>
-                <p className="text-foreground/80 text-2xl font-semibold">
-                  Avoid sharp corners—curved walls print stronger and look futuristic!
-                </p>
-              </div>
+              <p className="font-bold text-lg mb-1">Pro Tip:</p>
+              <p className="text-foreground/80 text-2xl font-semibold">
+                Avoid sharp corners—curved walls print stronger and look futuristic!
+              </p>
             </div>
           </div>
         </div>
