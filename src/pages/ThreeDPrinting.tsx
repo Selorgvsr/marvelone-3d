@@ -306,33 +306,33 @@ const ThreeDPrinting = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
-            {[{
-            icon: Clock,
-            title: "Faster Construction",
-            desc: "Complete homes within 24–48 hours"
-          }, {
-            icon: DollarSign,
-            title: "Cost Effective",
-            desc: "Save up to 50% on labor and materials"
-          }, {
-            icon: Leaf,
-            title: "Eco-Friendly",
-            desc: "Reduced carbon footprint and waste"
-          }, {
-            icon: Zap,
-            title: "Superior Quality",
-            desc: "Consistent, precision-controlled results"
-          }].map((feature, idx) => <div key={idx} style={{
-            animationDelay: `${idx * 0.1}s`
-          }} className="border border-border rounded-2xl p-8 hover:shadow-xl transition-all duration-300 hover:-translate-y-2 animate-fade-in bg-gray-900">
-                <div className="bg-primary/10 w-16 h-16 rounded-full flex items-center justify-center mb-6">
-                  <feature.icon className="w-8 h-8 text-primary" />
-                </div>
-                <h3 className="text-xl font-bold mb-3 text-slate-50">{feature.title}</h3>
-                <p className="text-emerald-300">{feature.desc}</p>
-              </div>)}
-          </div>
+          
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
 
           <div className="rounded-3xl overflow-hidden shadow-2xl animate-fade-in">
             <img alt="3D Printer Building Wall" className="w-full h-[500px] object-cover" src="/lovable-uploads/f37d389f-013f-4e38-b574-24bafe381bc8.png" />
