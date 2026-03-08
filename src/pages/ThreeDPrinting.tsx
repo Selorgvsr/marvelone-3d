@@ -186,61 +186,61 @@ const ThreeDPrinting = () => {
 
           <div className="max-w-7xl mx-auto space-y-6">
             {[{
-              text: "We build next-generation homes using advanced robotic 3D printing technology",
-              highlight: "next-generation",
-              icon: Printer,
-              image: roboticPrintingImg
-            }, {
-              text: "We reduce construction time by up to 70% through automated layer-by-layer printing",
-              highlight: "70%",
-              icon: Clock,
-              image: fastConstructionImg
-            }, {
-              text: "We design and print curved, seamless, and highly durable wall structures",
-              highlight: "durable",
-              icon: Building,
-              image: curvedWallsImg
-            }, {
-              text: "We use eco-efficient materials that reduce waste and carbon footprint",
-              highlight: "eco-efficient",
-              icon: Leaf,
-              image: ecoMaterialsImg
-            }, {
-              text: "We integrate smart electrical and plumbing pathways inside printed walls",
-              highlight: "smart",
-              icon: Zap,
-              image: smartUtilitiesImg
-            }, {
-              text: "We create ultra-precise structures with ±2 mm accuracy",
-              highlight: "±2 mm accuracy",
-              icon: Ruler,
-              image: precisionBuildImg
-            }, {
-              text: "We deliver stronger, safer, and long-lasting monolithic buildings",
-              highlight: "stronger, safer",
-              icon: Shield,
-              image: monolithicBuildingImg
-            }, {
-              text: "We provide futuristic interior designs with printed textures and built-in elements",
-              highlight: "futuristic",
-              icon: Home,
-              image: futuristicInteriorImg
-            }, {
-              text: "We combine smart-home automation to create fully future-ready living spaces",
-              highlight: "future-ready",
-              icon: Brain,
-              image: smartHomeImg
-            }, {
-              text: "We turn digital architectural models into real homes faster, cleaner, and more efficiently",
-              highlight: "faster, cleaner",
-              icon: Target,
-              image: digitalToRealImg
-            }].map((item, idx) => (
-              <div 
-                key={idx} 
-                className={`flex flex-col ${idx % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'} items-stretch gap-0 rounded-2xl overflow-hidden bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 hover:border-emerald-400/50 transition-all duration-500 hover:scale-[1.01] animate-fade-in group`}
-                style={{ animationDelay: `${idx * 0.1}s` }}
-              >
+            text: "We build next-generation homes using advanced robotic 3D printing technology",
+            highlight: "next-generation",
+            icon: Printer,
+            image: roboticPrintingImg
+          }, {
+            text: "We reduce construction time by up to 70% through automated layer-by-layer printing",
+            highlight: "70%",
+            icon: Clock,
+            image: fastConstructionImg
+          }, {
+            text: "We design and print curved, seamless, and highly durable wall structures",
+            highlight: "durable",
+            icon: Building,
+            image: curvedWallsImg
+          }, {
+            text: "We use eco-efficient materials that reduce waste and carbon footprint",
+            highlight: "eco-efficient",
+            icon: Leaf,
+            image: ecoMaterialsImg
+          }, {
+            text: "We integrate smart electrical and plumbing pathways inside printed walls",
+            highlight: "smart",
+            icon: Zap,
+            image: smartUtilitiesImg
+          }, {
+            text: "We create ultra-precise structures with ±2 mm accuracy",
+            highlight: "±2 mm accuracy",
+            icon: Ruler,
+            image: precisionBuildImg
+          }, {
+            text: "We deliver stronger, safer, and long-lasting monolithic buildings",
+            highlight: "stronger, safer",
+            icon: Shield,
+            image: monolithicBuildingImg
+          }, {
+            text: "We provide futuristic interior designs with printed textures and built-in elements",
+            highlight: "futuristic",
+            icon: Home,
+            image: futuristicInteriorImg
+          }, {
+            text: "We combine smart-home automation to create fully future-ready living spaces",
+            highlight: "future-ready",
+            icon: Brain,
+            image: smartHomeImg
+          }, {
+            text: "We turn digital architectural models into real homes faster, cleaner, and more efficiently",
+            highlight: "faster, cleaner",
+            icon: Target,
+            image: digitalToRealImg
+          }].map((item, idx) =>
+          <div
+            key={idx}
+            className={`flex flex-col ${idx % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'} items-stretch gap-0 rounded-2xl overflow-hidden bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 hover:border-emerald-400/50 transition-all duration-500 hover:scale-[1.01] animate-fade-in group`}
+            style={{ animationDelay: `${idx * 0.1}s` }}>
+            
                 {/* Text Content - Left/Right alternating */}
                 <div className="flex-1 flex items-center p-8 md:p-10">
                   <div className="flex items-start gap-5">
@@ -249,8 +249,8 @@ const ThreeDPrinting = () => {
                     </div>
                     <p className="text-lg md:text-xl lg:text-2xl font-bold text-white leading-relaxed">
                       {item.text.split(item.highlight).map((part, i) =>
-                        i === 0 ? (
-                          <span key={i}>
+                  i === 0 ?
+                  <span key={i}>
                             {part}
                             <span className="relative inline-block">
                               <span className="relative z-10 bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 bg-clip-text text-transparent font-extrabold">
@@ -258,23 +258,23 @@ const ThreeDPrinting = () => {
                               </span>
                               <span className="absolute inset-0 bg-gradient-to-r from-emerald-400/20 via-teal-300/20 to-cyan-400/20 blur-xl"></span>
                             </span>
-                          </span>
-                        ) : part
-                      )}
+                          </span> :
+                  part
+                  )}
                     </p>
                   </div>
                 </div>
                 {/* Image - Right/Left alternating */}
                 <div className="w-full md:w-[45%] lg:w-[40%] flex-shrink-0 overflow-hidden">
-                  <img 
-                    src={item.image} 
-                    alt={item.text} 
-                    className="w-full h-48 md:h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                    loading="lazy"
-                  />
+                  <img
+                src={item.image}
+                alt={item.text}
+                className="w-full h-48 md:h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                loading="lazy" />
+              
                 </div>
               </div>
-            ))}
+          )}
           </div>
 
           {/* Call to Action */}
@@ -622,7 +622,7 @@ const ThreeDPrinting = () => {
               <span className="text-3xl">💡</span>
               <div>
                 <p className="font-bold text-lg mb-1">Pro Tip:</p>
-                <p className="text-foreground/80">
+                <p className="text-foreground/80 text-2xl font-semibold">
                   Avoid sharp corners—curved walls print stronger and look futuristic!
                 </p>
               </div>
