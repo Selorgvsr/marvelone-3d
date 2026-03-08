@@ -576,9 +576,12 @@ const ThreeDPrinting = () => {
       <section className="py-20 bg-gradient-to-b from-accent/5 via-background to-primary/5 bg-slate-400">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12 animate-fade-in">
-            <h3 className="text-4xl md:text-5xl font-bold mb-4">
-              Design & <span className="text-emerald-500">3D Model Creation</span>
+            <h3 className="text-5xl md:text-7xl font-black mb-3 tracking-tight">
+              Design — <span className="bg-gradient-to-r from-emerald-400 via-cyan-400 to-blue-500 bg-clip-text text-transparent">Reality</span>
             </h3>
+            <p className="text-lg md:text-2xl font-semibold tracking-[0.2em] uppercase text-foreground/60">
+              Modern Tech Robotics Construction
+            </p>
           </div>
 
           <div className="grid lg:grid-cols-2 gap-8 mb-8 text-primary">
