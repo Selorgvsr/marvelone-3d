@@ -727,7 +727,7 @@ const ThreeDPrinting = () => {
             }].map((step, idx) => (
               <div key={idx} style={{ animationDelay: `${idx * 0.1}s` }}
                 className="group grid md:grid-cols-2 gap-6 bg-gradient-to-r from-muted/50 to-background border border-border/50 rounded-2xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-500 animate-fade-in">
-                <div className="flex items-start gap-6">
+                <div className="flex items-center gap-6 h-full">
                   <div className="flex-shrink-0">
                     <div className="text-4xl font-bold text-primary/30 mb-2">{step.step}</div>
                     <div className="w-14 h-14 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 bg-neutral-950">
