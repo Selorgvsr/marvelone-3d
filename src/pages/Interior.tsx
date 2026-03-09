@@ -76,20 +76,57 @@ const Interior = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-cover bg-center" style={{
-        backgroundImage: `url(${interiorHero})`
-      }}>
-          <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/10 to-background"></div>
-        </div>
-        <div className="relative z-10 container mx-auto px-4 text-center">
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
-            Interior Design Services
-          </h1>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-teal-300">
-            Aesthetics & Functional Precision
-          </h2>
-          
+      <section className="relative min-h-[600px] md:min-h-[700px] overflow-hidden bg-gradient-to-br from-emerald-50 via-teal-50 to-cyan-50 dark:from-emerald-950/30 dark:via-teal-950/20 dark:to-background">
+        <div className="container mx-auto px-4 py-16 md:py-24">
+          <div className="grid md:grid-cols-2 gap-10 items-center">
+            {/* Left Content */}
+            <div className="space-y-6 animate-fade-in">
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-black leading-tight tracking-tight text-foreground">
+                INTERIOR<br />
+                DESIGN THAT<br />
+                <span className="bg-gradient-to-r from-emerald-600 via-teal-500 to-cyan-500 bg-clip-text text-transparent">
+                  TRANSFORMS
+                </span><br />
+                SPACES
+              </h1>
+              <p className="text-lg md:text-xl text-muted-foreground font-medium tracking-wide">
+                Creative • Functional • Beautiful
+              </p>
+
+              <div className="pt-4 space-y-3">
+                <h3 className="text-xl md:text-2xl font-bold text-foreground border-b-2 border-amber-400 inline-block pb-1">
+                  Our Interior Services
+                </h3>
+                <ul className="space-y-2">
+                  {["Office Interiors", "Flat Interiors", "Residential Interiors"].map((service) => (
+                    <li key={service} className="flex items-center gap-2 text-lg text-muted-foreground">
+                      <span className="text-amber-500">✦</span> {service}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            {/* Right Image Grid */}
+            <div className="grid grid-cols-2 gap-3 animate-fade-in" style={{ animationDelay: "200ms" }}>
+              {/* Top Left - Office */}
+              <div className="rounded-3xl overflow-hidden border-2 border-teal-400/60 shadow-lg aspect-square">
+                <img src={styleLuxury} alt="Office Interior" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
+              </div>
+              {/* Top Right - Living */}
+              <div className="rounded-3xl overflow-hidden border-2 border-amber-300/60 shadow-lg aspect-square">
+                <img src={styleModern} alt="Flat Interior" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
+              </div>
+              {/* Bottom Left - Living Room */}
+              <div className="rounded-3xl overflow-hidden border-2 border-teal-400/60 shadow-lg aspect-square">
+                <img src={livingRoomLuxury} alt="Living Room" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
+              </div>
+              {/* Bottom Right - Bedroom */}
+              <div className="rounded-3xl overflow-hidden border-2 border-rose-300/60 shadow-lg aspect-square">
+                <img src={bedroomComfort} alt="Bedroom Interior" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
