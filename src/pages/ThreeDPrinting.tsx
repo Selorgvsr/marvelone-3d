@@ -296,22 +296,38 @@ const ThreeDPrinting = () => {
       </section>
 
       {/* Section 1: Revolutionizing Construction */}
-      <section className="py-20 bg-gradient-to-b from-background to-primary/5">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16 animate-fade-in">
-            <h2 className="text-4xl md:text-5xl font-bold mb-4 text-emerald-500">
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-emerald-500">
-                Printed by Robots. Perfected by Design.
-              </span>
-            </h2>
-            <p className="text-xl text-foreground/80 max-w-3xl mx-auto leading-relaxed">
-              Our 3D printing homes combine AI automation, robotics, and sustainable materials to build stronger, more
-              affordable housing. Every layer is optimized for precision, energy efficiency, and design flexibility.
-            </p>
-          </div>
-
+      <section className="relative overflow-hidden">
+        <div className="relative h-[600px] md:h-[700px]">
+          <img 
+            alt="3D Printer Building Wall" 
+            className="w-full h-full object-cover" 
+            src="/lovable-uploads/f37d389f-013f-4e38-b574-24bafe381bc8.png" 
+          />
+          {/* Dark gradient overlay */}
+          <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-black/20" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent" />
           
-
+          {/* Text overlay */}
+          <div className="absolute inset-0 flex items-end">
+            <div className="container mx-auto px-4 pb-16 md:pb-20">
+              <div className="max-w-3xl animate-fade-in">
+                <span className="inline-block px-4 py-1.5 rounded-full bg-primary/20 text-primary text-sm font-semibold mb-6 border border-primary/30 backdrop-blur-sm">
+                  REVOLUTIONARY CONSTRUCTION
+                </span>
+                <h2 className="text-4xl md:text-6xl font-bold mb-6 text-white leading-tight">
+                  Printed by Robots. <br />
+                  <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+                    Perfected by Design.
+                  </span>
+                </h2>
+                <p className="text-lg md:text-xl text-white/80 max-w-2xl leading-relaxed">
+                  Our 3D printing homes combine AI automation, robotics, and sustainable materials to build stronger, more
+                  affordable housing. Every layer is optimized for precision, energy efficiency, and design flexibility.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
 
 
 
