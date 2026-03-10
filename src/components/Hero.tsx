@@ -17,13 +17,11 @@ const Hero = () => {
         <div className="max-w-2xl space-y-6">
           {/* Heading */}
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-black text-white leading-[1.1] tracking-tight">
-            We Expert in Robotic
+            We Expert in
             <br />
             <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
-              Marvel Construction
+              Robotic Construction Technology
             </span>
-            <br />
-            Technology
           </h1>
 
           {/* Subtitle */}
