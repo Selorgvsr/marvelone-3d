@@ -1,4 +1,6 @@
-import heroBackground from "@/assets/hero-background-new.png";
+import { Link } from "react-router-dom";
+import { Button } from "@/components/ui/button";
+import heroBackground from "@/assets/hero-background-new.jpg";
 
 const Hero = () => {
   const features = [
@@ -25,7 +27,7 @@ const Hero = () => {
               Architectural Wonders
             </span>
           </h1>
-          <div className="space-y-4">
+          <div className="space-y-4 mb-8">
             {features.map((feature, index) => (
               <div
                 key={index}
@@ -41,6 +43,11 @@ const Hero = () => {
               </div>
             ))}
           </div>
+          <Link to="/contact">
+            <Button variant="hero" size="lg" className="text-lg px-8 py-6">
+              Join with Us
+            </Button>
+          </Link>
         </div>
       </div>
     </section>
