@@ -27,23 +27,40 @@ const ConstructionTech = () => {
   return <div className="min-h-screen bg-background">
       <Header />
       
-      {/* Hero Section */}
-      <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-cover bg-center" style={{
-        backgroundImage: `url(${constructionTechHero})`
-      }}>
-          <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/10 to-background"></div>
+      <section className="relative h-[600px] md:h-[700px] flex items-end overflow-hidden">
+        <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url(${constructionTechHero})` }}>
+          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/20" />
         </div>
-        <div className="relative z-10 container mx-auto px-4 text-center">
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
-            Advanced Robotic Construction
-          </h1>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-6 animate-fade-in text-teal-300">
-            Building the Future
-          </h2>
-          <p className="text-lg max-w-3xl mx-auto animate-fade-in text-card md:text-3xl">
-            Clients want their buildings delivered faster, safer, and more precise than traditional construction — with full digital control from day one.
-          </p>
+        <div className="relative z-10 container mx-auto px-4 pb-16 md:pb-20">
+          <div className="max-w-2xl space-y-6">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-black text-white leading-[1.1] tracking-tight">
+              We Expert in
+              <br />
+              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+                Robotic Construction Technology
+              </span>
+            </h1>
+            <p className="text-lg md:text-xl text-white/70 leading-relaxed max-w-xl">
+              Precision robotics, smart engineering, and advanced technology transforming the way buildings are created.
+            </p>
+            <div className="space-y-4 pt-4">
+              {[
+                { icon: "⚙️", text: "AI-Powered Construction Robots" },
+                { icon: "🏗️", text: "Faster & Safer Building Process" },
+                { icon: "📡", text: "Smart Automation & Digital Control" },
+              ].map((item, index) => (
+                <div key={index} className="flex items-center gap-4 group">
+                  <div className="flex items-center justify-center w-10 h-10 rounded-lg border border-primary/30 bg-primary/10 backdrop-blur-sm group-hover:bg-primary/20 group-hover:border-primary/50 transition-all duration-300">
+                    <span className="text-lg">{item.icon}</span>
+                  </div>
+                  <span className="text-white/90 text-lg font-medium group-hover:text-primary transition-colors duration-300">
+                    {item.text}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
