@@ -7,7 +7,7 @@ import { useNavigate } from "react-router-dom";
 import React from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import constructionTechHero from "@/assets/construction-tech-hero-new.png";
+import constructionTechHero from "@/assets/construction-tech-hero-new.jpg";
 import droneSurveyMapping from "@/assets/drone-survey-mapping.jpg";
 import droneAerialSurvey from "@/assets/drone-aerial-survey.jpg";
 import excavationRobot from "@/assets/excavation-robot.jpg";
