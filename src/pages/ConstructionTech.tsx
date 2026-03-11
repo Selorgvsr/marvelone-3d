@@ -58,11 +58,16 @@ const ConstructionTech = () => {
                     {item.text}
                   </span>
                 </div>
-              ))}
+            ))}
+            <div className="pt-4">
+              <Button variant="hero" size="lg" className="text-lg px-8 py-6" onClick={() => window.location.href = '/contact'}>
+                Join With Us
+              </Button>
             </div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
       {/* Robotic Construction Process & Equipment */}
       <RoboticConstructionProcess />
@@ -961,8 +966,8 @@ const CTASection = () => {
         <p className="text-xl text-white/80 mb-8 max-w-2xl mx-auto">
           If you’re planning your next villa, office, or R&amp;D facility, book a robotic construction consult today and see how automation can cut your build time by up to 3x
         </p>
-        <Button onClick={() => navigate('/projects')} className="bg-gradient-to-r from-secondary to-accent hover:shadow-glow transition-all duration-300 text-white font-semibold px-10 py-6 text-lg rounded-full">
-          Explore Our Robotic Projects
+        <Button onClick={() => navigate('/contact')} className="bg-gradient-to-r from-secondary to-accent hover:shadow-glow transition-all duration-300 text-white font-semibold px-10 py-6 text-lg rounded-full">
+          Join With Us
           <ChevronRight className="ml-2 h-5 w-5" />
         </Button>
       </div>
