@@ -687,7 +687,7 @@ const ThreeDPrinting = () => {
             {[{
             icon: Droplet,
             title: "Prepare Special Concrete Mix",
-            desc: "Cement, fly ash, and high-performance admixtures for optimal strength",
+            desc: "Volumetric concrete mixers are key in 3D home printing, producing precise, on-demand batches tailored for extrusion.Core materials include cement, aggregates (sand, gravel), and water, optimized for flowability and rapid setting.",
             step: "01",
             image: concreteMixingImg
           }, {
