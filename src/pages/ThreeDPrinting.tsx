@@ -445,7 +445,7 @@ const ThreeDPrinting = () => {
                 Construction
               </span>
             </h2>
-            <p className="text-xl text-slate-400 max-w-2xl mx-auto">Discover the game-changing advantages of 3D-printed homes</p>
+            <p className="text-xl max-w-2xl mx-auto text-primary-foreground">Discover the game-changing advantages of 3D-printed homes</p>
           </div>
 
           {/* Bento Grid Benefits */}
