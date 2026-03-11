@@ -67,6 +67,7 @@ const ConstructionTech = () => {
           </div>
         </div>
       </div>
+    </section>
 
       {/* Robotic Construction Process & Equipment */}
       <RoboticConstructionProcess />
