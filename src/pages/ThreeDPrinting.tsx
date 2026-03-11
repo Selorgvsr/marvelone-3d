@@ -461,7 +461,11 @@ const ThreeDPrinting = () => {
                     </div>
                     <div>
                       <h3 className="text-3xl font-bold text-white mb-1">Speed</h3>
-                      <p className="text-slate-300 text-lg leading-relaxed">3–5x faster than traditional construction methods, reducing project timelines dramatically.</p>
+                      <p className="text-slate-300 text-lg leading-relaxed">3D printing in home construction achieves up to 5x speed reductions in project timelines by automating wall extrusion, minimizing labor, and enabling continuous operation, often slashing weeks or months off traditional builds.
+​
+​
+
+Speed Mechanism</p>
                     </div>
                   </div>
                   <div className="flex items-end gap-3 shrink-0 hidden sm:flex">
@@ -550,7 +554,7 @@ const ThreeDPrinting = () => {
                   </div>
                   <div className="flex-1">
                     <h4 className="text-xl font-bold text-white mb-1">Precision</h4>
-                    <p className="text-slate-400 text-sm">±2 mm print accuracy for flawless construction</p>
+                    <p className="text-slate-400 text-sm">±2 mm print accuracy for flawless construction .3D printing in home construction achieves high precision through computer-controlled extrusion of concrete layers, typically within millimeters, enabling complex geometries without traditional formwork errors.   </p>
                   </div>
                   <span className="text-4xl font-black text-rose-400 hidden sm:block">±2mm</span>
                 </div>
@@ -588,9 +592,7 @@ const ThreeDPrinting = () => {
               </div>
             </div>
 
-            <div style={{
-            animationDelay: "0.1s"
-          }} className="bg-gradient-to-br from-purple-500/10 via-background to-violet-500/10 border border-purple-500/20 rounded-3xl p-8 hover:shadow-2xl transition-all duration-500 animate-fade-in bg-slate-950">
+            <div style={{ animationDelay: "0.1s" }} className="bg-gradient-to-br from-purple-500/10 via-background to-violet-500/10 border border-purple-500/20 rounded-3xl p-8 hover:shadow-2xl transition-all duration-500 animate-fade-in bg-slate-950">
               <div className="flex items-start gap-4 mb-4">
                 <div className="bg-purple-500/20 p-3 rounded-xl">
                   <Printer className="w-8 h-8 text-purple-400" />
@@ -606,9 +608,7 @@ const ThreeDPrinting = () => {
             </div>
           </div>
 
-          <div className="bg-gradient-to-r from-amber-500/10 via-orange-500/10 to-yellow-500/10 border-l-4 border-amber-500 rounded-xl p-6 animate-fade-in" style={{
-          animationDelay: "0.2s"
-        }}>
+          <div className="bg-gradient-to-r from-amber-500/10 via-orange-500/10 to-yellow-500/10 border-l-4 border-amber-500 rounded-xl p-6 animate-fade-in" style={{ animationDelay: "0.2s" }}>
             <div className="flex flex-col items-center text-center gap-2">
               
               
