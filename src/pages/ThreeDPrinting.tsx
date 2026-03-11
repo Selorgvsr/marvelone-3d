@@ -687,7 +687,7 @@ const ThreeDPrinting = () => {
             {[{
             icon: Droplet,
             title: "Prepare Special Concrete Mix",
-            desc: "Volumetric concrete mixers are key in 3D home printing, producing precise, on-demand batches tailored for extrusion.Core materials include cement, aggregates (sand, gravel), and water, optimized for flowability and rapid setting.",
+            desc: "Cement, fly ash, and high-performance admixtures for optimal strength",
             step: "01",
             image: concreteMixingImg
           }, {
@@ -734,7 +734,7 @@ const ThreeDPrinting = () => {
 
           <div style={{
           animationDelay: "0.4s"
-        }} className="text-center bg-gradient-to-r from-primary/20 via-accent/20 to-primary/20 border border-primary/30 rounded-2xl p-6 animate-fade-in bg-red-400">
+        }} className="text-center bg-gradient-to-r from-primary/20 via-accent/20 to-primary/20 border border-primary/30 rounded-2xl p-6 animate-fade-in bg-primary-foreground">
             <p className="text-lg text-foreground leading-relaxed">
               Home is printed in days, not months—beautiful organic curves, integrated smart systems, lower energy bills, and a healthier, eco-friendly living environment.
             </p>
