@@ -81,6 +81,21 @@ const Interior = () => {
           <div className="grid md:grid-cols-2 gap-10 items-center">
             {/* Left Content */}
             <div className="space-y-6 animate-fade-in">
+              {/* Our Interior Services - Now at top */}
+              <div className="pt-4 space-y-3">
+                <h3 className="text-xl md:text-2xl font-bold text-foreground border-b-2 border-amber-400 inline-block pb-1">
+                  Our Interior Services
+                </h3>
+                <ul className="space-y-2">
+                  {["Residential Interiors", "Flat Interiors", "Office Interiors"].map((service) => (
+                    <li key={service} className="flex items-center gap-2 text-lg text-muted-foreground">
+                      <span className="text-amber-500">✦</span> {service}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              {/* Main Heading - Now at bottom */}
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-black leading-tight tracking-tight text-foreground">
                 INTERIOR<br />
                 DESIGN THAT<br />
@@ -92,19 +107,6 @@ const Interior = () => {
               <p className="text-lg md:text-xl text-muted-foreground font-medium tracking-wide">
                 Creative • Functional • Beautiful
               </p>
-
-              <div className="pt-4 space-y-3">
-                <h3 className="text-xl md:text-2xl font-bold text-foreground border-b-2 border-amber-400 inline-block pb-1">
-                  Our Interior Services
-                </h3>
-                <ul className="space-y-2">
-                  {["Office Interiors", "Flat Interiors", "Residential Interiors"].map((service) => (
-                    <li key={service} className="flex items-center gap-2 text-lg text-muted-foreground">
-                      <span className="text-amber-500">✦</span> {service}
-                    </li>
-                  ))}
-                </ul>
-              </div>
             </div>
 
             {/* Right Image Grid */}
