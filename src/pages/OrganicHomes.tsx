@@ -2,8 +2,9 @@ import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
 import { Card, CardContent } from "@/components/ui/card";
-import organicHero from "@/assets/organic-hero.jpg";
+import organicHero from "@/assets/organic-hero-new.png";
 import natureTechUnite from "@/assets/nature-tech-unite.jpg";
 import energyDashboard from "@/assets/energy-dashboard.jpg";
 import greenFacade from "@/assets/green-facade.jpg";
@@ -38,20 +39,36 @@ const OrganicHomes = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative h-[600px] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-cover bg-center" style={{
-        backgroundImage: `url(${organicHero})`
-      }}>
-          <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/10 to-background"></div>
+      <section className="relative h-[600px] md:h-[700px] flex items-center overflow-hidden">
+        <div
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: `url(${organicHero})` }}
+        >
+          <div className="absolute inset-0 bg-gradient-to-r from-black/10 via-transparent to-transparent" />
         </div>
-        <div className="relative z-10 container mx-auto px-4 text-center">
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 animate-fade-in">
-            Organic Homes
-          </h1>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text mb-8 animate-fade-in text-lime-500">
-            Where Wellness Meets Sustainable Living
-          </h2>
-          
+        <div className="relative z-10 container mx-auto px-4">
+          <div className="max-w-xl">
+            <p className="text-lg md:text-xl text-white/90 mb-2 animate-fade-in">
+              we Specialize
+            </p>
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-black text-white leading-[1.1] mb-4 animate-fade-in">
+              Organic Home
+              <br />
+              <span className="text-white">Construction</span>
+            </h1>
+            <p className="text-xl md:text-2xl text-white/90 font-medium animate-fade-in">
+              We Together Save the
+              <br />
+              Next Generation
+            </p>
+            <div className="mt-8 animate-fade-in">
+              <Link to="/contact">
+                <Button variant="hero" size="lg" className="text-lg px-8 py-6">
+                  Join with Us
+                </Button>
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
 
