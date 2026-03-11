@@ -135,12 +135,24 @@ const ThreeDPrinting = () => {
           <div className="bg-gradient-to-r from-primary/20 via-accent/15 to-primary/20 backdrop-blur-xl border-t border-white/10">
             <div className="container mx-auto px-4 md:px-8 lg:px-16 py-5">
               <p className="text-base font-bold text-white tracking-wide text-center leading-relaxed md:text-2xl lg:text-3xl">
-                We Build Our Dream Home In Just Months With{" "}
-                <span className="bg-gradient-to-r from-primary via-accent to-emerald-400 bg-clip-text text-transparent">Stunning Interior Aesthetics</span>,{" "}
-                Beautiful Exterior Design, And Modern Architectural Curves That Bring{" "}
-                <span className="bg-gradient-to-r from-accent via-primary to-emerald-400 bg-clip-text text-transparent">Elegance And Cost Savings</span>{" "}
-                Together.
+                We Build in Just Months
               </p>
+              <p className="text-base font-bold text-white tracking-wide text-center leading-relaxed md:text-2xl lg:text-3xl mt-2">
+                <span className="bg-gradient-to-r from-primary via-accent to-emerald-400 bg-clip-text text-transparent">Stunning Interior & Exterior Aesthetic Design</span>
+              </p>
+              <p className="text-base font-bold text-white tracking-wide text-center leading-relaxed md:text-2xl lg:text-3xl mt-2">
+                <span className="bg-gradient-to-r from-accent via-primary to-emerald-400 bg-clip-text text-transparent">Modern Architectural Curves, Elegance & Cost Saving Together</span>
+              </p>
+              <div className="flex justify-center mt-6">
+                <Button 
+                  variant="hero" 
+                  size="lg" 
+                  className="text-lg px-8 py-6" 
+                  onClick={() => window.location.href = '/contact'}
+                >
+                  Join with Us
+                </Button>
+              </div>
             </div>
           </div>
         </div>
