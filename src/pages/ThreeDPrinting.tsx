@@ -461,11 +461,11 @@ const ThreeDPrinting = () => {
                     </div>
                     <div>
                       <h3 className="text-3xl font-bold text-white mb-1">Speed</h3>
-                      <p className="text-slate-300 text-lg leading-relaxed">3D printing in home construction achieves up to 5x speed reductions in project timelines by automating wall extrusion, minimizing labor, and enabling continuous operation, often slashing weeks or months off traditional builds.
-​
-​
+                      <p className="text-slate-300 text-lg leading-relaxed">3D printing in home construction achieves up to 5x speed reductions in project timelines by automating wall extrusion, minimizing labor, and enabling continuous operation, often slashing weeks or months off traditional builds. ​ ​ 
 
-Speed Mechanism</p>
+
+
+                    </p>
                     </div>
                   </div>
                   <div className="flex items-end gap-3 shrink-0 hidden sm:flex">
