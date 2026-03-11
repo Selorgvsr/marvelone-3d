@@ -298,11 +298,11 @@ const ThreeDPrinting = () => {
       {/* Section 1: Revolutionizing Construction */}
       <section className="relative overflow-hidden">
         <div className="relative h-[600px] md:h-[700px]">
-          <img 
-            alt="3D Printer Building Wall" 
-            className="w-full h-full object-cover" 
-            src="/lovable-uploads/f37d389f-013f-4e38-b574-24bafe381bc8.png" 
-          />
+          <img
+          alt="3D Printer Building Wall"
+          className="w-full h-full object-cover"
+          src="/lovable-uploads/f37d389f-013f-4e38-b574-24bafe381bc8.png" />
+        
           {/* Dark gradient overlay */}
           <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-black/20" />
           <div className="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent" />
@@ -685,51 +685,51 @@ const ThreeDPrinting = () => {
 
           <div className="max-w-6xl mx-auto space-y-8 mb-8">
             {[{
-              icon: Droplet,
-              title: "Prepare Special Concrete Mix",
-              desc: "Cement, fly ash, and high-performance admixtures for optimal strength",
-              step: "01",
-              image: concreteMixingImg
-            }, {
-              icon: FileCheck,
-              title: "Load Design & Calibrate",
-              desc: "Digital blueprint loaded into printer with precision calibration",
-              step: "02",
-              image: designCalibrateImg
-            }, {
-              icon: Layers,
-              title: "Layer-by-Layer Printing",
-              desc: "Print with embedded conduits for electrical and plumbing systems",
-              step: "03",
-              image: layerPrintingImg
-            }, {
-              icon: Camera,
-              title: "Real-Time Monitoring",
-              desc: "Sensors and drones provide continuous quality oversight",
-              step: "04",
-              image: realtimeMonitoringImg
-            }].map((step, idx) => (
-              <div key={idx} style={{ animationDelay: `${idx * 0.1}s` }}
-                className="group grid md:grid-cols-2 gap-6 bg-gradient-to-r from-muted/50 to-background border border-border/50 rounded-2xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-500 animate-fade-in">
+            icon: Droplet,
+            title: "Prepare Special Concrete Mix",
+            desc: "Cement, fly ash, and high-performance admixtures for optimal strength",
+            step: "01",
+            image: concreteMixingImg
+          }, {
+            icon: FileCheck,
+            title: "Load Design & Calibrate",
+            desc: "Digital blueprint loaded into printer with precision calibration",
+            step: "02",
+            image: designCalibrateImg
+          }, {
+            icon: Layers,
+            title: "Layer-by-Layer Printing",
+            desc: "Print with embedded conduits for electrical and plumbing systems",
+            step: "03",
+            image: layerPrintingImg
+          }, {
+            icon: Camera,
+            title: "Real-Time Monitoring",
+            desc: "Sensors and drones provide continuous quality oversight",
+            step: "04",
+            image: realtimeMonitoringImg
+          }].map((step, idx) =>
+          <div key={idx} style={{ animationDelay: `${idx * 0.1}s` }}
+          className="group grid md:grid-cols-2 gap-6 bg-gradient-to-r from-muted/50 to-background border border-border/50 rounded-2xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-500 animate-fade-in">
                 <div className="flex items-center gap-6 h-full">
                   <div className="flex-shrink-0">
-                    <div className="text-4xl font-bold text-primary/30 mb-2">{step.step}</div>
+                    <div className="text-4xl font-bold mb-2 text-primary-foreground">{step.step}</div>
                     <div className="w-14 h-14 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 bg-neutral-950">
                       <step.icon className="w-7 h-7 text-primary" />
                     </div>
                   </div>
                   <div className="flex flex-col justify-center">
-                    <h4 className="text-xl font-bold mb-2 text-foreground group-hover:text-primary transition-colors">
+                    <h4 className="font-bold mb-2 text-foreground group-hover:text-primary transition-colors text-4xl">
                       {step.title}
                     </h4>
-                    <p className="text-foreground/70 leading-relaxed">{step.desc}</p>
+                    <p className="leading-relaxed text-primary-foreground text-2xl">{step.desc}</p>
                   </div>
                 </div>
                 <div className="rounded-2xl overflow-hidden">
                   <img src={step.image} alt={step.title} className="w-full h-48 md:h-full object-cover rounded-2xl group-hover:scale-105 transition-transform duration-500" />
                 </div>
               </div>
-            ))}
+          )}
           </div>
 
           <div style={{
