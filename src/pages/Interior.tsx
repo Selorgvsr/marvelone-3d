@@ -107,6 +107,11 @@ const Interior = () => {
               <p className="text-lg md:text-xl text-muted-foreground font-medium tracking-wide">
                 Creative • Functional • Beautiful
               </p>
+              <div className="pt-2">
+                <Button variant="hero" size="lg" className="text-lg px-8 py-6" onClick={() => window.location.href = '/contact'}>
+                  Join With Us
+                </Button>
+              </div>
             </div>
 
             {/* Right Image Grid */}
