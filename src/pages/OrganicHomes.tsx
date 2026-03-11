@@ -41,14 +41,14 @@ const OrganicHomes = () => {
       {/* Hero Section */}
       <section className="relative h-[600px] md:h-[700px] flex items-center overflow-hidden">
         <div
-          className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${organicHero})` }}
-        >
+        className="absolute inset-0 bg-cover bg-center"
+        style={{ backgroundImage: `url(${organicHero})` }}>
+        
           <div className="absolute inset-0 bg-gradient-to-r from-black/10 via-transparent to-transparent" />
         </div>
         <div className="relative z-10 container mx-auto px-4">
           <div className="max-w-xl">
-            <p className="text-lg md:text-xl text-white/90 mb-2 animate-fade-in">
+            <p className="text-lg text-white/90 mb-2 animate-fade-in md:text-4xl">
               we Specialize
             </p>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-black text-white leading-[1.1] mb-4 animate-fade-in">
