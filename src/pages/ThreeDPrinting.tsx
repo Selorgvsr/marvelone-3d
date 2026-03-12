@@ -1012,44 +1012,44 @@ const ThreeDPrinting = () => {
           </div>
 
           {/* D. Interior Surface Finishes */}
-          <div className="mb-20 animate-fade-in">
-            <div className="flex items-center gap-4 mb-8">
-              <div className="bg-gradient-to-br from-green-500 to-emerald-500 w-12 h-12 rounded-xl flex items-center justify-center shadow-lg">
-                <Gauge className="w-6 h-6 text-white" />
-              </div>
-              <h4 className="text-3xl font-bold text-slate-50">Interior Surface Finishes</h4>
-            </div>
+          
 
-            <div className="grid md:grid-cols-5 gap-4">
-              {[{
-              title: "Polished Concrete",
-              desc: "Smooth modern finish",
-              icon: Award
-            }, {
-              title: "Texture Prints",
-              desc: "Custom surface patterns",
-              icon: Layers
-            }, {
-              title: "Matte Mineral",
-              desc: "Premium coating",
-              icon: Shield
-            }, {
-              title: "Micro-topping",
-              desc: "Ultra-smooth finish",
-              icon: CheckCircle
-            }, {
-              title: "Lime-plaster Effect",
-              desc: "Natural aesthetic",
-              icon: Leaf
-            }].map((item, idx) => <div key={idx} className="group bg-gradient-to-br from-background/90 to-muted/40 backdrop-blur-sm border border-border/40 rounded-xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center bg-emerald-300">
-                  <div className="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center mb-4 mx-auto group-hover:scale-110 transition-transform">
-                    <item.icon className="w-6 h-6 text-primary" />
-                  </div>
-                  <h5 className="font-bold mb-2 text-sm text-foreground">{item.title}</h5>
-                  <p className="text-xs text-foreground/60">{item.desc}</p>
-                </div>)}
-            </div>
-          </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
 
           {/* E. Customizable Interior Themes */}
           
