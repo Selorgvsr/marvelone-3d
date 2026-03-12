@@ -141,7 +141,7 @@ const ThreeDPrinting = () => {
                 <span className="bg-gradient-to-r from-primary via-accent to-emerald-400 bg-clip-text text-transparent">Stunning Interior & Exterior Aesthetic Design</span>
               </p>
               <p className="text-base font-bold text-white tracking-wide text-center leading-relaxed md:text-2xl lg:text-3xl mt-2">
-                <span className="bg-gradient-to-r from-accent via-primary to-emerald-400 bg-clip-text text-transparent">Modern Architectural Curves, Elegance & Cost Saving Together</span>
+                <span className="bg-gradient-to-r from-accent via-primary to-emerald-400 bg-clip-text text-transparent">Modern Architectural Curves, Elegance & Cost Saving </span>
               </p>
               <div className="flex justify-center mt-6">
                 <Button 
