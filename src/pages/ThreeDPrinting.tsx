@@ -144,12 +144,12 @@ const ThreeDPrinting = () => {
                 <span className="bg-gradient-to-r from-accent via-primary to-emerald-400 bg-clip-text text-transparent">Modern Architectural Curves, Elegance & Cost Saving </span>
               </p>
               <div className="flex justify-center mt-6">
-                <Button 
-                  variant="hero" 
-                  size="lg" 
-                  className="text-lg px-8 py-6" 
-                  onClick={() => window.location.href = '/contact'}
-                >
+                <Button
+                variant="hero"
+                size="lg"
+                className="text-lg px-8 py-6"
+                onClick={() => window.location.href = '/contact'}>
+                
                   Join with Us
                 </Button>
               </div>
@@ -1207,7 +1207,7 @@ const ThreeDPrinting = () => {
                 <h3 className="text-2xl md:text-3xl font-bold text-slate-50">
                   Eco-Friendly 3D Printed Structures
                 </h3>
-                <p className="text-lg text-slate-300 leading-relaxed">
+                <p className="text-lg leading-relaxed text-card-foreground">
                   Our Organic Homes combine the <span className="text-emerald-400 font-semibold">purity of natural materials</span> with the precision of advanced 3D printing technology. Using eco-friendly mixes, sustainable aggregates, and low-carbon additives, our machines print structures that are healthier, stronger, and far more energy-efficient.
                 </p>
               </div>
