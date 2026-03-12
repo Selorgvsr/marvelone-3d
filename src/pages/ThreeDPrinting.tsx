@@ -1231,7 +1231,7 @@ const ThreeDPrinting = () => {
                 <h3 className="text-2xl md:text-3xl font-bold text-slate-50">
                   Digitally Designed, Robotically Built
                 </h3>
-                <p className="text-lg text-slate-300 leading-relaxed">
+                <p className="text-lg leading-relaxed text-accent-foreground">
                   Every wall is <span className="text-emerald-400 font-semibold">digitally designed and robotically extruded</span> to create naturally breathable, temperature-balanced living spaces. This system reduces cement usage, eliminates construction waste, and delivers a toxin-free environment that supports long-term wellness.
                 </p>
               </div>
@@ -1255,7 +1255,7 @@ const ThreeDPrinting = () => {
                 <h3 className="text-2xl md:text-3xl font-bold text-slate-50">
                   Nature-Inspired Organic Forms
                 </h3>
-                <p className="text-lg text-slate-300 leading-relaxed">
+                <p className="text-lg leading-relaxed text-accent-foreground">
                   3D printing lets us shape <span className="text-emerald-400 font-semibold">organic curves, open spaces, and nature-inspired forms</span> that aren't possible with traditional methods. The result is a home that's smart, sustainable, and beautifully aligned with nature—crafted by machines, made for healthy living.
                 </p>
               </div>
