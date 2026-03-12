@@ -1193,39 +1193,76 @@ const ThreeDPrinting = () => {
             </p>
           </div>
 
-          {/* Feature Description Card */}
-          <div className="max-w-6xl mx-auto mb-16 animate-fade-in">
-            <div className="relative group">
-              <div className="absolute -inset-1 bg-gradient-to-r from-emerald-600 via-green-600 to-teal-600 rounded-3xl blur-2xl opacity-20 group-hover:opacity-30 transition-opacity duration-500" />
-              <div className="relative backdrop-blur-xl border border-emerald-500/20 rounded-3xl p-8 md:p-12 shadow-2xl bg-slate-900">
-                <div className="flex items-start gap-6 mb-6">
-                  <div className="flex-shrink-0 w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-500 to-green-600 flex items-center justify-center shadow-lg">
-                    <Leaf className="h-8 w-8 text-white" />
+          {/* 3 Alternating Points with Images */}
+          <div className="max-w-6xl mx-auto mb-16 space-y-20">
+            {/* Point 1 - Image Right */}
+            <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 animate-fade-in">
+              <div className="flex-1 space-y-4">
+                <div className="flex items-center gap-4 mb-2">
+                  <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-500 to-green-600 flex items-center justify-center shadow-lg">
+                    <span className="text-2xl font-black text-white">01</span>
                   </div>
-                  <div>
-                    <h3 className="text-2xl md:text-3xl font-bold mb-4 text-slate-50">
-                      Organic Homes Powered by 3D Printing Technology
-                    </h3>
-                    <div className="h-1 w-24 bg-gradient-to-r from-emerald-500 to-green-500 rounded-full" />
-                  </div>
+                  <div className="h-1 flex-1 bg-gradient-to-r from-emerald-500/60 to-transparent rounded-full" />
                 </div>
-                
-                <div className="space-y-5 text-lg md:text-xl text-foreground/90 leading-relaxed">
-                  <p className="text-slate-50">
-                    Our Organic Homes combine the <span className="text-emerald-500 font-semibold">purity of natural materials</span> with the precision of advanced 3D printing technology. Using eco-friendly mixes, sustainable aggregates, and low-carbon additives, our machines print structures that are healthier, stronger, and far more energy-efficient.
-                  </p>
-                  
-                  <p className="text-slate-50">
-                    Every wall is <span className="text-emerald-500 font-semibold">digitally designed and robotically extruded</span> to create naturally breathable, temperature-balanced living spaces. This system reduces cement usage, eliminates construction waste, and delivers a toxin-free environment that supports long-term wellness.
-                  </p>
-                  
-                  <p className="text-slate-50">
-                    3D printing lets us shape <span className="text-emerald-500 font-semibold">organic curves, open spaces, and nature-inspired forms</span> that aren't possible with traditional methods.
-                  </p>
-                  
-                  <p className="text-base md:text-lg italic pt-4 border-t border-emerald-500/20 text-slate-50">
-                    The result is a home that's smart, sustainable, and beautifully aligned with nature—<span className="text-emerald-500 font-semibold not-italic">crafted by machines, made for healthy living.</span>
-                  </p>
+                <h3 className="text-2xl md:text-3xl font-bold text-slate-50">
+                  Eco-Friendly 3D Printed Structures
+                </h3>
+                <p className="text-lg text-slate-300 leading-relaxed">
+                  Our Organic Homes combine the <span className="text-emerald-400 font-semibold">purity of natural materials</span> with the precision of advanced 3D printing technology. Using eco-friendly mixes, sustainable aggregates, and low-carbon additives, our machines print structures that are healthier, stronger, and far more energy-efficient.
+                </p>
+              </div>
+              <div className="flex-1 w-full">
+                <div className="relative group rounded-3xl overflow-hidden shadow-2xl border border-emerald-500/20">
+                  <img src={organicSmartHomeExterior} alt="Eco-friendly 3D printed home" className="w-full aspect-[4/3] object-cover group-hover:scale-105 transition-transform duration-700" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/40 to-transparent" />
+                </div>
+              </div>
+            </div>
+
+            {/* Point 2 - Image Left */}
+            <div className="flex flex-col md:flex-row-reverse items-center gap-8 md:gap-12 animate-fade-in" style={{ animationDelay: '0.15s' }}>
+              <div className="flex-1 space-y-4">
+                <div className="flex items-center gap-4 mb-2">
+                  <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-green-500 to-teal-600 flex items-center justify-center shadow-lg">
+                    <span className="text-2xl font-black text-white">02</span>
+                  </div>
+                  <div className="h-1 flex-1 bg-gradient-to-r from-green-500/60 to-transparent rounded-full" />
+                </div>
+                <h3 className="text-2xl md:text-3xl font-bold text-slate-50">
+                  Digitally Designed, Robotically Built
+                </h3>
+                <p className="text-lg text-slate-300 leading-relaxed">
+                  Every wall is <span className="text-emerald-400 font-semibold">digitally designed and robotically extruded</span> to create naturally breathable, temperature-balanced living spaces. This system reduces cement usage, eliminates construction waste, and delivers a toxin-free environment that supports long-term wellness.
+                </p>
+              </div>
+              <div className="flex-1 w-full">
+                <div className="relative group rounded-3xl overflow-hidden shadow-2xl border border-emerald-500/20">
+                  <img src={organic3dPrintingConstruction} alt="Robotic 3D printing construction" className="w-full aspect-[4/3] object-cover group-hover:scale-105 transition-transform duration-700" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/40 to-transparent" />
+                </div>
+              </div>
+            </div>
+
+            {/* Point 3 - Image Right */}
+            <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 animate-fade-in" style={{ animationDelay: '0.3s' }}>
+              <div className="flex-1 space-y-4">
+                <div className="flex items-center gap-4 mb-2">
+                  <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-teal-500 to-emerald-600 flex items-center justify-center shadow-lg">
+                    <span className="text-2xl font-black text-white">03</span>
+                  </div>
+                  <div className="h-1 flex-1 bg-gradient-to-r from-teal-500/60 to-transparent rounded-full" />
+                </div>
+                <h3 className="text-2xl md:text-3xl font-bold text-slate-50">
+                  Nature-Inspired Organic Forms
+                </h3>
+                <p className="text-lg text-slate-300 leading-relaxed">
+                  3D printing lets us shape <span className="text-emerald-400 font-semibold">organic curves, open spaces, and nature-inspired forms</span> that aren't possible with traditional methods. The result is a home that's smart, sustainable, and beautifully aligned with nature—crafted by machines, made for healthy living.
+                </p>
+              </div>
+              <div className="flex-1 w-full">
+                <div className="relative group rounded-3xl overflow-hidden shadow-2xl border border-emerald-500/20">
+                  <img src={organicArchitectureDesign} alt="Nature-inspired organic architecture" className="w-full aspect-[4/3] object-cover group-hover:scale-105 transition-transform duration-700" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/40 to-transparent" />
                 </div>
               </div>
             </div>
