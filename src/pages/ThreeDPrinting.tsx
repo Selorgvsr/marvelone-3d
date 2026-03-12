@@ -1143,7 +1143,7 @@ const ThreeDPrinting = () => {
 
             <div style={{
             animationDelay: "0.3s"
-          }} className="bg-gradient-to-r from-primary/20 via-accent/20 to-primary/20 border-2 rounded-3xl p-8 animate-fade-in border-secondary bg-indigo-500">
+          }} className="bg-gradient-to-r from-primary/20 via-accent/20 to-primary/20 border-2 rounded-3xl p-8 animate-fade-in border-secondary bg-blue-700">
               <div className="flex items-start gap-6">
                 <div className="flex-shrink-0">
                   <div className="bg-primary/20 w-16 h-16 rounded-2xl flex items-center justify-center">
