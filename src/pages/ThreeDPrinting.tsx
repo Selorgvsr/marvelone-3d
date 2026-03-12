@@ -58,6 +58,7 @@ import futuristicInteriorImg from "@/assets/3d-futuristic-interior.jpg";
 import smartHomeImg from "@/assets/3d-smart-home.jpg";
 import digitalToRealImg from "@/assets/3d-digital-to-real.jpg";
 import digitalArchitecturalModelImg from "@/assets/digital-architectural-model.jpg";
+import printedHomeComplexImg from "@/assets/3d-printed-home-complex.jpg";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 const ThreeDPrinting = () => {
