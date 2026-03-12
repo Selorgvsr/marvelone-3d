@@ -47,6 +47,7 @@ import mediterraneanTerraceHome from "@/assets/mediterranean-terrace-home.jpg";
 import timberDeckHouse from "@/assets/timber-deck-house.jpg";
 import robotElectricalPlumbing from "@/assets/robot-electrical-plumbing.jpg";
 import roboticPrintingImg from "@/assets/3d-robotic-printing.jpg";
+import robotGantryImg from "@/assets/3d-printing-robot-gantry.jpg";
 import fastConstructionImg from "@/assets/3d-fast-construction.jpg";
 import curvedWallsImg from "@/assets/3d-curved-walls.jpg";
 import ecoMaterialsImg from "@/assets/3d-eco-materials.jpg";
