@@ -313,9 +313,9 @@ const ThreeDPrinting = () => {
       <section className="relative overflow-hidden">
         <div className="relative h-[600px] md:h-[700px]">
           <img
-          alt="3D Printer Building Wall"
+          alt="3D Printed Home Complex"
           className="w-full h-full object-cover"
-          src="/lovable-uploads/f37d389f-013f-4e38-b574-24bafe381bc8.png" />
+          src={printedHomeComplexImg} />
         
           {/* Dark gradient overlay */}
           <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-black/20" />
