@@ -208,7 +208,7 @@ const ThreeDPrinting = () => {
             text: "We build next-generation homes using advanced robotic 3D printing technology",
             highlight: "next-generation",
             icon: Printer,
-            image: roboticPrintingImg
+            image: "/lovable-uploads/05bfe526-6dcc-4012-96b5-254b3d99c149.jpg"
           }, {
             text: "We reduce construction time by up to 70% through automated layer-by-layer printing",
             highlight: "70%",
@@ -228,17 +228,17 @@ const ThreeDPrinting = () => {
             text: "We integrate smart electrical and plumbing pathways inside printed walls",
             highlight: "smart",
             icon: Zap,
-            image: smartUtilitiesImg
+            image: "/lovable-uploads/dbccde91-d14c-4b88-9e3d-cb0d33bb24aa.jpg"
           }, {
             text: "We create ultra-precise structures with ±2 mm accuracy",
             highlight: "±2 mm accuracy",
             icon: Ruler,
-            image: precisionBuildImg
+            image: "/lovable-uploads/018e318e-0b7c-4c2f-bc7a-bbcc6ccf034e.jpg"
           }, {
             text: "We deliver stronger, safer, and long-lasting monolithic buildings",
             highlight: "stronger, safer",
             icon: Shield,
-            image: monolithicBuildingImg
+            image: "/lovable-uploads/698a487c-32a0-4a2b-927f-baeb3c21026a.png"
           }, {
             text: "We provide futuristic interior designs with printed textures and built-in elements",
             highlight: "futuristic",
@@ -253,7 +253,7 @@ const ThreeDPrinting = () => {
             text: "We turn digital architectural models into real homes faster, cleaner, and more efficiently",
             highlight: "faster, cleaner",
             icon: Target,
-            image: digitalToRealImg
+            image: "/lovable-uploads/46968098-3510-4db8-87a3-ff36a46f72d8.jpg"
           }].map((item, idx) =>
           <div
             key={idx}
