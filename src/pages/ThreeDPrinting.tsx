@@ -208,7 +208,7 @@ const ThreeDPrinting = () => {
             text: "We build next-generation homes using advanced robotic 3D printing technology",
             highlight: "next-generation",
             icon: Printer,
-            image: roboticPrintingImg
+            image: "/lovable-uploads/05bfe526-6dcc-4012-96b5-254b3d99c149.jpg"
           }, {
             text: "We reduce construction time by up to 70% through automated layer-by-layer printing",
             highlight: "70%",
@@ -228,17 +228,17 @@ const ThreeDPrinting = () => {
             text: "We integrate smart electrical and plumbing pathways inside printed walls",
             highlight: "smart",
             icon: Zap,
-            image: smartUtilitiesImg
+            image: "/lovable-uploads/dbccde91-d14c-4b88-9e3d-cb0d33bb24aa.jpg"
           }, {
             text: "We create ultra-precise structures with ±2 mm accuracy",
             highlight: "±2 mm accuracy",
             icon: Ruler,
-            image: precisionBuildImg
+            image: "/lovable-uploads/018e318e-0b7c-4c2f-bc7a-bbcc6ccf034e.jpg"
           }, {
             text: "We deliver stronger, safer, and long-lasting monolithic buildings",
             highlight: "stronger, safer",
             icon: Shield,
-            image: monolithicBuildingImg
+            image: "/lovable-uploads/698a487c-32a0-4a2b-927f-baeb3c21026a.png"
           }, {
             text: "We provide futuristic interior designs with printed textures and built-in elements",
             highlight: "futuristic",
@@ -253,7 +253,7 @@ const ThreeDPrinting = () => {
             text: "We turn digital architectural models into real homes faster, cleaner, and more efficiently",
             highlight: "faster, cleaner",
             icon: Target,
-            image: digitalToRealImg
+            image: "/lovable-uploads/46968098-3510-4db8-87a3-ff36a46f72d8.jpg"
           }].map((item, idx) =>
           <div
             key={idx}
@@ -1304,18 +1304,17 @@ const ThreeDPrinting = () => {
                 image: timberDeckHouse,
                 title: "Timber Deck Home",
                 desc: "Outdoor living with sustainable materials"
-              }].map((slide, idx) => {}
-
-
-
-
-
-
-
-
-
-
-              )}
+              }].map((slide, idx) => (
+                <CarouselItem key={idx} className="md:basis-1/2 lg:basis-1/3 p-2">
+                  <div className="group relative overflow-hidden rounded-2xl aspect-[4/3] border border-emerald-500/20">
+                    <img src={slide.image} alt={slide.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-6">
+                      <h4 className="text-white font-bold text-lg mb-1">{slide.title}</h4>
+                      <p className="text-emerald-400 text-sm">{slide.desc}</p>
+                    </div>
+                  </div>
+                </CarouselItem>
+              ))}
               </CarouselContent>
               <CarouselPrevious className="hidden md:flex -left-12 bg-emerald-600 hover:bg-emerald-700 border-emerald-600 text-white shadow-xl" />
               <CarouselNext className="hidden md:flex -right-12 bg-emerald-600 hover:bg-emerald-700 border-emerald-600 text-white shadow-xl" />
