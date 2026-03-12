@@ -1204,7 +1204,7 @@ const ThreeDPrinting = () => {
                   </div>
                   <div className="h-1 flex-1 bg-gradient-to-r from-emerald-500/60 to-transparent rounded-full" />
                 </div>
-                <h3 className="text-2xl md:text-3xl font-bold text-slate-50">
+                <h3 className="text-2xl md:text-3xl font-bold text-primary">
                   Eco-Friendly 3D Printed Structures
                 </h3>
                 <p className="text-lg leading-relaxed text-card-foreground">
@@ -1228,7 +1228,7 @@ const ThreeDPrinting = () => {
                   </div>
                   <div className="h-1 flex-1 bg-gradient-to-r from-green-500/60 to-transparent rounded-full" />
                 </div>
-                <h3 className="text-2xl md:text-3xl font-bold text-slate-50">
+                <h3 className="text-2xl md:text-3xl font-bold text-primary">
                   Digitally Designed, Robotically Built
                 </h3>
                 <p className="text-lg leading-relaxed text-accent-foreground">
@@ -1252,7 +1252,7 @@ const ThreeDPrinting = () => {
                   </div>
                   <div className="h-1 flex-1 bg-gradient-to-r from-teal-500/60 to-transparent rounded-full" />
                 </div>
-                <h3 className="text-2xl md:text-3xl font-bold text-slate-50">
+                <h3 className="text-2xl md:text-3xl font-bold text-primary">
                   Nature-Inspired Organic Forms
                 </h3>
                 <p className="text-lg leading-relaxed text-accent-foreground">
