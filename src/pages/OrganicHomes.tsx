@@ -54,7 +54,7 @@ const OrganicHomes = () => {
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-black leading-[1.1] mb-4 animate-fade-in text-accent">
               Organic Home
               <br />
-              <span className="text-gray-950">Construction</span>
+              <span className="text-primary-foreground">Construction</span>
             </h1>
             <p className="text-xl font-medium animate-fade-in text-left md:text-3xl text-gray-950">
               We Together Save the
