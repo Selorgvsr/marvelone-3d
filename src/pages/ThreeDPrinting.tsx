@@ -58,6 +58,7 @@ import futuristicInteriorImg from "@/assets/3d-futuristic-interior.jpg";
 import smartHomeImg from "@/assets/3d-smart-home.jpg";
 import digitalToRealImg from "@/assets/3d-digital-to-real.jpg";
 import digitalArchitecturalModelImg from "@/assets/digital-architectural-model.jpg";
+import printedHomeComplexImg from "@/assets/3d-printed-home-complex.jpg";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 const ThreeDPrinting = () => {
@@ -313,9 +314,9 @@ const ThreeDPrinting = () => {
       <section className="relative overflow-hidden">
         <div className="relative h-[600px] md:h-[700px]">
           <img
-          alt="3D Printer Building Wall"
+          alt="3D Printed Home Complex"
           className="w-full h-full object-cover"
-          src="/lovable-uploads/f37d389f-013f-4e38-b574-24bafe381bc8.png" />
+          src={printedHomeComplexImg} />
         
           {/* Dark gradient overlay */}
           <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-black/20" />
