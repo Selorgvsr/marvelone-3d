@@ -48,15 +48,15 @@ const OrganicHomes = () => {
         </div>
         <div className="relative z-10 container mx-auto px-4">
           <div className="max-w-xl">
-            <p className="text-lg text-white/90 mb-2 animate-fade-in md:text-4xl">
+            <p className="text-lg mb-2 animate-fade-in md:text-4xl text-gray-950">
               we Specialize
             </p>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-black leading-[1.1] mb-4 animate-fade-in text-accent">
               Organic Home
               <br />
-              <span className="text-white">Construction</span>
+              <span className="text-gray-950">Construction</span>
             </h1>
-            <p className="text-xl text-white/90 font-medium animate-fade-in text-left md:text-3xl">
+            <p className="text-xl font-medium animate-fade-in text-left md:text-3xl text-gray-950">
               We Together Save the
               <br />
               Next Generation
