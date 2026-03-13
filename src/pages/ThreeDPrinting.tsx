@@ -1314,9 +1314,7 @@ const ThreeDPrinting = () => {
                     </div>
                   </div>
                 </CarouselItem>
-              )}
-
-              )}
+              ))}
               </CarouselContent>
               <CarouselPrevious className="hidden md:flex -left-12 bg-emerald-600 hover:bg-emerald-700 border-emerald-600 text-white shadow-xl" />
               <CarouselNext className="hidden md:flex -right-12 bg-emerald-600 hover:bg-emerald-700 border-emerald-600 text-white shadow-xl" />
