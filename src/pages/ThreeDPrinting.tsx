@@ -717,7 +717,7 @@ const ThreeDPrinting = () => {
             title: "Layer-by-Layer Printing",
             desc: "Print with embedded conduits for electrical and plumbing systems",
             step: "03",
-            image: "/lovable-uploads/1a314fb3-64bc-453c-a728-cb9e3d773eff.jpg"
+            image: layerPrintingImg
           }, {
             icon: Camera,
             title: "Real-Time Monitoring",
