@@ -1216,7 +1216,7 @@ const ThreeDPrinting = () => {
               </div>
               <div className="flex-1 w-full">
                 <div className="relative group rounded-3xl overflow-hidden shadow-2xl border border-emerald-500/20">
-                  <img src={organicSmartHomeExterior} alt="Eco-friendly 3D printed home" className="w-full aspect-[4/3] object-cover group-hover:scale-105 transition-transform duration-700" />
+                  <img src={organicInteriorImg} alt="Eco-friendly 3D printed organic interior" className="w-full aspect-[4/3] object-cover group-hover:scale-105 transition-transform duration-700" />
                   <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/40 to-transparent" />
                 </div>
               </div>
