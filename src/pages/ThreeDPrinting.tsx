@@ -36,6 +36,7 @@ import organicArchitectureDesign from "@/assets/organic-architecture-design.jpg"
 import natureIntegratedHome from "@/assets/nature-integrated-home.jpg";
 import sustainableConstructionSite from "@/assets/sustainable-construction-site.jpg";
 import organicSmartHomeExterior from "@/assets/organic-smart-home-exterior.jpg";
+import organicInteriorImg from "@/assets/3d-organic-interior.jpg";
 import printedOrganicHome from "@/assets/printed-organic-home.jpg";
 import rooftopSolar from "@/assets/rooftop-solar.jpg";
 import organicGardenCottage from "@/assets/organic-garden-cottage.jpg";
@@ -1216,7 +1217,7 @@ const ThreeDPrinting = () => {
               </div>
               <div className="flex-1 w-full">
                 <div className="relative group rounded-3xl overflow-hidden shadow-2xl border border-emerald-500/20">
-                  <img src={organicSmartHomeExterior} alt="Eco-friendly 3D printed home" className="w-full aspect-[4/3] object-cover group-hover:scale-105 transition-transform duration-700" />
+                  <img src={organicInteriorImg} alt="Eco-friendly 3D printed organic interior" className="w-full aspect-[4/3] object-cover group-hover:scale-105 transition-transform duration-700" />
                   <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/40 to-transparent" />
                 </div>
               </div>
@@ -1304,17 +1305,17 @@ const ThreeDPrinting = () => {
                 image: timberDeckHouse,
                 title: "Timber Deck Home",
                 desc: "Outdoor living with sustainable materials"
-              }].map((slide, idx) => {}
-
-
-
-
-
-
-
-
-
-              )}
+              }].map((slide, idx) => (
+                <CarouselItem key={idx} className="md:basis-1/2 lg:basis-1/3 p-2">
+                  <div className="group relative overflow-hidden rounded-2xl aspect-[4/3] border border-emerald-500/20">
+                    <img src={slide.image} alt={slide.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-6">
+                      <h4 className="text-white font-bold text-lg mb-1">{slide.title}</h4>
+                      <p className="text-emerald-400 text-sm">{slide.desc}</p>
+                    </div>
+                  </div>
+                </CarouselItem>
+              ))}
               </CarouselContent>
               <CarouselPrevious className="hidden md:flex -left-12 bg-emerald-600 hover:bg-emerald-700 border-emerald-600 text-white shadow-xl" />
               <CarouselNext className="hidden md:flex -right-12 bg-emerald-600 hover:bg-emerald-700 border-emerald-600 text-white shadow-xl" />
