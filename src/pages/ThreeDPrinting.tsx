@@ -36,6 +36,7 @@ import organicArchitectureDesign from "@/assets/organic-architecture-design.jpg"
 import natureIntegratedHome from "@/assets/nature-integrated-home.jpg";
 import sustainableConstructionSite from "@/assets/sustainable-construction-site.jpg";
 import organicSmartHomeExterior from "@/assets/organic-smart-home-exterior.jpg";
+import organicInteriorImg from "@/assets/3d-organic-interior.jpg";
 import printedOrganicHome from "@/assets/printed-organic-home.jpg";
 import rooftopSolar from "@/assets/rooftop-solar.jpg";
 import organicGardenCottage from "@/assets/organic-garden-cottage.jpg";
