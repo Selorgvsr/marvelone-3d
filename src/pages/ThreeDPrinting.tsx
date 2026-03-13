@@ -1304,17 +1304,17 @@ const ThreeDPrinting = () => {
                 image: timberDeckHouse,
                 title: "Timber Deck Home",
                 desc: "Outdoor living with sustainable materials"
-              }].map((slide, idx) => (
-                <CarouselItem key={idx} className="md:basis-1/2 lg:basis-1/3 p-2">
-                  <div className="group relative overflow-hidden rounded-2xl aspect-[4/3] border border-emerald-500/20">
-                    <img src={slide.image} alt={slide.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-6">
-                      <h4 className="text-white font-bold text-lg mb-1">{slide.title}</h4>
-                      <p className="text-emerald-400 text-sm">{slide.desc}</p>
-                    </div>
-                  </div>
-                </CarouselItem>
-              ))}
+              }].map((slide, idx) => {}
+
+
+
+
+
+
+
+
+
+              )}
               </CarouselContent>
               <CarouselPrevious className="hidden md:flex -left-12 bg-emerald-600 hover:bg-emerald-700 border-emerald-600 text-white shadow-xl" />
               <CarouselNext className="hidden md:flex -right-12 bg-emerald-600 hover:bg-emerald-700 border-emerald-600 text-white shadow-xl" />
