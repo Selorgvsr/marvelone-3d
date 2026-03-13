@@ -1314,11 +1314,7 @@ const ThreeDPrinting = () => {
                     </div>
                   </div>
                 </CarouselItem>
-              ))}
-
-
-
-
+              )}
 
               )}
               </CarouselContent>
