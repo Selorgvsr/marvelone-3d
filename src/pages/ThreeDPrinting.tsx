@@ -659,13 +659,13 @@ const ThreeDPrinting = () => {
             title: "Foundation Building",
             desc: "Advanced curing techniques and modular grid systems",
             color: "from-blue-500 to-cyan-500",
-            image: foundationConcrete
+            image: "/lovable-uploads/a2750150-f237-4490-b908-9a3befe652d3.jpg"
           }, {
             icon: Building,
             title: "Printer Setup",
             desc: "Gantry, Robotic Arm, or Mobile printer types configured on-site",
             color: "from-purple-500 to-violet-500",
-            image: wallPrintingRobot
+            image: "/lovable-uploads/046b145e-0257-44e6-867c-2d6cedba3af3.jpg"
           }].map((item, idx) => <div key={idx} style={{
             animationDelay: `${idx * 0.1}s`
           }} className="group bg-gradient-to-br from-muted/80 to-background border border-border/50 rounded-2xl overflow-hidden hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 animate-fade-in">
