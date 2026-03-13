@@ -716,13 +716,13 @@ const ThreeDPrinting = () => {
             title: "Layer-by-Layer Printing",
             desc: "Print with embedded conduits for electrical and plumbing systems",
             step: "03",
-            image: layerPrintingImg
+            image: "/lovable-uploads/1a314fb3-64bc-453c-a728-cb9e3d773eff.jpg"
           }, {
             icon: Camera,
             title: "Real-Time Monitoring",
             desc: "Sensors and drones provide continuous quality oversight",
             step: "04",
-            image: realtimeMonitoringImg
+            image: "/lovable-uploads/bda02a89-e6d5-4413-9259-42fd4dc61a39.jpg"
           }].map((step, idx) =>
           <div key={idx} style={{ animationDelay: `${idx * 0.1}s` }}
           className="group grid md:grid-cols-2 gap-6 bg-gradient-to-r from-muted/50 to-background border border-border/50 rounded-2xl p-6 hover:border-primary/50 hover:shadow-xl transition-all duration-500 animate-fade-in">
