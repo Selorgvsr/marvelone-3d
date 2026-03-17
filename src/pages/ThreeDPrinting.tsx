@@ -944,8 +944,10 @@ const ThreeDPrinting = () => {
 
             <div className="grid md:grid-cols-3 gap-6">
               {[{
-              image: modularKitchen,
+image: "/lovable-uploads/01e3a4a3-5749-4d4b-bc8e-c7a5848e44c2.jpg",
               title: "Modular Kitchen Frames",
+              desc: "Custom printed cabinetry structures",
+              icon: Target
               desc: "Custom printed cabinetry structures",
               icon: Target
             }, {
