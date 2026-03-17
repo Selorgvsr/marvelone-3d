@@ -1307,13 +1307,13 @@ const ThreeDPrinting = () => {
                 desc: "Outdoor living with sustainable materials"
               }].map((slide, idx) =>
               <CarouselItem key={idx} className="md:basis-1/2 lg:basis-1/3 p-2">
-                  <div className="group relative overflow-hidden rounded-2xl aspect-[4/3] border border-emerald-500/20">
-                    
-                    
-
-
                   
-                  </div>
+
+
+
+
+
+                
                 </CarouselItem>
               )}
               </CarouselContent>
