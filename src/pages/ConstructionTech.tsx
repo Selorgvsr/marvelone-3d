@@ -120,35 +120,43 @@ const WhatWeDo = () => {
   const items = [{
     text: "We build mid-rise and high-rise structures using fully automated robotic systems",
     highlight: "automated robotic systems",
-    icon: Building
+    icon: Building,
+    image: roboticHighrise
   }, {
     text: "We deploy bricklaying robots, concrete printing robots, and AI-driven drones",
     highlight: "AI-driven drones",
-    icon: Cpu
+    icon: Cpu,
+    image: robotsDrones
   }, {
     text: "We reduce manpower dependency and eliminate human error",
     highlight: "eliminate human error",
-    icon: Shield
+    icon: Shield,
+    image: zeroErrorRobotics
   }, {
     text: "We accelerate construction timelines with 24/7 automated building capability",
     highlight: "24/7 automated",
-    icon: Clock
+    icon: Clock,
+    image: automatedConstruction247
   }, {
     text: "We integrate BIM, digital twin systems, and real-time drone monitoring",
     highlight: "digital twin systems",
-    icon: Database
+    icon: Database,
+    image: bimDigitalTwin
   }, {
     text: "We deliver hyper-accurate structures with consistent ±2 mm precision",
     highlight: "±2 mm precision",
-    icon: Target
+    icon: Target,
+    image: precision2mm
   }, {
     text: "We use IoT, smart sensors, and AI to ensure maximum safety and efficiency",
     highlight: "IoT, smart sensors",
-    icon: Wifi
+    icon: Wifi,
+    image: iotSafetySensors
   }, {
     text: "We provide sustainable, faster, and cost-efficient construction solutions",
     highlight: "sustainable, faster",
-    icon: Leaf
+    icon: Leaf,
+    image: sustainableRobotic
   }];
   return <section className="relative py-24 overflow-hidden bg-gradient-to-br from-slate-900 via-teal-900 to-purple-900">
       {/* Glowing background effects */}
