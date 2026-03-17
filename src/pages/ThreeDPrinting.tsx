@@ -956,8 +956,10 @@ image: "/lovable-uploads/01e3a4a3-5749-4d4b-bc8e-c7a5848e44c2.jpg",
               desc: "Integrated bedroom design elements",
               icon: Shield
             }, {
-              image: builtinSeatingFurniture,
+image: "/lovable-uploads/3b14a7c8-edec-4c0d-b3dc-ad011d60b1ff.png",
               title: "Built-in Seating",
+              desc: "Organic sitting areas and niches",
+              icon: Database
               desc: "Organic sitting areas and niches",
               icon: Database
             }].map((item, idx) => <div key={idx} className="group bg-gradient-to-br from-muted/60 to-background/80 backdrop-blur-sm border border-border/50 rounded-2xl overflow-hidden hover:border-primary/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
