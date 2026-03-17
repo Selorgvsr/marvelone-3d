@@ -87,11 +87,11 @@ const Interior = () => {
                   Our Interior Services
                 </h3>
                 <ul className="space-y-2">
-                  {["Residential Interiors", "Flat Interiors", "Office Interiors"].map((service) => (
-                    <li key={service} className="flex items-center gap-2 text-lg text-muted-foreground">
+                  {["Residential Interiors", "Flat Interiors", "Office Interiors"].map((service) =>
+                <li key={service} className="flex items-center gap-2 text-lg text-muted-foreground">
                       <span className="text-amber-500">✦</span> {service}
                     </li>
-                  ))}
+                )}
                 </ul>
               </div>
 
@@ -118,15 +118,15 @@ const Interior = () => {
             <div className="grid grid-cols-2 gap-3 animate-fade-in" style={{ animationDelay: "200ms" }}>
               {/* Top Left - Office */}
               <div className="rounded-3xl overflow-hidden border-2 border-teal-400/60 shadow-lg aspect-square">
-                <img src={styleLuxury} alt="Office Interior" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
+                <img alt="Office Interior" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" src="/lovable-uploads/c1ea5066-f412-4828-a6a7-cfe93d7fe3a8.png" />
               </div>
               {/* Top Right - Living */}
               <div className="rounded-3xl overflow-hidden border-2 border-amber-300/60 shadow-lg aspect-square">
-                <img src={styleModern} alt="Flat Interior" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
+                <img alt="Flat Interior" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" src="/lovable-uploads/708ad7ae-e28a-4073-9e17-995714bc093e.png" />
               </div>
               {/* Bottom Left - Living Room */}
               <div className="rounded-3xl overflow-hidden border-2 border-teal-400/60 shadow-lg aspect-square">
-                <img src={livingRoomLuxury} alt="Living Room" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
+                <img alt="Living Room" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" src="/lovable-uploads/a8e77b35-7e4d-4ea6-be1c-fca814fe1f40.png" />
               </div>
               {/* Bottom Right - Bedroom */}
               <div className="rounded-3xl overflow-hidden border-2 border-rose-300/60 shadow-lg aspect-square">
