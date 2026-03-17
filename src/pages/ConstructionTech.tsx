@@ -176,23 +176,28 @@ const WhatWeDo = () => {
         </div>
 
         <div className="max-w-6xl mx-auto space-y-8">
-          {items.map((item, idx) => <div key={idx} className="flex items-start gap-6 p-6 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 hover:border-emerald-400/50 transition-all duration-500 hover:scale-[1.02] animate-fade-in group" style={{
+          {items.map((item, idx) => <div key={idx} className="flex flex-col md:flex-row items-stretch gap-0 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 hover:border-emerald-400/50 transition-all duration-500 hover:scale-[1.02] animate-fade-in group overflow-hidden" style={{
           animationDelay: `${idx * 0.1}s`
         }}>
-              <div className="flex-shrink-0 w-14 h-14 rounded-full bg-gradient-to-br from-emerald-400 to-cyan-400 flex items-center justify-center shadow-lg shadow-emerald-500/50 group-hover:shadow-emerald-400/70 transition-shadow">
-                <item.icon className="w-7 h-7 text-white" />
+              <div className="w-full md:w-64 h-48 md:h-auto flex-shrink-0 overflow-hidden">
+                <img src={item.image} alt={item.highlight} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
-              <p className="text-xl md:text-2xl font-semibold text-white leading-relaxed">
-                {item.text.split(item.highlight).map((part, i) => i === 0 ? <span key={i}>
-                      {part}
-                      <span className="relative inline-block">
-                        <span className="relative z-10 bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 bg-clip-text text-transparent font-bold">
-                          {item.highlight}
+              <div className="flex items-start gap-4 p-6 flex-1">
+                <div className="flex-shrink-0 w-12 h-12 rounded-full bg-gradient-to-br from-emerald-400 to-cyan-400 flex items-center justify-center shadow-lg shadow-emerald-500/50 group-hover:shadow-emerald-400/70 transition-shadow">
+                  <item.icon className="w-6 h-6 text-white" />
+                </div>
+                <p className="text-lg md:text-xl font-semibold text-white leading-relaxed">
+                  {item.text.split(item.highlight).map((part, i) => i === 0 ? <span key={i}>
+                        {part}
+                        <span className="relative inline-block">
+                          <span className="relative z-10 bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 bg-clip-text text-transparent font-bold">
+                            {item.highlight}
+                          </span>
+                          <span className="absolute inset-0 bg-gradient-to-r from-emerald-400/20 via-teal-300/20 to-cyan-400/20 blur-xl"></span>
                         </span>
-                        <span className="absolute inset-0 bg-gradient-to-r from-emerald-400/20 via-teal-300/20 to-cyan-400/20 blur-xl"></span>
-                      </span>
-                    </span> : part)}
-              </p>
+                      </span> : part)}
+                </p>
+              </div>
             </div>)}
         </div>
 
