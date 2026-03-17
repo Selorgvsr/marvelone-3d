@@ -37,8 +37,8 @@ const ConstructionTech = () => {
       
       <section className="relative h-[600px] md:h-[700px] flex items-end overflow-hidden">
         <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url(${constructionTechHero})` }}>
-          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent" />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/20" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/30 via-black/15 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-black/10" />
         </div>
         <div className="relative z-10 container mx-auto px-4 pb-16 md:pb-20">
           <div className="max-w-2xl space-y-6">
