@@ -609,7 +609,7 @@ const PhaseFour = () => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
-          {activities.map((activity, index) => <Card key={index} className={`hover:shadow-glow transition-all duration-500 border-secondary/20 bg-card/80 backdrop-blur-sm hover:scale-105 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{
+          {activities.map((activity, index) => <Card key={index} className={`hover:shadow-glow transition-all duration-500 border-secondary/20 bg-card/80 backdrop-blur-sm hover:scale-105 ${index === activities.length - 1 ? 'md:col-span-2 md:max-w-[calc(50%-0.75rem)] md:mx-auto' : ''} ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{
           transitionDelay: `${index * 100}ms`
         }}>
               <CardContent className="p-6 bg-gray-950">
