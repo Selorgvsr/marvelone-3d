@@ -944,7 +944,7 @@ const ThreeDPrinting = () => {
 
             <div className="grid md:grid-cols-3 gap-6">
               {[{
-              image: modularKitchen,
+              image: "/lovable-uploads/01e3a4a3-5749-4d4b-bc8e-c7a5848e44c2.jpg",
               title: "Modular Kitchen Frames",
               desc: "Custom printed cabinetry structures",
               icon: Target
@@ -954,7 +954,7 @@ const ThreeDPrinting = () => {
               desc: "Integrated bedroom design elements",
               icon: Shield
             }, {
-              image: builtinSeatingFurniture,
+              image: "/lovable-uploads/3b14a7c8-edec-4c0d-b3dc-ad011d60b1ff.png",
               title: "Built-in Seating",
               desc: "Organic sitting areas and niches",
               icon: Database
