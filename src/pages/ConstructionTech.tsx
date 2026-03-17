@@ -9,6 +9,14 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import constructionTechHero from "@/assets/construction-tech-hero-new.jpg";
 import droneSurveyMapping from "@/assets/drone-survey-mapping.jpg";
+import roboticHighrise from "@/assets/robotic-highrise-construction.jpg";
+import robotsDrones from "@/assets/robots-drones-construction.jpg";
+import zeroErrorRobotics from "@/assets/zero-error-robotics.jpg";
+import automatedConstruction247 from "@/assets/24-7-automated-construction.jpg";
+import bimDigitalTwin from "@/assets/bim-digital-twin-monitoring.jpg";
+import precision2mm from "@/assets/precision-2mm-construction.jpg";
+import iotSafetySensors from "@/assets/iot-safety-sensors.jpg";
+import sustainableRobotic from "@/assets/sustainable-robotic-building.jpg";
 import droneAerialSurvey from "@/assets/drone-aerial-survey.jpg";
 import excavationRobot from "@/assets/excavation-robot.jpg";
 import excavationGrading from "@/assets/excavation-grading.jpg";
@@ -112,35 +120,43 @@ const WhatWeDo = () => {
   const items = [{
     text: "We build mid-rise and high-rise structures using fully automated robotic systems",
     highlight: "automated robotic systems",
-    icon: Building
+    icon: Building,
+    image: roboticHighrise
   }, {
     text: "We deploy bricklaying robots, concrete printing robots, and AI-driven drones",
     highlight: "AI-driven drones",
-    icon: Cpu
+    icon: Cpu,
+    image: robotsDrones
   }, {
     text: "We reduce manpower dependency and eliminate human error",
     highlight: "eliminate human error",
-    icon: Shield
+    icon: Shield,
+    image: zeroErrorRobotics
   }, {
     text: "We accelerate construction timelines with 24/7 automated building capability",
     highlight: "24/7 automated",
-    icon: Clock
+    icon: Clock,
+    image: automatedConstruction247
   }, {
     text: "We integrate BIM, digital twin systems, and real-time drone monitoring",
     highlight: "digital twin systems",
-    icon: Database
+    icon: Database,
+    image: bimDigitalTwin
   }, {
     text: "We deliver hyper-accurate structures with consistent ±2 mm precision",
     highlight: "±2 mm precision",
-    icon: Target
+    icon: Target,
+    image: precision2mm
   }, {
     text: "We use IoT, smart sensors, and AI to ensure maximum safety and efficiency",
     highlight: "IoT, smart sensors",
-    icon: Wifi
+    icon: Wifi,
+    image: iotSafetySensors
   }, {
     text: "We provide sustainable, faster, and cost-efficient construction solutions",
     highlight: "sustainable, faster",
-    icon: Leaf
+    icon: Leaf,
+    image: sustainableRobotic
   }];
   return <section className="relative py-24 overflow-hidden bg-gradient-to-br from-slate-900 via-teal-900 to-purple-900">
       {/* Glowing background effects */}
@@ -160,23 +176,28 @@ const WhatWeDo = () => {
         </div>
 
         <div className="max-w-6xl mx-auto space-y-8">
-          {items.map((item, idx) => <div key={idx} className="flex items-start gap-6 p-6 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 hover:border-emerald-400/50 transition-all duration-500 hover:scale-[1.02] animate-fade-in group" style={{
+          {items.map((item, idx) => <div key={idx} className="flex flex-col md:flex-row items-stretch gap-0 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 hover:border-emerald-400/50 transition-all duration-500 hover:scale-[1.02] animate-fade-in group overflow-hidden" style={{
           animationDelay: `${idx * 0.1}s`
         }}>
-              <div className="flex-shrink-0 w-14 h-14 rounded-full bg-gradient-to-br from-emerald-400 to-cyan-400 flex items-center justify-center shadow-lg shadow-emerald-500/50 group-hover:shadow-emerald-400/70 transition-shadow">
-                <item.icon className="w-7 h-7 text-white" />
+              <div className="w-full md:w-64 h-48 md:h-auto flex-shrink-0 overflow-hidden">
+                <img src={item.image} alt={item.highlight} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
               </div>
-              <p className="text-xl md:text-2xl font-semibold text-white leading-relaxed">
-                {item.text.split(item.highlight).map((part, i) => i === 0 ? <span key={i}>
-                      {part}
-                      <span className="relative inline-block">
-                        <span className="relative z-10 bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 bg-clip-text text-transparent font-bold">
-                          {item.highlight}
+              <div className="flex items-start gap-4 p-6 flex-1">
+                <div className="flex-shrink-0 w-12 h-12 rounded-full bg-gradient-to-br from-emerald-400 to-cyan-400 flex items-center justify-center shadow-lg shadow-emerald-500/50 group-hover:shadow-emerald-400/70 transition-shadow">
+                  <item.icon className="w-6 h-6 text-white" />
+                </div>
+                <p className="text-lg md:text-xl font-semibold text-white leading-relaxed">
+                  {item.text.split(item.highlight).map((part, i) => i === 0 ? <span key={i}>
+                        {part}
+                        <span className="relative inline-block">
+                          <span className="relative z-10 bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 bg-clip-text text-transparent font-bold">
+                            {item.highlight}
+                          </span>
+                          <span className="absolute inset-0 bg-gradient-to-r from-emerald-400/20 via-teal-300/20 to-cyan-400/20 blur-xl"></span>
                         </span>
-                        <span className="absolute inset-0 bg-gradient-to-r from-emerald-400/20 via-teal-300/20 to-cyan-400/20 blur-xl"></span>
-                      </span>
-                    </span> : part)}
-              </p>
+                      </span> : part)}
+                </p>
+              </div>
             </div>)}
         </div>
 
