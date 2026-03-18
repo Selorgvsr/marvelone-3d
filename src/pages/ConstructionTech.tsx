@@ -289,7 +289,7 @@ const Benefits = () => {
               </div>
               <div className="mt-8 flex items-end gap-4">
                 <span className="text-7xl font-black bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent">3-5×</span>
-                <span className="text-white/40 text-lg pb-3">Faster Build</span>
+                <span className="text-lg pb-3 text-primary-foreground">Faster Build</span>
               </div>
             </div>
           </div>
