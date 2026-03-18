@@ -239,7 +239,7 @@ const ThreeDPrinting = () => {
             text: "We deliver stronger, safer, and long-lasting monolithic buildings",
             highlight: "stronger, safer",
             icon: Shield,
-            image: "/lovable-uploads/698a487c-32a0-4a2b-927f-baeb3c21026a.png"
+            image: "/lovable-uploads/1ca23859-8257-4144-8eba-49d0bc0e503e.jpg"
           }, {
             text: "We provide futuristic interior designs with printed textures and built-in elements",
             highlight: "futuristic",
@@ -254,7 +254,7 @@ const ThreeDPrinting = () => {
             text: "We turn digital architectural models into real homes faster, cleaner, and more efficiently",
             highlight: "faster, cleaner",
             icon: Target,
-            image: "/lovable-uploads/46968098-3510-4db8-87a3-ff36a46f72d8.jpg"
+            image: "/lovable-uploads/2c7af3a0-1341-4b14-8b29-a4e30a315d44.jpg"
           }].map((item, idx) =>
           <div
             key={idx}
