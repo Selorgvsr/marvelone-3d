@@ -271,7 +271,7 @@ const Benefits = () => {
           <h2 className="text-4xl md:text-6xl font-bold text-white mb-4">
             Benefits of <span className="bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400 bg-clip-text text-transparent">Robotic Construction</span>
           </h2>
-          <p className="text-white/50 max-w-2xl mx-auto text-lg">Transforming the construction industry with precision, speed, and sustainability</p>
+          <p className="max-w-2xl mx-auto text-lg text-primary-foreground">Transforming the construction industry with precision, speed, and sustainability</p>
         </div>
 
         {/* Bento Grid */}
