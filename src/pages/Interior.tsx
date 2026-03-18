@@ -145,8 +145,92 @@ const Interior = () => {
         </div>
       </section>
 
+      {/* Limited Time Offer Banner */}
+      <section className="relative overflow-hidden">
+        <div className="relative bg-gradient-to-r from-[hsl(220,40%,10%)] via-[hsl(220,35%,15%)] to-[hsl(220,40%,10%)]">
+          {/* Confetti/sparkle decorations */}
+          <div className="absolute inset-0 overflow-hidden pointer-events-none">
+            <div className="absolute top-4 left-8 w-2 h-2 bg-amber-400 rotate-45 animate-pulse" />
+            <div className="absolute top-12 left-24 w-1.5 h-1.5 bg-amber-300 rotate-12 animate-pulse" style={{ animationDelay: '0.3s' }} />
+            <div className="absolute bottom-8 left-16 w-2 h-2 bg-amber-500 -rotate-12 animate-pulse" style={{ animationDelay: '0.6s' }} />
+            <div className="absolute top-6 right-[45%] w-1.5 h-1.5 bg-amber-400 rotate-45 animate-pulse" style={{ animationDelay: '0.9s' }} />
+            <div className="absolute bottom-12 right-[40%] w-2 h-2 bg-amber-300 rotate-12 animate-pulse" style={{ animationDelay: '0.4s' }} />
+          </div>
 
-      {/* Our Design Process Section */}
+          <div className="container mx-auto px-4 py-10 md:py-14">
+            <div className="grid md:grid-cols-2 gap-8 items-center">
+              {/* Left Content */}
+              <div className="space-y-5 animate-fade-in">
+                <div className="flex items-center gap-2">
+                  <span className="text-3xl">🎉</span>
+                  <span className="text-amber-400 font-extrabold text-xl md:text-2xl tracking-wider uppercase">
+                    Limited Time Offer!
+                  </span>
+                </div>
+
+                <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-white leading-tight">
+                  For 3BHK Flats —{" "}
+                  <br className="hidden md:block" />
+                  1 Bedroom Interior
+                </h2>
+
+                <div className="relative inline-block">
+                  <h3 className="text-4xl md:text-5xl lg:text-6xl font-black bg-gradient-to-r from-amber-300 via-yellow-400 to-amber-500 bg-clip-text text-transparent uppercase tracking-tight">
+                    Complimentary!
+                  </h3>
+                  <div className="absolute -right-12 -top-2 md:-right-16 md:-top-3">
+                    <div className="bg-gradient-to-br from-blue-500 to-blue-700 rounded-full w-14 h-14 md:w-16 md:h-16 flex items-center justify-center border-2 border-amber-400/60 shadow-lg shadow-blue-500/30">
+                      <span className="text-white text-[10px] md:text-xs font-bold text-center leading-tight">
+                        ✨<br />OFFER
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                <p className="text-lg md:text-xl text-slate-300 font-medium">
+                  Design your dream home with us<br />and enjoy exclusive savings
+                </p>
+
+                <div className="space-y-2 pt-2">
+                  <p className="text-amber-300 font-bold text-base md:text-lg flex items-center gap-2">
+                    <span>🎆</span> Nothing to Pay for 1 Bedroom Interior
+                  </p>
+                  <p className="text-slate-400 font-semibold text-sm md:text-base flex items-center gap-2">
+                    <span>📅</span> Offer Valid Till May 2026
+                  </p>
+                </div>
+
+                <div className="pt-4">
+                  <Link to="/contact">
+                    <Button
+                      size="lg"
+                      className="bg-gradient-to-r from-amber-500 via-yellow-500 to-amber-400 hover:from-amber-600 hover:via-yellow-600 hover:to-amber-500 text-slate-900 font-extrabold text-lg px-8 py-6 rounded-full shadow-xl shadow-amber-500/30 hover:shadow-amber-500/50 transition-all duration-300 hover:scale-105"
+                    >
+                      👉 Book Free Consultation
+                    </Button>
+                  </Link>
+                </div>
+              </div>
+
+              {/* Right Image */}
+              <div className="relative animate-fade-in" style={{ animationDelay: '200ms' }}>
+                <div className="relative rounded-3xl overflow-hidden border-2 border-amber-400/30 shadow-2xl shadow-amber-500/10">
+                  <img
+                    src={interiorOfferBanner}
+                    alt="Premium bedroom interior design offer"
+                    className="w-full h-[300px] md:h-[400px] object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-l from-transparent via-transparent to-[hsl(220,35%,15%)]/40" />
+                </div>
+                {/* Floating glow */}
+                <div className="absolute -bottom-4 -right-4 w-32 h-32 bg-amber-400/10 rounded-full blur-3xl" />
+                <div className="absolute -top-4 -left-4 w-24 h-24 bg-blue-500/10 rounded-full blur-2xl" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section ref={processAnimation.ref} className="py-20 bg-gradient-light">
         <div className="container mx-auto px-4">
           <div className={`text-center mb-16 transition-all duration-700 ${processAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
