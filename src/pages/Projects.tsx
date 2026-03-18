@@ -45,6 +45,7 @@ const Projects = () => {
     description: "Two-story 3D printed home with curved architectural elements and elegant finishes"
   }, {
     image: threeDPrinted2,
+    video: threeDPrinted2Video,
     title: "Organic Sculptural Home",
     description: "Futuristic 3D printed structure with flowing organic towers and warm interior lighting"
   }, {
