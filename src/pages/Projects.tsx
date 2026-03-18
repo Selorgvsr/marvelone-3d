@@ -12,6 +12,7 @@ import cityscapeBlur from "@/assets/cityscape-blur.jpg";
 // 3D Printed Projects images
 import threeDPrinted1 from "@/assets/3d-printed-1.png";
 import threeDPrinted2 from "@/assets/3d-printed-2.png";
+import threeDPrinted2Video from "@/assets/3d-printed-2-video.mp4";
 import threeDPrinted3 from "@/assets/3d-printed-3.png";
 
 // Commercial Projects images
@@ -44,6 +45,7 @@ const Projects = () => {
     description: "Two-story 3D printed home with curved architectural elements and elegant finishes"
   }, {
     image: threeDPrinted2,
+    video: threeDPrinted2Video,
     title: "Organic Sculptural Home",
     description: "Futuristic 3D printed structure with flowing organic towers and warm interior lighting"
   }, {
@@ -145,7 +147,11 @@ const Projects = () => {
             animationDelay: `${index * 150}ms`
           }}>
                 <div className="aspect-[4/3] overflow-hidden">
-                  <img src={project.image} alt={project.title} className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
+                  {project.video ? (
+                    <video src={project.video} autoPlay loop muted playsInline className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
+                  ) : (
+                    <img src={project.image} alt={project.title} className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
+                  )}
                   {/* Glass morphism overlay on hover */}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-60 group-hover:opacity-90 transition-opacity duration-500"></div>
                 </div>
