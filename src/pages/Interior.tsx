@@ -173,7 +173,7 @@ const Interior = () => {
                 </div>
 
                 <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-white leading-tight">
-                  For 3BHK Flats —{" "}
+                  For 3BHK Flat —{" "}
                   <br className="hidden md:block" />
                   1 Bedroom Interior
                 </h2>
