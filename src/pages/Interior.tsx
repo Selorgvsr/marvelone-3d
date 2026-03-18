@@ -863,26 +863,26 @@ const Interior = () => {
           </div>
 
           {/* Designed for Modern Work Culture */}
-          <div className={`transition-all duration-700 delay-500 ${coworkingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-            <h3 className="text-2xl font-bold text-foreground text-center mb-8">Designed for Modern Work Culture</h3>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-              {[
-            { title: "Startup Hubs", desc: "Energetic and creative layouts", color: "from-orange-400 to-amber-500" },
-            { title: "Freelancer Spaces", desc: "Flexible and comfortable", color: "from-blue-400 to-cyan-500" },
-            { title: "Shared Offices", desc: "Efficient and collaborative", color: "from-emerald-400 to-teal-500" },
-            { title: "Premium Co-working", desc: "Stylish and high-end experience", color: "from-purple-400 to-pink-500" }].
-            map((item, i) =>
-            <Card key={i} className="border-0 hover:scale-105 transition-all duration-300 overflow-hidden group cursor-pointer shadow-lg bg-slate-950">
-                  <CardContent className="p-0">
-                    <div className={`bg-gradient-to-br ${item.color} p-6 text-center text-white`}>
-                      <h4 className="font-bold text-lg mb-2">{item.title}</h4>
-                      <p className="text-white/90 text-sm">{item.desc}</p>
-                    </div>
-                  </CardContent>
-                </Card>
-            )}
-            </div>
-          </div>
+          
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
         </div>
       </section>
 
