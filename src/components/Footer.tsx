@@ -12,7 +12,7 @@ const Footer = ({
   const currentYear = new Date().getFullYear();
   return <footer className={cn("bg-white text-foreground py-16", className)}>
       <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* Brand Info */}
           <div>
             <div className="flex items-center gap-3 mb-4">
@@ -32,7 +32,7 @@ const Footer = ({
           </div>
 
           {/* Company Links */}
-          <div className="md:pl-8">
+          <div>
             <h4 className="font-semibold text-lg mb-4 text-foreground">Company</h4>
             <ul className="space-y-3">
               <li><a href="/about" className="text-muted-foreground hover:text-primary transition-colors text-sm">About Us</a></li>
@@ -58,20 +58,6 @@ const Footer = ({
               <li><a href="/privacy" className="text-muted-foreground hover:text-primary transition-colors text-sm">Privacy Policy</a></li>
             </ul>
           </div>
-
-          {/* Newsletter Signup */}
-          
-
-
-
-
-
-
-
-
-
-
-        
         </div>
 
         {/* Bottom Bar */}
