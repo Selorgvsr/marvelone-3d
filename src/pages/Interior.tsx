@@ -31,6 +31,7 @@ const Interior = () => {
   const kitchenAnimation = useScrollAnimation();
   const bedroomAnimation = useScrollAnimation();
   const livingRoomAnimation = useScrollAnimation();
+  const officeAnimation = useScrollAnimation();
   const designProcess = [{
     image: consultation,
     title: "Consultation",
