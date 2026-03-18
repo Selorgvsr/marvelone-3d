@@ -60,18 +60,18 @@ const Footer = ({
           </div>
 
           {/* Newsletter Signup */}
-          <div>
-            <h4 className="font-semibold text-lg mb-4 text-foreground">Stay Updated</h4>
-            <p className="text-sm mb-4 text-muted-foreground">
-              Get the latest project updates and industry insights.
-            </p>
-            <div className="flex flex-col gap-2">
-              <Input type="email" placeholder="Enter your email" className="bg-muted border-border text-foreground placeholder:text-muted-foreground" />
-              <Button className="font-semibold bg-slate-900 hover:bg-slate-800 text-slate-50">
-                Subscribe
-              </Button>
-            </div>
-          </div>
+          
+
+
+
+
+
+
+
+
+
+
+        
         </div>
 
         {/* Bottom Bar */}
