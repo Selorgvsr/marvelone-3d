@@ -147,7 +147,11 @@ const Projects = () => {
             animationDelay: `${index * 150}ms`
           }}>
                 <div className="aspect-[4/3] overflow-hidden">
-                  <img src={project.image} alt={project.title} className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
+                  {project.video ? (
+                    <video src={project.video} autoPlay loop muted playsInline className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
+                  ) : (
+                    <img src={project.image} alt={project.title} className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
+                  )}
                   {/* Glass morphism overlay on hover */}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-60 group-hover:opacity-90 transition-opacity duration-500"></div>
                 </div>
