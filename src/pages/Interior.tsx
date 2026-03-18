@@ -19,6 +19,11 @@ import spaceSaving from "@/assets/space-saving.jpg";
 import modularKitchen from "@/assets/modular-kitchen.jpg";
 import bedroomComfort from "@/assets/bedroom-comfort.jpg";
 import livingRoomLuxury from "@/assets/living-room-luxury.jpg";
+import officeHero from "@/assets/office-hero.jpg";
+import officeExecutive from "@/assets/office-executive.jpg";
+import officeMeeting from "@/assets/office-meeting.jpg";
+import officeReception from "@/assets/office-reception.jpg";
+
 const Interior = () => {
   const processAnimation = useScrollAnimation();
   const stylesAnimation = useScrollAnimation();
