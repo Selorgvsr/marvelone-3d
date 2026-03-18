@@ -24,7 +24,7 @@ const Index = () => {
     description: "Step into the future of housing with 3D-printed homes that combine speed, sustainability, and design freedom. Our robotic systems print durable structures in record time, using eco-friendly materials with minimal waste. From concept to creation, we deliver cost-effective, high-precision homes that redefine modern architecture. Future-ready living begins here.",
     image: printing3d
   }, {
-    title: "Residentials 🏡",
+    title: "Residential 🏡",
     description: "Our residential spaces are designed to offer ultimate comfort, elegance, and long-term value. From modern villas to serene apartments, we balance aesthetic beauty with structural integrity. Each project is built using sustainable materials and natural lighting concepts, creating homes that truly feel alive and welcoming.",
     image: residentials
   }, {
