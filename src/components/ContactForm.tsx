@@ -38,7 +38,7 @@ const ContactForm = () => {
                 </div>
                 <div>
                   <p className="text-sm text-muted">Email us</p>
-                  <p className="font-semibold text-secondary-foreground">shekar@marvelone3d.com</p>
+                  <p className="font-semibold text-secondary-foreground">support@marvelone3d.com</p>
                 </div>
               </div>
             </div>
