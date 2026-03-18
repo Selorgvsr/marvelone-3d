@@ -804,21 +804,21 @@ const Interior = () => {
           {/* Spaces Grid */}
           <div className={`grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16 transition-all duration-700 delay-300 ${coworkingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             {[
-              { image: coworkingBreakout, title: "Breakout Areas", desc: "Creative & colorful collaboration zones" },
-              { image: coworkingPods, title: "Private Work Pods", desc: "Soundproof focus booths for deep work" },
-              { image: coworkingLounge, title: "Lounge & Café", desc: "Cozy spaces to relax and recharge" },
-              { image: coworkingMeeting, title: "Meeting Rooms", desc: "Professional spaces for impactful sessions" },
-            ].map((space, i) => (
-              <div key={i} className="group relative rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+          { image: coworkingBreakout, title: "Breakout Areas", desc: "Creative & colorful collaboration zones" },
+          { image: coworkingPods, title: "Private Work Pods", desc: "Soundproof focus booths for deep work" },
+          { image: coworkingLounge, title: "Lounge & Café", desc: "Cozy spaces to relax and recharge" },
+          { image: coworkingMeeting, title: "Meeting Rooms", desc: "Professional spaces for impactful sessions" }].
+          map((space, i) =>
+          <div key={i} className="group relative rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
                 <img src={space.image} alt={space.title} className="w-full h-56 object-cover transform group-hover:scale-110 transition-transform duration-700" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-5">
                   <h4 className="font-bold text-white text-lg mb-1">{space.title}</h4>
                   <p className="text-white/80 text-sm">{space.desc}</p>
-                  <span className="inline-block mt-2 text-orange-400 text-sm font-semibold group-hover:translate-x-1 transition-transform">Explore Space →</span>
+                  
                 </div>
               </div>
-            ))}
+          )}
           </div>
 
           {/* What We Offer & Why Choose Us */}
@@ -828,17 +828,17 @@ const Interior = () => {
                 <h3 className="text-2xl font-bold text-foreground mb-6">What We Offer</h3>
                 <ul className="space-y-3">
                   {[
-                    "Hot Desk & Dedicated Desk Layouts",
-                    "Soundproof Private Pods & Cabins",
-                    "Collaborative Breakout Zones",
-                    "Café-style Lounge Areas",
-                    "Tech-enabled Meeting Rooms",
-                    "Community Event Spaces",
-                  ].map((item, i) => (
-                    <li key={i} className="flex items-center gap-3 text-muted-foreground">
+                "Hot Desk & Dedicated Desk Layouts",
+                "Soundproof Private Pods & Cabins",
+                "Collaborative Breakout Zones",
+                "Café-style Lounge Areas",
+                "Tech-enabled Meeting Rooms",
+                "Community Event Spaces"].
+                map((item, i) =>
+                <li key={i} className="flex items-center gap-3 text-muted-foreground">
                       <span className="text-orange-500 font-bold">✦</span> {item}
                     </li>
-                  ))}
+                )}
                 </ul>
               </CardContent>
             </Card>
@@ -847,16 +847,16 @@ const Interior = () => {
                 <h3 className="text-2xl font-bold text-foreground mb-6">Why Choose Our Co-working Design?</h3>
                 <ul className="space-y-3">
                   {[
-                    "Foster creativity & collaboration",
-                    "Maximize space utilization",
-                    "Attract diverse professionals",
-                    "Create a vibrant community feel",
-                    "Blend work & wellness seamlessly",
-                  ].map((item, i) => (
-                    <li key={i} className="flex items-center gap-3 text-muted-foreground">
+                "Foster creativity & collaboration",
+                "Maximize space utilization",
+                "Attract diverse professionals",
+                "Create a vibrant community feel",
+                "Blend work & wellness seamlessly"].
+                map((item, i) =>
+                <li key={i} className="flex items-center gap-3 text-muted-foreground">
                       <span className="text-blue-500 font-bold">✔</span> {item}
                     </li>
-                  ))}
+                )}
                 </ul>
               </CardContent>
             </Card>
@@ -867,12 +867,12 @@ const Interior = () => {
             <h3 className="text-2xl font-bold text-foreground text-center mb-8">Designed for Modern Work Culture</h3>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {[
-                { title: "Startup Hubs", desc: "Energetic and creative layouts", color: "from-orange-400 to-amber-500" },
-                { title: "Freelancer Spaces", desc: "Flexible and comfortable", color: "from-blue-400 to-cyan-500" },
-                { title: "Shared Offices", desc: "Efficient and collaborative", color: "from-emerald-400 to-teal-500" },
-                { title: "Premium Co-working", desc: "Stylish and high-end experience", color: "from-purple-400 to-pink-500" },
-              ].map((item, i) => (
-                <Card key={i} className="border-0 hover:scale-105 transition-all duration-300 overflow-hidden group cursor-pointer shadow-lg">
+            { title: "Startup Hubs", desc: "Energetic and creative layouts", color: "from-orange-400 to-amber-500" },
+            { title: "Freelancer Spaces", desc: "Flexible and comfortable", color: "from-blue-400 to-cyan-500" },
+            { title: "Shared Offices", desc: "Efficient and collaborative", color: "from-emerald-400 to-teal-500" },
+            { title: "Premium Co-working", desc: "Stylish and high-end experience", color: "from-purple-400 to-pink-500" }].
+            map((item, i) =>
+            <Card key={i} className="border-0 hover:scale-105 transition-all duration-300 overflow-hidden group cursor-pointer shadow-lg">
                   <CardContent className="p-0">
                     <div className={`bg-gradient-to-br ${item.color} p-6 text-center text-white`}>
                       <h4 className="font-bold text-lg mb-2">{item.title}</h4>
@@ -880,7 +880,7 @@ const Interior = () => {
                     </div>
                   </CardContent>
                 </Card>
-              ))}
+            )}
             </div>
           </div>
         </div>
