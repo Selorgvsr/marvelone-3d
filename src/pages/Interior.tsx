@@ -685,8 +685,8 @@ const Interior = () => {
           <div className="grid md:grid-cols-3 gap-6 mb-16">
             {[
               { img: officeExecutive, title: "Executive Cabins", desc: "Premium and luxurious feel for leadership spaces" },
-              { img: officeMeeting, title: "Meeting Rooms", desc: "Professional environments for impactful presentations" },
-              { img: officeReception, title: "Reception Areas", desc: "Stunning first impressions for visitors and clients" },
+              { img: "/lovable-uploads/b6d7243c-b760-43cf-880e-db27a3f50748.jpg", title: "Meeting Rooms", desc: "Professional environments for impactful presentations" },
+              { img: "/lovable-uploads/db365060-84dd-4fab-83c9-249c29610ad5.jpg", title: "Reception Areas", desc: "Stunning first impressions for visitors and clients" },
             ].map((item, index) => (
               <Card key={index} className={`group overflow-hidden border-white/10 bg-white/5 backdrop-blur-sm hover:shadow-2xl hover:scale-[1.03] transition-all duration-500 ${officeAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: `${index * 150}ms` }}>
                 <div className="aspect-square overflow-hidden">
