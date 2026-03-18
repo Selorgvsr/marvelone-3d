@@ -13,7 +13,7 @@ import {
 
 const Header = () => {
   const location = useLocation();
-  const navItems = ["3D Printing Home", "Construction Tech", "Interior", "Organic Homes", "Project"];
+  const navItems = ["3D Printing Home", "Construction Tech", "Interior", "Organic Home", "Project"];
 
   const getPath = (name: string) => {
     switch (name) {
