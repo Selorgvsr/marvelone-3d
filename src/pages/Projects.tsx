@@ -12,6 +12,7 @@ import cityscapeBlur from "@/assets/cityscape-blur.jpg";
 // 3D Printed Projects images
 import threeDPrinted1 from "@/assets/3d-printed-1.png";
 import threeDPrinted2 from "@/assets/3d-printed-2.png";
+import threeDPrinted2Video from "@/assets/3d-printed-2-video.mp4";
 import threeDPrinted3 from "@/assets/3d-printed-3.png";
 
 // Commercial Projects images
