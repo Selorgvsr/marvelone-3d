@@ -32,7 +32,7 @@ import sustainableMidriseFrames from "@/assets/sustainable-midrise-frames.jpg";
 import smartOrganicInterior from "@/assets/smart-organic-interior.jpg";
 import organic3dPrintingConstruction from "@/assets/organic-3d-interior-living.jpg";
 import organicNaturalMaterials from "@/assets/organic-natural-materials.jpg";
-import organicArchitectureDesign from "@/assets/organic-architecture-design.jpg";
+import organicArchitectureDesign from "@/assets/organic-luxury-home.jpg";
 import natureIntegratedHome from "@/assets/nature-integrated-home.jpg";
 import sustainableConstructionSite from "@/assets/sustainable-construction-site.jpg";
 import organicSmartHomeExterior from "@/assets/organic-smart-home-exterior.jpg";
