@@ -196,9 +196,6 @@ const Interior = () => {
                 </p>
 
                 <div className="space-y-2 pt-2">
-                  <p className="text-amber-300 font-bold text-base md:text-lg flex items-center gap-2">
-                    <span>🎆</span> Nothing to Pay for 1 Bedroom Interior
-                  </p>
                   <p className="text-slate-400 font-semibold text-sm md:text-base flex items-center gap-2">
                     <span>📅</span> Offer Valid Till May 2026
                   </p>
