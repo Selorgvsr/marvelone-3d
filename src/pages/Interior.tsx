@@ -772,7 +772,7 @@ const Interior = () => {
 
       {/* Co-working Interiors Section */}
       <section ref={coworkingAnimation.ref} className="py-20 bg-gradient-to-br from-orange-50 via-amber-50 to-blue-50 relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxjaXJjbGUgY3g9IjMwIiBjeT0iMzAiIHI9IjIiIGZpbGw9InJnYmEoMjQ5LDExNSwyMiwwLjA4KSIvPjwvZz48L3N2Zz4=')] opacity-40"></div>
+        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxjaXJjbGUgY3g9IjMwIiBjeT0iMzAiIHI9IjIiIGZpbGw9InJnYmEoMjQ5LDExNSwyMiwwLjA4KSIvPjwvZz48L3N2Zz4=')] opacity-40 bg-accent-foreground"></div>
         <div className="container mx-auto px-4 relative z-10">
           {/* Header */}
           <div className={`text-center mb-16 transition-all duration-700 ${coworkingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
@@ -824,7 +824,7 @@ const Interior = () => {
           {/* What We Offer & Why Choose Us */}
           <div className={`grid md:grid-cols-2 gap-8 mb-16 transition-all duration-700 delay-400 ${coworkingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <Card className="border-orange-200 bg-white/80 backdrop-blur-sm shadow-lg">
-              <CardContent className="p-8">
+              <CardContent className="p-8 bg-amber-200">
                 <h3 className="text-2xl font-bold text-foreground mb-6">What We Offer</h3>
                 <ul className="space-y-3">
                   {[
@@ -842,7 +842,7 @@ const Interior = () => {
                 </ul>
               </CardContent>
             </Card>
-            <Card className="border-blue-200 bg-white/80 backdrop-blur-sm shadow-lg">
+            <Card className="border-blue-200 backdrop-blur-sm shadow-lg bg-amber-200">
               <CardContent className="p-8">
                 <h3 className="text-2xl font-bold text-foreground mb-6">Why Choose Our Co-working Design?</h3>
                 <ul className="space-y-3">
