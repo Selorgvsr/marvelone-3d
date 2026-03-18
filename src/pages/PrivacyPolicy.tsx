@@ -226,7 +226,7 @@ const PrivacyPolicy = () => {
                   <strong className="text-foreground">📞 Phone:</strong> +91 9444126240 
                 </p>
                 <p>
-                  <strong className="text-foreground">🏢 Mail:</strong>  shekar@marvelone3d.com
+                  <strong className="text-foreground">🏢 Mail:</strong>&nbsp; support@marvelone3d.com
                 </p>
               </div>
               <p className="text-muted-foreground leading-relaxed mt-3">
