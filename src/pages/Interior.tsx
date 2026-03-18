@@ -703,7 +703,7 @@ const Interior = () => {
           {/* What We Offer + Why Choose Us */}
           <div className="grid md:grid-cols-2 gap-8 mb-16">
             <Card className="bg-white/5 backdrop-blur-sm border-white/10 hover:border-emerald-500/30 transition-all duration-500">
-              <CardContent className="p-8">
+              <CardContent className="p-8 text-primary-foreground bg-teal-700">
                 <h3 className="text-2xl font-bold text-white mb-6">What We Offer</h3>
                 <ul className="space-y-4">
                   {[
@@ -722,7 +722,7 @@ const Interior = () => {
               </CardContent>
             </Card>
 
-            <Card className="bg-white/5 backdrop-blur-sm border-white/10 hover:border-emerald-500/30 transition-all duration-500">
+            <Card className="backdrop-blur-sm border-white/10 hover:border-emerald-500/30 transition-all duration-500 bg-teal-700">
               <CardContent className="p-8">
                 <h3 className="text-2xl font-bold text-white mb-6">Why Choose Our Office Interiors?</h3>
                 <ul className="space-y-4">
@@ -752,8 +752,8 @@ const Interior = () => {
             { title: "Co-working Spaces", desc: "Collaborative and modern" },
             { title: "Executive Offices", desc: "Premium and luxurious feel" }].
             map((item, i) =>
-            <Card key={i} className="bg-emerald-500/10 border-emerald-500/20 hover:bg-emerald-500/20 hover:scale-105 transition-all duration-300">
-                  <CardContent className="p-6 text-center">
+            <Card key={i} className="border-emerald-500/20 hover:scale-105 transition-all duration-300 bg-card-foreground">
+                  <CardContent className="p-6 text-center bg-card-foreground">
                     <h4 className="font-bold text-white mb-2">{item.title}</h4>
                     <p className="text-gray-400 text-sm">{item.desc}</p>
                   </CardContent>
