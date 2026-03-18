@@ -656,7 +656,7 @@ const Interior = () => {
         <div className="container mx-auto px-4 relative z-10">
           {/* Header */}
           <div className={`text-center mb-16 transition-all duration-700 ${officeAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-            <p className="text-emerald-400 font-semibold tracking-widest uppercase mb-3">Office Interiors</p>
+            <p className="text-emerald-400 font-semibold tracking-widest uppercase mb-3 text-4xl">Office Interiors</p>
             <h2 className="text-3xl md:text-5xl font-bold mb-6 text-white">
               Design Workspaces That Inspire <span className="bg-emerald-500/20 px-3 py-1 rounded-lg text-emerald-400">Productivity & Success</span>
             </h2>
