@@ -386,10 +386,10 @@ It also shows a vision where children grow up in a toxin‑free, longevity‑opt
                   <div className="text-3xl font-bold text-primary">25+</div>
                   <div className="text-sm text-muted-foreground">Years Experience</div>
                 </div>
-                <div className="text-center p-4 bg-muted/50 rounded-lg">
-                  <div className="text-3xl font-bold text-primary">$75,000</div>
-                  <div className="text-sm text-muted-foreground">Avg. Savings</div>
-                </div>
+                
+
+
+              
                 <div className="text-center p-4 bg-muted/50 rounded-lg">
                   <div className="text-3xl font-bold text-primary">100%</div>
                   <div className="text-sm text-muted-foreground">Clean Energy</div>
