@@ -872,7 +872,7 @@ const Interior = () => {
             { title: "Shared Offices", desc: "Efficient and collaborative", color: "from-emerald-400 to-teal-500" },
             { title: "Premium Co-working", desc: "Stylish and high-end experience", color: "from-purple-400 to-pink-500" }].
             map((item, i) =>
-            <Card key={i} className="border-0 hover:scale-105 transition-all duration-300 overflow-hidden group cursor-pointer shadow-lg">
+            <Card key={i} className="border-0 hover:scale-105 transition-all duration-300 overflow-hidden group cursor-pointer shadow-lg bg-slate-950">
                   <CardContent className="p-0">
                     <div className={`bg-gradient-to-br ${item.color} p-6 text-center text-white`}>
                       <h4 className="font-bold text-lg mb-2">{item.title}</h4>
