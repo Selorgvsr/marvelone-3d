@@ -566,6 +566,120 @@ const Interior = () => {
         </div>
       </section>
 
+      {/* Office Interiors Section */}
+      <section ref={officeAnimation.ref} className="py-20 bg-gradient-to-br from-slate-900 via-gray-900 to-slate-800 relative overflow-hidden">
+        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxyZWN0IHg9IjIwIiB5PSIyMCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsMC4wMykiLz48L2c+PC9zdmc+')] opacity-20"></div>
+        <div className="container mx-auto px-4 relative z-10">
+          {/* Header */}
+          <div className={`text-center mb-16 transition-all duration-700 ${officeAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
+            <p className="text-emerald-400 font-semibold tracking-widest uppercase mb-3">Office Interiors</p>
+            <h2 className="text-3xl md:text-5xl font-bold mb-6 text-white">
+              Design Workspaces That Inspire <span className="bg-emerald-500/20 px-3 py-1 rounded-lg text-emerald-400">Productivity & Success</span>
+            </h2>
+            <p className="text-gray-300 text-lg max-w-3xl mx-auto leading-relaxed">
+              Transform your workplace into a hub of creativity, efficiency, and professionalism.
+              We design office interiors that enhance productivity, reflect your brand identity, and create a lasting impression on clients and teams.
+            </p>
+            <p className="text-gray-400 mt-4 max-w-2xl mx-auto">
+              From modern corporate offices to creative studios, we deliver spaces that are functional, elegant, and future-ready.
+            </p>
+          </div>
+
+          {/* Hero Image */}
+          <div className={`mb-16 rounded-2xl overflow-hidden shadow-2xl transition-all duration-700 ${officeAnimation.isVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'}`}>
+            <div className="relative aspect-[21/9] overflow-hidden">
+              <img src={officeHero} alt="Modern Office Interior" className="w-full h-full object-cover" />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent" />
+              <div className="absolute bottom-8 left-8 right-8">
+                <h3 className="text-3xl md:text-4xl font-bold text-white mb-2">Modern Workspaces, Timeless Impact</h3>
+                <p className="text-gray-200 text-lg">Where innovation meets inspiring design</p>
+              </div>
+            </div>
+          </div>
+
+          {/* 3 Smaller Images */}
+          <div className="grid md:grid-cols-3 gap-6 mb-16">
+            {[
+              { img: officeExecutive, title: "Executive Cabins", desc: "Premium and luxurious feel for leadership spaces" },
+              { img: officeMeeting, title: "Meeting Rooms", desc: "Professional environments for impactful presentations" },
+              { img: officeReception, title: "Reception Areas", desc: "Stunning first impressions for visitors and clients" },
+            ].map((item, index) => (
+              <Card key={index} className={`group overflow-hidden border-white/10 bg-white/5 backdrop-blur-sm hover:shadow-2xl hover:scale-[1.03] transition-all duration-500 ${officeAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: `${index * 150}ms` }}>
+                <div className="aspect-square overflow-hidden">
+                  <img src={item.img} alt={item.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                </div>
+                <CardContent className="p-5">
+                  <h4 className="font-bold text-lg text-white mb-1">{item.title}</h4>
+                  <p className="text-gray-400 text-sm">{item.desc}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+
+          {/* What We Offer + Why Choose Us */}
+          <div className="grid md:grid-cols-2 gap-8 mb-16">
+            <Card className="bg-white/5 backdrop-blur-sm border-white/10 hover:border-emerald-500/30 transition-all duration-500">
+              <CardContent className="p-8">
+                <h3 className="text-2xl font-bold text-white mb-6">What We Offer</h3>
+                <ul className="space-y-4">
+                  {[
+                    "Smart Workspace Planning",
+                    "Ergonomic Furniture Design",
+                    "Collaborative & Open Office Layouts",
+                    "Executive Cabins & Meeting Rooms",
+                    "Reception & Waiting Area Design",
+                    "Lighting & Acoustic Optimization",
+                  ].map((item, i) => (
+                    <li key={i} className="flex items-center gap-3 text-gray-200">
+                      <span className="text-emerald-400">✦</span> {item}
+                    </li>
+                  ))}
+                </ul>
+              </CardContent>
+            </Card>
+
+            <Card className="bg-white/5 backdrop-blur-sm border-white/10 hover:border-emerald-500/30 transition-all duration-500">
+              <CardContent className="p-8">
+                <h3 className="text-2xl font-bold text-white mb-6">Why Choose Our Office Interiors?</h3>
+                <ul className="space-y-4">
+                  {[
+                    "Boost employee productivity",
+                    "Enhance brand image",
+                    "Optimize space utilization",
+                    "Create comfortable work environments",
+                    "Impress clients & visitors",
+                  ].map((item, i) => (
+                    <li key={i} className="flex items-center gap-3 text-gray-200">
+                      <span className="text-emerald-400">✔</span> {item}
+                    </li>
+                  ))}
+                </ul>
+              </CardContent>
+            </Card>
+          </div>
+
+          {/* Designed for Every Work Style */}
+          <div className={`transition-all duration-700 ${officeAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
+            <h3 className="text-2xl font-bold text-white text-center mb-8">Designed for Every Work Style</h3>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {[
+                { title: "Corporate Offices", desc: "Professional & structured layouts" },
+                { title: "Startup Spaces", desc: "Creative, flexible, and energetic" },
+                { title: "Co-working Spaces", desc: "Collaborative and modern" },
+                { title: "Executive Offices", desc: "Premium and luxurious feel" },
+              ].map((item, i) => (
+                <Card key={i} className="bg-emerald-500/10 border-emerald-500/20 hover:bg-emerald-500/20 hover:scale-105 transition-all duration-300">
+                  <CardContent className="p-6 text-center">
+                    <h4 className="font-bold text-white mb-2">{item.title}</h4>
+                    <p className="text-gray-400 text-sm">{item.desc}</p>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="py-20 bg-gradient-hero text-primary-foreground">
         <div className="container mx-auto px-4 text-center">
