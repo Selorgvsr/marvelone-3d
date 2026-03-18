@@ -13,14 +13,14 @@ import {
 
 const Header = () => {
   const location = useLocation();
-  const navItems = ["3D Printing Home", "Construction Tech", "Interior", "Organic Homes", "Project"];
+  const navItems = ["3D Printing Home", "Construction Tech", "Interior", "Organic Home", "Project"];
 
   const getPath = (name: string) => {
     switch (name) {
       case "3D Printing Home":return "/3d-printing-home";
       case "Construction Tech":return "/construction-tech";
       case "Interior":return "/interior";
-      case "Organic Homes":return "/organic-homes";
+      case "Organic Home":return "/organic-homes";
       case "Project":return "/projects";
       default:return "/";
     }
