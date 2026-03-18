@@ -252,10 +252,10 @@ const Benefits = () => {
   return <section ref={ref} className="py-28 relative overflow-hidden bg-[#030712]">
       {/* Animated background elements */}
       <div className="absolute inset-0">
-        <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover opacity-40">
+        <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover opacity-70">
           <source src="/videos/robot-construction.mp4" type="video/mp4" />
         </video>
-        <div className="absolute inset-0 bg-[#030712]/50" />
+        <div className="absolute inset-0 bg-[#030712]/30" />
         <div className="absolute top-0 left-1/4 w-96 h-96 bg-emerald-500/10 rounded-full blur-[120px] animate-float" />
         <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-cyan-500/10 rounded-full blur-[100px] animate-float" style={{ animationDelay: '1.5s' }} />
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-teal-500/5 rounded-full blur-[150px]" />
