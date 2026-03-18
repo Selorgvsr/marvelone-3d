@@ -772,7 +772,7 @@ const Interior = () => {
 
       {/* Co-working Interiors Section */}
       <section ref={coworkingAnimation.ref} className="py-20 bg-gradient-to-br from-orange-50 via-amber-50 to-blue-50 relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxjaXJjbGUgY3g9IjMwIiBjeT0iMzAiIHI9IjIiIGZpbGw9InJnYmEoMjQ5LDExNSwyMiwwLjA4KSIvPjwvZz48L3N2Zz4=')] opacity-40 bg-accent-foreground"></div>
+        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxjaXJjbGUgY3g9IjMwIiBjeT0iMzAiIHI9IjIiIGZpbGw9InJnYmEoMjQ5LDExNSwyMiwwLjA4KSIvPjwvZz48L3N2Zz4=')] opacity-40 bg-primary-foreground"></div>
         <div className="container mx-auto px-4 relative z-10">
           {/* Header */}
           <div className={`text-center mb-16 transition-all duration-700 ${coworkingAnimation.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
@@ -780,11 +780,11 @@ const Interior = () => {
             <h2 className="text-3xl md:text-5xl font-bold mb-6 text-foreground">
               Design Spaces That Spark <span className="bg-orange-500/20 px-3 py-1 rounded-lg text-orange-600">Collaboration & Innovation</span>
             </h2>
-            <p className="text-muted-foreground text-lg max-w-3xl mx-auto leading-relaxed">
+            <p className="text-lg max-w-3xl mx-auto leading-relaxed text-accent-foreground">
               Create dynamic work environments where ideas flow, teams connect, and productivity thrives.
               Our co-working interior designs are built to balance flexibility, comfort, and creativity — making every workspace inspiring and efficient.
             </p>
-            <p className="text-muted-foreground/80 mt-4 max-w-2xl mx-auto">
+            <p className="mt-4 max-w-2xl mx-auto text-accent-foreground">
               From open desks to private pods, we design spaces that adapt to modern work culture.
             </p>
           </div>
