@@ -38,13 +38,13 @@ const Contact = () => {
     });
   };
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-    setFormData(prev => ({
+    setFormData((prev) => ({
       ...prev,
       [e.target.name]: e.target.value
     }));
   };
   const handleSelectChange = (name: string, value: string) => {
-    setFormData(prev => ({
+    setFormData((prev) => ({
       ...prev,
       [name]: value
     }));
@@ -107,7 +107,7 @@ const Contact = () => {
                     </div>
                     <div>
                       <p className="text-sm text-muted-foreground mb-1">Email Us</p>
-                      <p className="font-semibold text-foreground text-lg">​shekar@marvelone3d.com </p>
+                      <p className="font-semibold text-foreground text-lg">​support@marvelone3d.com </p>
                       <p className="text-sm text-muted-foreground mt-1">Response within 2 hours</p>
                     </div>
                   </div>
@@ -150,7 +150,7 @@ const Contact = () => {
                       <label htmlFor="projectType" className="block text-sm font-medium text-foreground mb-2">
                         Project Type *
                       </label>
-                      <Select value={formData.projectType} onValueChange={value => handleSelectChange("projectType", value)} required>
+                      <Select value={formData.projectType} onValueChange={(value) => handleSelectChange("projectType", value)} required>
                         <SelectTrigger className="bg-background/50 border-border/50 focus:border-emerald-500 h-12">
                           <SelectValue placeholder="Select project type" />
                         </SelectTrigger>
@@ -172,7 +172,7 @@ const Contact = () => {
                       <label htmlFor="budgetRange" className="block text-sm font-medium text-foreground mb-2">
                         Budget Range
                       </label>
-                      <Select value={formData.budgetRange} onValueChange={value => handleSelectChange("budgetRange", value)}>
+                      <Select value={formData.budgetRange} onValueChange={(value) => handleSelectChange("budgetRange", value)}>
                         <SelectTrigger className="bg-background/50 border-border/50 focus:border-emerald-500 h-12">
                           <SelectValue placeholder="Select budget range" />
                         </SelectTrigger>
@@ -188,7 +188,7 @@ const Contact = () => {
                       <label htmlFor="timeline" className="block text-sm font-medium text-foreground mb-2">
                         Timeline
                       </label>
-                      <Select value={formData.timeline} onValueChange={value => handleSelectChange("timeline", value)}>
+                      <Select value={formData.timeline} onValueChange={(value) => handleSelectChange("timeline", value)}>
                         <SelectTrigger className="bg-background/50 border-border/50 focus:border-emerald-500 h-12">
                           <SelectValue placeholder="Select timeline" />
                         </SelectTrigger>
