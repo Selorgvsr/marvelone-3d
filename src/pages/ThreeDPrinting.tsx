@@ -239,7 +239,7 @@ const ThreeDPrinting = () => {
             text: "We deliver stronger, safer, and long-lasting monolithic buildings",
             highlight: "stronger, safer",
             icon: Shield,
-            image: "/lovable-uploads/698a487c-32a0-4a2b-927f-baeb3c21026a.png"
+            image: "/lovable-uploads/1ca23859-8257-4144-8eba-49d0bc0e503e.jpg"
           }, {
             text: "We provide futuristic interior designs with printed textures and built-in elements",
             highlight: "futuristic",
