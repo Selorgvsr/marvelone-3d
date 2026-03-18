@@ -54,11 +54,11 @@ const ConstructionTech = () => {
             </p>
             <div className="space-y-4 pt-4">
               {[
-                { icon: "⚙️", text: "AI-Powered Construction Robots" },
-                { icon: "🏗️", text: "Faster & Safer Building Process" },
-                { icon: "📡", text: "Smart Automation & Digital Control" },
-              ].map((item, index) => (
-                <div key={index} className="flex items-center gap-4 group">
+            { icon: "⚙️", text: "AI-Powered Construction Robots" },
+            { icon: "🏗️", text: "Faster & Safer Building Process" },
+            { icon: "📡", text: "Smart Automation & Digital Control" }].
+            map((item, index) =>
+            <div key={index} className="flex items-center gap-4 group">
                   <div className="flex items-center justify-center w-10 h-10 rounded-lg border border-primary/30 bg-primary/10 backdrop-blur-sm group-hover:bg-primary/20 group-hover:border-primary/50 transition-all duration-300">
                     <span className="text-lg">{item.icon}</span>
                   </div>
@@ -66,7 +66,7 @@ const ConstructionTech = () => {
                     {item.text}
                   </span>
                 </div>
-            ))}
+            )}
             <div className="pt-4">
               <Button variant="hero" size="lg" className="text-lg px-8 py-6" onClick={() => window.location.href = '/contact'}>
                 Join With Us
@@ -285,7 +285,7 @@ const Benefits = () => {
                   <Clock className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="text-3xl font-bold text-white mb-3">{benefits[0].title}</h3>
-                <p className="text-white/60 text-lg leading-relaxed">{benefits[0].description}</p>
+                <p className="text-lg leading-relaxed text-primary-foreground">{benefits[0].description}</p>
               </div>
               <div className="mt-8 flex items-end gap-4">
                 <span className="text-7xl font-black bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent">3-5×</span>
@@ -302,7 +302,7 @@ const Benefits = () => {
                 <Cpu className="w-6 h-6 text-white" />
               </div>
               <h3 className="text-xl font-bold text-white mb-2">{benefits[1].title}</h3>
-              <p className="text-white/50 text-sm">{benefits[1].description}</p>
+              <p className="text-sm text-primary-foreground">{benefits[1].description}</p>
               <div className="mt-4 text-3xl font-black text-cyan-400">±2mm</div>
             </div>
           </div>
@@ -315,7 +315,7 @@ const Benefits = () => {
                 <Shield className="w-6 h-6 text-white" />
               </div>
               <h3 className="text-xl font-bold text-white mb-2">{benefits[2].title}</h3>
-              <p className="text-white/50 text-sm">{benefits[2].description}</p>
+              <p className="text-sm text-primary-foreground">{benefits[2].description}</p>
             </div>
           </div>
 
@@ -328,7 +328,7 @@ const Benefits = () => {
               </div>
               <div>
                 <h3 className="text-xl font-bold text-white mb-1">{benefits[3].title}</h3>
-                <p className="text-white/50 text-sm">{benefits[3].description}</p>
+                <p className="text-sm text-primary-foreground">{benefits[3].description}</p>
               </div>
               <div className="ml-auto text-4xl font-black bg-gradient-to-r from-violet-400 to-purple-400 bg-clip-text text-transparent shrink-0 hidden md:block">40%</div>
             </div>
@@ -341,7 +341,7 @@ const Benefits = () => {
                 <Zap className="w-6 h-6 text-white" />
               </div>
               <h3 className="text-xl font-bold text-white mb-2">{benefits[4].title}</h3>
-              <p className="text-white/50 text-sm">{benefits[4].description}</p>
+              <p className="text-sm text-primary-foreground">{benefits[4].description}</p>
               <div className="mt-3 text-2xl font-black text-emerald-400">24/7</div>
             </div>
           </div>
@@ -354,7 +354,7 @@ const Benefits = () => {
                 <Leaf className="w-6 h-6 text-white" />
               </div>
               <h3 className="text-xl font-bold text-white mb-2">{benefits[5].title}</h3>
-              <p className="text-white/50 text-sm">{benefits[5].description}</p>
+              <p className="text-sm text-primary-foreground">{benefits[5].description}</p>
             </div>
           </div>
 
@@ -367,12 +367,12 @@ const Benefits = () => {
               </div>
               <div>
                 <h3 className="text-xl font-bold text-white mb-1">{benefits[6].title}</h3>
-                <p className="text-white/50 text-sm">{benefits[6].description}</p>
+                <p className="text-sm text-primary-foreground">{benefits[6].description}</p>
               </div>
               <div className="ml-auto hidden md:flex items-center gap-1">
-                {[...Array(5)].map((_, i) => (
-                  <div key={i} className="w-2 rounded-full bg-gradient-to-t from-blue-500 to-cyan-400" style={{ height: `${20 + i * 10}px` }} />
-                ))}
+                {[...Array(5)].map((_, i) =>
+              <div key={i} className="w-2 rounded-full bg-gradient-to-t from-blue-500 to-cyan-400" style={{ height: `${20 + i * 10}px` }} />
+              )}
               </div>
             </div>
           </div>
@@ -382,9 +382,9 @@ const Benefits = () => {
 };
 const PhaseOne = ({
   className
-}: {
-  className?: string;
-}) => {
+
+
+}: {className?: string;}) => {
   const {
     ref,
     isVisible
@@ -428,9 +428,9 @@ const PhaseOne = ({
 };
 const PhaseTwo = ({
   className
-}: {
-  className?: string;
-}) => {
+
+
+}: {className?: string;}) => {
   const {
     ref,
     isVisible
@@ -630,9 +630,9 @@ const PhaseFour = () => {
 };
 const PhaseFive = ({
   className
-}: {
-  className?: string;
-}) => {
+
+
+}: {className?: string;}) => {
   const {
     ref,
     isVisible
