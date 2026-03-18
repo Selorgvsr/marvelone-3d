@@ -23,6 +23,11 @@ import bedroomComfort from "@/assets/bedroom-comfort.jpg";
 import livingRoomLuxury from "@/assets/living-room-luxury.jpg";
 import officeHero from "@/assets/office-hero.jpg";
 import officeExecutive from "@/assets/office-executive.jpg";
+import coworkingHero from "@/assets/coworking-hero.jpg";
+import coworkingBreakout from "@/assets/coworking-breakout.jpg";
+import coworkingPods from "@/assets/coworking-pods.jpg";
+import coworkingLounge from "@/assets/coworking-lounge.jpg";
+import coworkingMeeting from "@/assets/coworking-meeting.jpg";
 
 const Interior = () => {
   const processAnimation = useScrollAnimation();
