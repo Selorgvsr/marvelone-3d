@@ -254,7 +254,7 @@ const ThreeDPrinting = () => {
             text: "We turn digital architectural models into real homes faster, cleaner, and more efficiently",
             highlight: "faster, cleaner",
             icon: Target,
-            image: "/lovable-uploads/46968098-3510-4db8-87a3-ff36a46f72d8.jpg"
+            image: "/lovable-uploads/2c7af3a0-1341-4b14-8b29-a4e30a315d44.jpg"
           }].map((item, idx) =>
           <div
             key={idx}
