@@ -8,10 +8,27 @@ import { useToast } from "@/hooks/use-toast";
 import contactHero from "@/assets/contact-hero.jpg";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:3000";
+
+type ContactApiError = {
+  field?: string;
+  message?: string;
+};
+
+type ContactApiResponse = {
+  success?: boolean;
+  message?: string;
+  reason?: string;
+  errors?: ContactApiError[];
+};
+
 const Contact = () => {
   const {
     toast
   } = useToast();
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [sendError, setSendError] = useState("");
   const [formData, setFormData] = useState({
     fullName: "",
     email: "",
@@ -21,21 +38,63 @@ const Contact = () => {
     timeline: "",
     projectDetails: ""
   });
-  const handleSubmit = (e: React.FormEvent) => {
+  const getFailureReason = (result: ContactApiResponse | null, fallback: string) => {
+    if (Array.isArray(result?.errors) && result.errors.length > 0) {
+      return result.errors
+        .map((error) =>
+          error.field && error.message ? `${error.field}: ${error.message}` : error.message
+        )
+        .filter(Boolean)
+        .join("; ");
+    }
+
+    return result?.reason || result?.message || fallback;
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    toast({
-      title: "Consultation Scheduled!",
-      description: "We'll contact you within 2 hours to schedule your consultation."
-    });
-    setFormData({
-      fullName: "",
-      email: "",
-      phone: "",
-      projectType: "",
-      budgetRange: "",
-      timeline: "",
-      projectDetails: ""
-    });
+    setIsSubmitting(true);
+    setSendError("");
+
+    try {
+      const response = await fetch(`${API_BASE_URL}/api/contact`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(formData)
+      });
+
+      const result = (await response.json().catch(() => null)) as ContactApiResponse | null;
+
+      if (!response.ok || !result?.success) {
+        throw new Error(getFailureReason(result, `Request failed with status ${response.status}`));
+      }
+
+      toast({
+        title: "Message Sent!",
+        description: result.message || "We'll contact you within 2 hours to schedule your consultation."
+      });
+      setFormData({
+        fullName: "",
+        email: "",
+        phone: "",
+        projectType: "",
+        budgetRange: "",
+        timeline: "",
+        projectDetails: ""
+      });
+    } catch (error) {
+      const reason = error instanceof Error ? error.message : "Unknown error";
+      setSendError(reason);
+      toast({
+        title: "Send Failed",
+        description: reason,
+        variant: "destructive"
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setFormData((prev) => ({
@@ -210,9 +269,16 @@ const Contact = () => {
                     <Textarea id="projectDetails" name="projectDetails" value={formData.projectDetails} onChange={handleChange} placeholder="Tell us about your project vision, requirements, location, and any specific details..." rows={5} className="bg-background/50 border-border/50 focus:border-emerald-500 transition-colors resize-none" required />
                   </div>
 
-                  <Button type="submit" className="w-full h-14 text-lg font-semibold bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white shadow-lg shadow-emerald-500/30 hover:shadow-emerald-500/50 transition-all bg-red-600 hover:bg-red-500">
+                  {sendError ? (
+                    <div className="rounded-lg border border-destructive/40 bg-destructive/10 p-4 text-sm text-destructive">
+                      <p className="font-semibold">Send Failed</p>
+                      <p className="mt-1 whitespace-pre-line">{sendError}</p>
+                    </div>
+                  ) : null}
+
+                  <Button type="submit" disabled={isSubmitting} className="w-full h-14 text-lg font-semibold bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white shadow-lg shadow-emerald-500/30 hover:shadow-emerald-500/50 transition-all bg-red-600 hover:bg-red-500">
                     <Calendar className="w-5 h-5 mr-2" />
-                    Schedule Consultation
+                    {isSubmitting ? "Sending..." : "Send"}
                   </Button>
 
                   <div className="text-center pt-4 border-t border-border/30">
